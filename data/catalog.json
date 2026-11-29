@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:30:09Z",
+  "generated_at": "2026-11-29T15:33:23Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
@@ -17,7 +17,7 @@
       "canonical": "https://metix.ai/reports/",
       "kind": "hub",
       "slug": null,
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Metix AI Reports"
     },
     {
@@ -25,7 +25,7 @@
       "canonical": "https://metix.ai/reports/series/",
       "kind": "hub",
       "slug": null,
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Metix AI Series Reports"
     },
     {
@@ -33,7 +33,7 @@
       "canonical": "https://metix.ai/reports/mapping/ai-customer-service-talent-map-2026",
       "kind": "mapping",
       "slug": "ai-customer-service-talent-map-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "AI Customer-Service Talent Map: 5,537 Staff Across 12 Firms &amp; 4 Org Models"
     },
     {
@@ -41,31 +41,31 @@
       "canonical": "https://metix.ai/reports/mapping/sf-ai-customer-service-talent-2026",
       "kind": "mapping",
       "slug": "sf-ai-customer-service-talent-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "1,694 agent-native builders in August, 999 open roles in October"
-    },
-    {
-      "url": "https://metix.ai/reports/mapping/si-genai-delivery-bench-2026",
-      "canonical": "https://metix.ai/reports/mapping/si-genai-delivery-bench-2026",
-      "kind": "mapping",
-      "slug": "si-genai-delivery-bench-2026",
-      "lastmod": "2026-11-11",
-      "title": "SI GenAI Delivery Bench 2026: 126 Mapped Seats Against 42 Jobs at Four Integrators"
     },
     {
       "url": "https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026",
       "canonical": "https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026",
       "kind": "mapping",
       "slug": "salesforce-agentforce-hiring-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "1,713 Salesforce US roles: R&amp;D is 10.4%, sales+delivery 6.4×"
+    },
+    {
+      "url": "https://metix.ai/reports/mapping/si-genai-delivery-bench-2026",
+      "canonical": "https://metix.ai/reports/mapping/si-genai-delivery-bench-2026",
+      "kind": "mapping",
+      "slug": "si-genai-delivery-bench-2026",
+      "lastmod": "2026-11-28",
+      "title": "SI GenAI Delivery Bench 2026: 126 Mapped Seats Against 42 Jobs at Four Integrators"
     },
     {
       "url": "https://metix.ai/reports/mapping/wall-street-senior-banker-2026",
       "canonical": "https://metix.ai/reports/mapping/wall-street-senior-banker-2026",
       "kind": "mapping",
       "slug": "wall-street-senior-banker-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Senior Banker Mapping: 101 Moves Across 11 Banks"
     },
     {
@@ -73,7 +73,7 @@
       "canonical": "https://metix.ai/reports/mapping/databricks-ai-talent-strategy-2026",
       "kind": "mapping",
       "slug": "databricks-ai-talent-strategy-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Databricks AI Hiring Strategy: FDE Postings Up 40× (71.5/Mo) &amp; Agent Shift"
     },
     {
@@ -81,7 +81,7 @@
       "canonical": "https://metix.ai/reports/mapping/nvidia-ai-infrastructure-talent-race-2026",
       "kind": "mapping",
       "slug": "nvidia-ai-infrastructure-talent-race-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "US AI Infrastructure Hiring: 2,615 Data Center Engineer Postings/Day"
     },
     {
@@ -97,7 +97,7 @@
       "canonical": "https://metix.ai/reports/mapping/ai-next-talent-gap-2026",
       "kind": "mapping",
       "slug": "ai-next-talent-gap-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "594 verified, 397 precise: top four hold 50.2% of 3,612 records"
     },
     {
@@ -105,7 +105,7 @@
       "canonical": "https://metix.ai/reports/mapping/ai-agent-talent-supply-demand-gap-2026",
       "kind": "mapping",
       "slug": "ai-agent-talent-supply-demand-gap-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Agent talent 2026: 259 JDs at 24 firms, 513 people at 27"
     },
     {
@@ -113,7 +113,7 @@
       "canonical": "https://metix.ai/reports/mapping/openai-anthropic-xai-talent-structure",
       "kind": "mapping",
       "slug": "openai-anthropic-xai-talent-structure",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "9,421 U.S. profiles: xAI Human Data &amp; Evaluation is 5.83×"
     },
     {
@@ -121,7 +121,7 @@
       "canonical": "https://metix.ai/reports/mapping/overseas-chip-rd-manufacturing-talent-2026",
       "kind": "mapping",
       "slug": "overseas-chip-rd-manufacturing-talent-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "101,975 chip leads at 58 firms in 10 markets"
     },
     {
@@ -129,7 +129,7 @@
       "canonical": "https://metix.ai/reports/mapping/fintech-talent-momentum-2026",
       "kind": "mapping",
       "slug": "fintech-talent-momentum-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "FinTech Engineering Headcount &amp; Talent Flow: 25,860 Engineers Across 30 Firms"
     },
     {
@@ -137,7 +137,7 @@
       "canonical": "https://metix.ai/reports/mapping/ai-video-generation-talent-2026",
       "kind": "mapping",
       "slug": "ai-video-generation-talent-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Seven AI video firms: 518 builders out of 1,687 listed"
     },
     {
@@ -145,7 +145,7 @@
       "canonical": "https://metix.ai/reports/mapping/ai-infra-chip-talent-2026",
       "kind": "mapping",
       "slug": "ai-infra-chip-talent-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "56,861 U.S. chip-and-compute profiles: six giants hold 97.6%"
     },
     {
@@ -153,7 +153,7 @@
       "canonical": "https://metix.ai/reports/mapping/openai-engineering-xray-2026",
       "kind": "mapping",
       "slug": "openai-engineering-xray-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "3,041 OpenAI technical staff: 13-year median experience"
     },
     {
@@ -161,7 +161,7 @@
       "canonical": "https://metix.ai/reports/mapping/anthropic-engineering-xray-2026",
       "kind": "mapping",
       "slug": "anthropic-engineering-xray-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Anthropic Engineering Headcount: 1,281 Technical Staff &amp; 13-Month Tenure"
     },
     {
@@ -169,7 +169,7 @@
       "canonical": "https://metix.ai/reports/mapping/quant-ai-talent-2026",
       "kind": "mapping",
       "slug": "quant-ai-talent-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "367 quant-experienced people at AI labs, versus 90 the other way"
     },
     {
@@ -177,7 +177,7 @@
       "canonical": "https://metix.ai/reports/mapping/frontier-ai-labs-talent-2026",
       "kind": "mapping",
       "slug": "frontier-ai-labs-talent-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "11,914 technical staff at 13 labs: Meta and DeepMind are 58%"
     },
     {
@@ -185,7 +185,7 @@
       "canonical": "https://metix.ai/reports/mapping/clinical-ai-healthcare-2026",
       "kind": "mapping",
       "slug": "clinical-ai-healthcare-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "6,415 U.S. profiles: 1,077 Clinical×ML bilingual, 16.8% of the full pool"
     },
     {
@@ -193,7 +193,7 @@
       "canonical": "https://metix.ai/reports/mapping/techbio-ai-pharma-2026",
       "kind": "mapping",
       "slug": "techbio-ai-pharma-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "6,420 profiles at 35 firms: 125 protein specialists are 2.9% of the computational pool"
     },
     {
@@ -201,7 +201,7 @@
       "canonical": "https://metix.ai/reports/mapping/embodied-ai-humanoid-2026",
       "kind": "mapping",
       "slug": "embodied-ai-humanoid-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "1,044 technical staff at 13 embodied players: 26.4% hardware"
     },
     {
@@ -209,7 +209,7 @@
       "canonical": "https://metix.ai/reports/mapping/game-engine-world-model-2026",
       "kind": "mapping",
       "slug": "game-engine-world-model-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "World Model Talent Map: 72 of 618 Staff With Game-Engine &amp; Graphics Pedigree"
     },
     {
@@ -217,7 +217,7 @@
       "canonical": "https://metix.ai/reports/mapping/job-distribution-ex-china-2026",
       "kind": "mapping",
       "slug": "job-distribution-ex-china-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "6,167,276 jobs outside China: the US holds 54.0%"
     },
     {
@@ -226,14 +226,14 @@
       "kind": "mapping",
       "slug": "methodology",
       "lastmod": "2026-09-26",
-      "title": "How Metix talent maps are built"
+      "title": "How Metix AI talent maps are built"
     },
     {
       "url": "https://metix.ai/reports/topics/ai-infra-chips",
       "canonical": "https://metix.ai/reports/topics/ai-infra-chips",
       "kind": "mapping",
       "slug": "ai-infra-chips",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "AI Infrastructure &amp; Chip Talent Hub: 2,615 Daily US Jobs &amp; 21 Chipmakers"
     },
     {
@@ -241,7 +241,7 @@
       "canonical": "https://metix.ai/reports/topics/clinical-techbio",
       "kind": "mapping",
       "slug": "clinical-techbio",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Clinical AI &amp; TechBio Talent Hub: 6,415 Healthcare AI &amp; 1,015 Drug Discovery Staff"
     },
     {
@@ -249,7 +249,7 @@
       "canonical": "https://metix.ai/reports/topics/embodied-robotics",
       "kind": "mapping",
       "slug": "embodied-robotics",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Embodied AI &amp; Humanoid Robotics Talent Hub: 1,930 Profiles at 13 Firms"
     },
     {
@@ -257,7 +257,7 @@
       "canonical": "https://metix.ai/reports/topics/fintech-ai",
       "kind": "mapping",
       "slug": "fintech-ai",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "FinTech Engineering &amp; Quant-to-AI Talent Hub: 25,860 Engineers &amp; 364 Quant Moves"
     },
     {
@@ -265,7 +265,7 @@
       "canonical": "https://metix.ai/reports/topics/frontier-ai-labs",
       "kind": "mapping",
       "slug": "frontier-ai-labs",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Frontier AI Labs Talent Hub: 19,057 Profiles Across OpenAI, Anthropic &amp; xAI"
     },
     {
@@ -273,7 +273,7 @@
       "canonical": "https://metix.ai/reports/topics/overseas-chinese-talent",
       "kind": "mapping",
       "slug": "overseas-chinese-talent",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Global Tech Jobs &amp; Overseas Chip Talent Hub: 6.17M Jobs &amp; 101,975 Chip Leads"
     },
     {
@@ -281,7 +281,7 @@
       "canonical": "https://metix.ai/reports/questions/accenture-capgemini-genai-delivery-seats",
       "kind": "mapping",
       "slug": "accenture-capgemini-genai-delivery-seats",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many GenAI delivery seats do Accenture and Capgemini map?"
     },
     {
@@ -289,7 +289,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-customer-service-customer-facing-share",
       "kind": "mapping",
       "slug": "ai-customer-service-customer-facing-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of AI customer-service company staff face customers?"
     },
     {
@@ -297,7 +297,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-customer-service-cx-prior-share",
       "kind": "mapping",
       "slug": "ai-customer-service-cx-prior-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of AI customer-service talent came from legacy CX software?"
     },
     {
@@ -305,7 +305,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-customer-service-rd-vs-research-share",
       "kind": "mapping",
       "slug": "ai-customer-service-rd-vs-research-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of AI customer-service company staff work in R&amp;D and research?"
     },
     {
@@ -321,7 +321,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-infra-construction-scarcity",
       "kind": "mapping",
       "slug": "ai-infra-construction-scarcity",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Which AI infrastructure role is scarcest? (construction proxy 19.6%)"
     },
     {
@@ -337,7 +337,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-infra-datacenter-engineer-postings",
       "kind": "mapping",
       "slug": "ai-infra-datacenter-engineer-postings",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many US data-center engineer jobs post per day? (2,615 / day)"
     },
     {
@@ -345,7 +345,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-infra-electrical-power-growth",
       "kind": "mapping",
       "slug": "ai-infra-electrical-power-growth",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How fast is electrical and power hiring growing versus data-center engineers?"
     },
     {
@@ -353,7 +353,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-infra-internal-mobility",
       "kind": "mapping",
       "slug": "ai-infra-internal-mobility",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Where do AI infrastructure hires come from?"
     },
     {
@@ -361,7 +361,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-video-builder-share",
       "kind": "mapping",
       "slug": "ai-video-builder-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many people at AI video companies are builders?"
     },
     {
@@ -369,7 +369,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-video-joined-two-years",
       "kind": "mapping",
       "slug": "ai-video-joined-two-years",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of AI video builders joined in the last two years?"
     },
     {
@@ -377,7 +377,7 @@
       "canonical": "https://metix.ai/reports/questions/ai-video-phd-share",
       "kind": "mapping",
       "slug": "ai-video-phd-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What is the PhD share of AI video builders? (builders’ PhD share 13.7%)"
     },
     {
@@ -385,7 +385,7 @@
       "canonical": "https://metix.ai/reports/questions/anthropic-gtm-share",
       "kind": "mapping",
       "slug": "anthropic-gtm-share",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How commercial is Anthropic’s talent mix? (GTM 22.6%)"
     },
     {
@@ -393,7 +393,7 @@
       "canonical": "https://metix.ai/reports/questions/anthropic-mts-share",
       "kind": "mapping",
       "slug": "anthropic-mts-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of Anthropic staff are Member of Technical Staff?"
     },
     {
@@ -401,7 +401,7 @@
       "canonical": "https://metix.ai/reports/questions/anthropic-phd-share",
       "kind": "mapping",
       "slug": "anthropic-phd-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of Anthropic technical staff hold a PhD? (15.5% of 1,281)"
     },
     {
@@ -409,7 +409,7 @@
       "canonical": "https://metix.ai/reports/questions/anthropic-talent-sources",
       "kind": "mapping",
       "slug": "anthropic-talent-sources",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Where does Anthropic hire engineers from? (Google 302 (24%))"
     },
     {
@@ -417,7 +417,7 @@
       "canonical": "https://metix.ai/reports/questions/anthropic-tenure",
       "kind": "mapping",
       "slug": "anthropic-tenure",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How new is Anthropic’s engineering team? (median 13 months)"
     },
     {
@@ -425,7 +425,7 @@
       "canonical": "https://metix.ai/reports/questions/bulge-bracket-to-elite-boutique-banker-flow",
       "kind": "mapping",
       "slug": "bulge-bracket-to-elite-boutique-banker-flow",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many senior bankers moved from Bulge Bracket banks to elite boutiques?"
     },
     {
@@ -433,7 +433,7 @@
       "canonical": "https://metix.ai/reports/questions/clinical-ai-headcount",
       "kind": "mapping",
       "slug": "clinical-ai-headcount",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many US clinical-AI profiles are mapped? (22 companies, 6,415 US)"
     },
     {
@@ -441,7 +441,7 @@
       "canonical": "https://metix.ai/reports/questions/clinical-background-share",
       "kind": "mapping",
       "slug": "clinical-background-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many people in the clinical-AI map have a clinical background?"
     },
     {
@@ -449,7 +449,7 @@
       "canonical": "https://metix.ai/reports/questions/clinical-ml-bilingual-talent",
       "kind": "mapping",
       "slug": "clinical-ml-bilingual-talent",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many clinical-by-ML bilingual people are mapped?"
     },
     {
@@ -457,7 +457,7 @@
       "canonical": "https://metix.ai/reports/questions/databricks-ai-ml-title-headcount",
       "kind": "mapping",
       "slug": "databricks-ai-ml-title-headcount",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many Databricks employees hold AI/ML titles? (137 AI/ML, 40.6% YoY)"
     },
     {
@@ -465,7 +465,7 @@
       "canonical": "https://metix.ai/reports/questions/databricks-fde-hiring-growth",
       "kind": "mapping",
       "slug": "databricks-fde-hiring-growth",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How fast did Databricks Forward Deployed Engineer hiring grow?"
     },
     {
@@ -473,7 +473,7 @@
       "canonical": "https://metix.ai/reports/questions/databricks-lakebase-hiring-surge",
       "kind": "mapping",
       "slug": "databricks-lakebase-hiring-surge",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How fast did Lakebase hiring mentions grow at Databricks?"
     },
     {
@@ -481,7 +481,7 @@
       "canonical": "https://metix.ai/reports/questions/discovery-loop-founder-capabilities",
       "kind": "mapping",
       "slug": "discovery-loop-founder-capabilities",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many founder capabilities does the Discovery Loop map name?"
     },
     {
@@ -489,7 +489,7 @@
       "canonical": "https://metix.ai/reports/questions/discovery-loop-lineage-talent",
       "kind": "mapping",
       "slug": "discovery-loop-lineage-talent",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many lineage-covered people are in the Discovery Loop map?"
     },
     {
@@ -497,7 +497,7 @@
       "canonical": "https://metix.ai/reports/questions/discovery-loop-peer-postings",
       "kind": "mapping",
       "slug": "discovery-loop-peer-postings",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many peer postings are in the Discovery Loop map?"
     },
     {
@@ -505,7 +505,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-ai-autonomy-hardware-share",
       "kind": "mapping",
       "slug": "embodied-ai-autonomy-hardware-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of embodied-AI technical talent come from hardware or autonomy?"
     },
     {
@@ -513,7 +513,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-ai-headcount",
       "kind": "mapping",
       "slug": "embodied-ai-headcount",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many embodied-AI companies and profiles are mapped?"
     },
     {
@@ -521,7 +521,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-ai-technical-pool",
       "kind": "mapping",
       "slug": "embodied-ai-technical-pool",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How large is the embodied-AI technical pool? (1,044 technical)"
     },
     {
@@ -529,7 +529,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-hardware-ai-hybrids",
       "kind": "mapping",
       "slug": "embodied-hardware-ai-hybrids",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How big is the hardware-by-AI hybrid bench in embodied AI?"
     },
     {
@@ -537,7 +537,7 @@
       "canonical": "https://metix.ai/reports/questions/fintech-engineer-headcount",
       "kind": "mapping",
       "slug": "fintech-engineer-headcount",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many engineers are in the fintech momentum table?"
     },
     {
@@ -545,7 +545,7 @@
       "canonical": "https://metix.ai/reports/questions/fintech-joined-last-year",
       "kind": "mapping",
       "slug": "fintech-joined-last-year",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of fintech engineers joined in the last year?"
     },
     {
@@ -553,7 +553,7 @@
       "canonical": "https://metix.ai/reports/questions/fintech-ramp-net-import",
       "kind": "mapping",
       "slug": "fintech-ramp-net-import",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Which fintech company is the top net importer in the peer circle?"
     },
     {
@@ -561,7 +561,7 @@
       "canonical": "https://metix.ai/reports/questions/frontier-labs-headcount",
       "kind": "mapping",
       "slug": "frontier-labs-headcount",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many people are in the 13-lab technical pool?"
     },
     {
@@ -569,7 +569,7 @@
       "canonical": "https://metix.ai/reports/questions/frontier-labs-research-share",
       "kind": "mapping",
       "slug": "frontier-labs-research-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of frontier-lab staff are on a research track?"
     },
     {
@@ -577,7 +577,7 @@
       "canonical": "https://metix.ai/reports/questions/game-engine-graphics-talent",
       "kind": "mapping",
       "slug": "game-engine-graphics-talent",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many engine-side graphics specialists are mapped? (486 graphics)"
     },
     {
@@ -585,7 +585,7 @@
       "canonical": "https://metix.ai/reports/questions/game-engine-technical-pool",
       "kind": "mapping",
       "slug": "game-engine-technical-pool",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How large is the engine-side technical pool?"
     },
     {
@@ -593,7 +593,7 @@
       "canonical": "https://metix.ai/reports/questions/goldman-sachs-senior-banker-net-flow",
       "kind": "mapping",
       "slug": "goldman-sachs-senior-banker-net-flow",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What is Goldman Sachs's senior-banker net flow across peer banks?"
     },
     {
@@ -601,7 +601,7 @@
       "canonical": "https://metix.ai/reports/questions/infosys-vs-cognizant-genai-bench",
       "kind": "mapping",
       "slug": "infosys-vs-cognizant-genai-bench",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How do Infosys and Cognizant compare on GenAI delivery staffing?"
     },
     {
@@ -609,7 +609,7 @@
       "canonical": "https://metix.ai/reports/questions/intel-feeder-to-chip-startups",
       "kind": "mapping",
       "slug": "intel-feeder-to-chip-startups",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How often is Intel the top feeder into chip companies? (9 of 14)"
     },
     {
@@ -617,7 +617,7 @@
       "canonical": "https://metix.ai/reports/questions/jacobs-datacenter-hiring-growth",
       "kind": "mapping",
       "slug": "jacobs-datacenter-hiring-growth",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How fast is Jacobs hiring for data centers? (Jacobs +295.0%)"
     },
     {
@@ -625,7 +625,7 @@
       "canonical": "https://metix.ai/reports/questions/meta-deepmind-frontier-technical-share",
       "kind": "mapping",
       "slug": "meta-deepmind-frontier-technical-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of the frontier AI lab technical pool sits at Meta and DeepMind?"
     },
     {
@@ -641,7 +641,7 @@
       "canonical": "https://metix.ai/reports/questions/nvidia-golden-handcuff-share",
       "kind": "mapping",
       "slug": "nvidia-golden-handcuff-share",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "What share of NVIDIA engineers does the chip map call golden-handcuffed? (NVIDIA 1/7)"
     },
     {
@@ -649,7 +649,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-anthropic-xai-engineering-share",
       "kind": "mapping",
       "slug": "openai-anthropic-xai-engineering-share",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "What is the engineering share at OpenAI vs Anthropic vs xAI?"
     },
     {
@@ -657,7 +657,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-anthropic-xai-sources",
       "kind": "mapping",
       "slug": "openai-anthropic-xai-sources",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Where do OpenAI, Anthropic and xAI hire from?"
     },
     {
@@ -665,7 +665,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-mts-share",
       "kind": "mapping",
       "slug": "openai-mts-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "OpenAI MTS: 1,725 of 3,041 Technical"
     },
     {
@@ -673,7 +673,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-phd-share",
       "kind": "mapping",
       "slug": "openai-phd-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of OpenAI technical staff hold a PhD? (14.4% of 3,041)"
     },
     {
@@ -681,7 +681,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-talent-sources",
       "kind": "mapping",
       "slug": "openai-talent-sources",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Where does OpenAI hire engineers from? (Google 702 (23%))"
     },
     {
@@ -689,7 +689,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-tenure",
       "kind": "mapping",
       "slug": "openai-tenure",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How new is OpenAI’s engineering team? (median 17 months)"
     },
     {
@@ -697,7 +697,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-to-anthropic-moves",
       "kind": "mapping",
       "slug": "openai-to-anthropic-moves",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many visible moves from OpenAI to Anthropic? (47 vs 10)"
     },
     {
@@ -705,7 +705,7 @@
       "canonical": "https://metix.ai/reports/questions/openai-us-share",
       "kind": "mapping",
       "slug": "openai-us-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of OpenAI technical staff are in the US? (88% in the US)"
     },
     {
@@ -713,7 +713,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-chip-company-map",
       "kind": "mapping",
       "slug": "overseas-chip-company-map",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many companies are on the overseas chip map? (58 companies)"
     },
     {
@@ -721,7 +721,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-chip-priority-targets",
       "kind": "mapping",
       "slug": "overseas-chip-priority-targets",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many gated priority targets are on the overseas chip map?"
     },
     {
@@ -729,7 +729,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-chip-talent-leads",
       "kind": "mapping",
       "slug": "overseas-chip-talent-leads",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many overseas chip talent leads are mapped?"
     },
     {
@@ -737,7 +737,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-jobs-function-mix",
       "kind": "mapping",
       "slug": "overseas-jobs-function-mix",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Which functions dominate overseas hiring? (four functions 44.7%)"
     },
     {
@@ -745,7 +745,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-jobs-industry-mix",
       "kind": "mapping",
       "slug": "overseas-jobs-industry-mix",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Which industries dominate overseas hiring? (three industries 49.8%)"
     },
     {
@@ -753,7 +753,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-jobs-top-countries",
       "kind": "mapping",
       "slug": "overseas-jobs-top-countries",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Which countries hold the most overseas job postings? (Top 5 = 73.2%)"
     },
     {
@@ -761,7 +761,7 @@
       "canonical": "https://metix.ai/reports/questions/overseas-jobs-us-share",
       "kind": "mapping",
       "slug": "overseas-jobs-us-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many overseas jobs are in the US? (US 3,329,273 / 54.0%)"
     },
     {
@@ -769,7 +769,7 @@
       "canonical": "https://metix.ai/reports/questions/quant-ai-corridor-size",
       "kind": "mapping",
       "slug": "quant-ai-corridor-size",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How large is the visible quant-to-AI-lab corridor?"
     },
     {
@@ -777,7 +777,7 @@
       "canonical": "https://metix.ai/reports/questions/quant-ai-current-pool",
       "kind": "mapping",
       "slug": "quant-ai-current-pool",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many current profiles are at the 25 quant firms? (29,317 profiles)"
     },
     {
@@ -785,7 +785,7 @@
       "canonical": "https://metix.ai/reports/questions/quant-to-ai-lab-flow",
       "kind": "mapping",
       "slug": "quant-to-ai-lab-flow",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many visible moves run from quant firms to AI labs?"
     },
     {
@@ -793,7 +793,7 @@
       "canonical": "https://metix.ai/reports/questions/salesforce-agentforce-rd-share",
       "kind": "mapping",
       "slug": "salesforce-agentforce-rd-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many Salesforce Agentforce job postings are R&amp;D roles?"
     },
     {
@@ -801,7 +801,7 @@
       "canonical": "https://metix.ai/reports/questions/salesforce-sales-delivery-vs-rd-ratio",
       "kind": "mapping",
       "slug": "salesforce-sales-delivery-vs-rd-ratio",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How do Salesforce US sales and delivery openings compare with R&amp;D?"
     },
     {
@@ -809,7 +809,7 @@
       "canonical": "https://metix.ai/reports/questions/salesforce-us-rd-open-share",
       "kind": "mapping",
       "slug": "salesforce-us-rd-open-share",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of Salesforce US open roles are product R&amp;D?"
     },
     {
@@ -817,7 +817,7 @@
       "canonical": "https://metix.ai/reports/questions/sf-agent-engineer-median-pay",
       "kind": "mapping",
       "slug": "sf-agent-engineer-median-pay",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "What is the median posted pay for SF Bay Area agent engineers?"
     },
     {
@@ -825,7 +825,7 @@
       "canonical": "https://metix.ai/reports/questions/sf-bay-agent-llm-builder-pool",
       "kind": "mapping",
       "slug": "sf-bay-agent-llm-builder-pool",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How large is the wider SF Bay Area agent and LLM talent pool?"
     },
     {
@@ -833,7 +833,7 @@
       "canonical": "https://metix.ai/reports/questions/sf-bay-agent-native-builders",
       "kind": "mapping",
       "slug": "sf-bay-agent-native-builders",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many agent-native builders work in the SF Bay Area?"
     },
     {
@@ -841,7 +841,7 @@
       "canonical": "https://metix.ai/reports/questions/si-genai-delivery-seats",
       "kind": "mapping",
       "slug": "si-genai-delivery-seats",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many GenAI delivery seats do top system integrators map?"
     },
     {
@@ -849,7 +849,7 @@
       "canonical": "https://metix.ai/reports/questions/techbio-computational-ml-pool",
       "kind": "mapping",
       "slug": "techbio-computational-ml-pool",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How large is the TechBio computational and ML pool?"
     },
     {
@@ -857,7 +857,7 @@
       "canonical": "https://metix.ai/reports/questions/techbio-headcount",
       "kind": "mapping",
       "slug": "techbio-headcount",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many profiles are in the TechBio map?"
     },
     {
@@ -865,7 +865,7 @@
       "canonical": "https://metix.ai/reports/questions/techbio-target-companies",
       "kind": "mapping",
       "slug": "techbio-target-companies",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many TechBio target companies are mapped?"
     },
     {
@@ -873,7 +873,7 @@
       "canonical": "https://metix.ai/reports/questions/us-agent-jd-count",
       "kind": "mapping",
       "slug": "us-agent-jd-count",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many Agent job descriptions are in the US map? (259 Agent JDs)"
     },
     {
@@ -881,7 +881,7 @@
       "canonical": "https://metix.ai/reports/questions/us-agent-job-groups",
       "kind": "mapping",
       "slug": "us-agent-job-groups",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many job groups are in the US Agent map? (10 job groups)"
     },
     {
@@ -889,7 +889,7 @@
       "canonical": "https://metix.ai/reports/questions/us-agent-talent-headcount",
       "kind": "mapping",
       "slug": "us-agent-talent-headcount",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How many US Agent professionals are in the supply-demand map?"
     },
     {
@@ -897,7 +897,7 @@
       "canonical": "https://metix.ai/reports/questions/us-chip-ai-infra-headcount",
       "kind": "mapping",
       "slug": "us-chip-ai-infra-headcount",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "How large is the US chip and AI-infra talent pool? (56,861)"
     },
     {
@@ -905,7 +905,7 @@
       "canonical": "https://metix.ai/reports/questions/wall-street-senior-banker-moves",
       "kind": "mapping",
       "slug": "wall-street-senior-banker-moves",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "How many senior-banker moves occurred across top US investment banks?"
     },
     {
@@ -913,7 +913,7 @@
       "canonical": "https://metix.ai/reports/questions/world-model-engine-origin",
       "kind": "mapping",
       "slug": "world-model-engine-origin",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "What share of world-model talent comes from game engines?"
     },
     {
@@ -954,7 +954,7 @@
       "kind": "mapping",
       "slug": "meta",
       "lastmod": "2026-11-25",
-      "title": "Meta Engineering Headcount, Hiring &amp; Talent Reports (52 Cuts)"
+      "title": "Meta Engineering Headcount, Hiring &amp; Talent Reports (51 Cuts)"
     },
     {
       "url": "https://metix.ai/reports/companies/microsoft",
@@ -1002,7 +1002,7 @@
       "kind": "mapping",
       "slug": "google",
       "lastmod": "2026-11-25",
-      "title": "Google Engineering Headcount, Hiring &amp; Talent Reports (36 Cuts)"
+      "title": "Google Engineering Headcount, Hiring &amp; Talent Reports (37 Cuts)"
     },
     {
       "url": "https://metix.ai/reports/companies/databricks",
@@ -2225,7 +2225,7 @@
       "canonical": "https://metix.ai/reports/series/apple-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "apple-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Ex-Apple Talent at Atlassian (149) &amp; Datadog Flow"
     },
     {
@@ -2233,7 +2233,7 @@
       "canonical": "https://metix.ai/reports/series/business-analyst-employed-vs-open-2026",
       "kind": "series",
       "slug": "business-analyst-employed-vs-open-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Business Analyst Hiring vs Headcount: Oracle (273.7×) &amp; IBM"
     },
     {
@@ -2241,7 +2241,7 @@
       "canonical": "https://metix.ai/reports/series/deel-company-teardown-2026",
       "kind": "series",
       "slug": "deel-company-teardown-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Deel Headcount by Role: 6,383 Staff (Account Executive 579)"
     },
     {
@@ -2265,7 +2265,7 @@
       "canonical": "https://metix.ai/reports/series/elastic-company-teardown-2026",
       "kind": "series",
       "slug": "elastic-company-teardown-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Elastic Headcount by Role: 3,763 Staff (Software Engineer 567)"
     },
     {
@@ -2273,7 +2273,7 @@
       "canonical": "https://metix.ai/reports/series/meta-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "meta-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Ex-Meta Talent at Palantir (94) &amp; Anduril Flow"
     },
     {
@@ -2281,7 +2281,7 @@
       "canonical": "https://metix.ai/reports/series/nvidia-market-entry-geo-2026",
       "kind": "series",
       "slug": "nvidia-market-entry-geo-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "NVIDIA Employees by Country: United States (23,152) vs India (7,639)"
     },
     {
@@ -2297,7 +2297,7 @@
       "canonical": "https://metix.ai/reports/series/oracle-to-cloud-saas-talent-flow-2026",
       "kind": "series",
       "slug": "oracle-to-cloud-saas-talent-flow-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Ex-Oracle Talent at Salesforce (5,220) &amp; ServiceNow Flow"
     },
     {
@@ -2313,7 +2313,7 @@
       "canonical": "https://metix.ai/reports/series/product-mgr-data-infra-peer-pack-2026",
       "kind": "series",
       "slug": "product-mgr-data-infra-peer-pack-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Product Manager (Data Infra): Datadog (167) vs Snowflake (123)"
     },
     {
@@ -2329,7 +2329,7 @@
       "canonical": "https://metix.ai/reports/series/sentinelone-company-teardown-2026",
       "kind": "series",
       "slug": "sentinelone-company-teardown-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "SentinelOne Headcount by Role: 2,612 Staff (Software Engineer 416)"
     },
     {
@@ -2337,7 +2337,7 @@
       "canonical": "https://metix.ai/reports/series/servicenow-market-entry-geo-2026",
       "kind": "series",
       "slug": "servicenow-market-entry-geo-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "ServiceNow Employees by Country: US (14,197) vs India (6,972)"
     },
     {
@@ -2353,7 +2353,7 @@
       "canonical": "https://metix.ai/reports/series/swe-data-infra-peer-pack-2026",
       "kind": "series",
       "slug": "swe-data-infra-peer-pack-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Software Engineer (Data Infra): Databricks (2,354) vs Datadog (2,250)"
     },
     {
@@ -2385,7 +2385,7 @@
       "canonical": "https://metix.ai/reports/series/workday-market-entry-geo-2026",
       "kind": "series",
       "slug": "workday-market-entry-geo-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Workday Employees by Country: United States (11,467) vs Ireland (1,961)"
     },
     {
@@ -2393,7 +2393,7 @@
       "canonical": "https://metix.ai/reports/series/cisco-market-entry-geo-2026",
       "kind": "series",
       "slug": "cisco-market-entry-geo-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Cisco Employees by Country: United States (42,000) vs India (19,439)"
     },
     {
@@ -2409,7 +2409,7 @@
       "canonical": "https://metix.ai/reports/series/meta-to-ai-infra-talent-flow-2026",
       "kind": "series",
       "slug": "meta-to-ai-infra-talent-flow-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Ex-Meta Talent at NVIDIA (779) &amp; CoreWeave Flow"
     },
     {
@@ -2417,7 +2417,7 @@
       "canonical": "https://metix.ai/reports/series/netskope-company-teardown-2026",
       "kind": "series",
       "slug": "netskope-company-teardown-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Netskope Headcount by Role: 2,938 Staff (Software Engineer 411)"
     },
     {
@@ -2433,7 +2433,7 @@
       "canonical": "https://metix.ai/reports/series/sre-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "sre-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "SRE (Cybersecurity): Palo Alto Networks (155) vs Zscaler (136)"
     },
     {
@@ -2465,7 +2465,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-25",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at Palantir (123) &amp; SpaceX Flow"
     },
     {
@@ -2473,7 +2473,7 @@
       "canonical": "https://metix.ai/reports/series/new-relic-company-teardown-2026",
       "kind": "series",
       "slug": "new-relic-company-teardown-2026",
-      "lastmod": "2026-11-25",
+      "lastmod": "2026-11-28",
       "title": "New Relic Headcount by Role: 2,480 Staff (Software Engineer 795)"
     },
     {
@@ -2481,7 +2481,7 @@
       "canonical": "https://metix.ai/reports/series/notion-market-entry-geo-2026",
       "kind": "series",
       "slug": "notion-market-entry-geo-2026",
-      "lastmod": "2026-11-25",
+      "lastmod": "2026-11-28",
       "title": "Notion Employees by Country: South Korea (92) vs United States (38)"
     },
     {
@@ -2497,7 +2497,7 @@
       "canonical": "https://metix.ai/reports/series/tam-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "tam-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-25",
+      "lastmod": "2026-11-28",
       "title": "Technical Account Manager (Cybersecurity) Headcount: CrowdStrike (225) vs Fortinet (211)"
     },
     {
@@ -2521,7 +2521,7 @@
       "canonical": "https://metix.ai/reports/series/data-eng-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "data-eng-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-24",
+      "lastmod": "2026-11-28",
       "title": "Data Engineer (Cybersecurity) Headcount: Palo Alto Networks (50) vs CrowdStrike (47)"
     },
     {
@@ -2529,7 +2529,7 @@
       "canonical": "https://metix.ai/reports/series/dynatrace-company-teardown-2026",
       "kind": "series",
       "slug": "dynatrace-company-teardown-2026",
-      "lastmod": "2026-11-24",
+      "lastmod": "2026-11-28",
       "title": "Dynatrace Headcount by Role: 5,127 Staff (Software Engineer 832)"
     },
     {
@@ -2545,7 +2545,7 @@
       "canonical": "https://metix.ai/reports/series/meta-to-autonomy-talent-flow-2026",
       "kind": "series",
       "slug": "meta-to-autonomy-talent-flow-2026",
-      "lastmod": "2026-11-24",
+      "lastmod": "2026-11-28",
       "title": "Ex-Meta Talent at Waymo (249) &amp; Zoox Flow"
     },
     {
@@ -2553,7 +2553,7 @@
       "canonical": "https://metix.ai/reports/series/snap-market-entry-geo-2026",
       "kind": "series",
       "slug": "snap-market-entry-geo-2026",
-      "lastmod": "2026-11-24",
+      "lastmod": "2026-11-28",
       "title": "Snap Employees by Country: US (4,017) vs UK (526)"
     },
     {
@@ -2561,7 +2561,7 @@
       "canonical": "https://metix.ai/reports/series/accountant-employed-vs-open-2026",
       "kind": "series",
       "slug": "accountant-employed-vs-open-2026",
-      "lastmod": "2026-11-21",
+      "lastmod": "2026-11-28",
       "title": "Accountant Hiring vs Headcount: Amazon (248.7×) &amp; Siemens"
     },
     {
@@ -2569,7 +2569,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-21",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at Datadog (545) &amp; MongoDB Flow"
     },
     {
@@ -2585,7 +2585,7 @@
       "canonical": "https://metix.ai/reports/series/csm-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "csm-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-21",
+      "lastmod": "2026-11-28",
       "title": "Customer Success Manager (Cybersecurity) Headcount: Palo Alto Networks (208) vs Okta (129)"
     },
     {
@@ -2593,7 +2593,7 @@
       "canonical": "https://metix.ai/reports/series/glean-company-teardown-2026",
       "kind": "series",
       "slug": "glean-company-teardown-2026",
-      "lastmod": "2026-11-21",
+      "lastmod": "2026-11-28",
       "title": "Glean Headcount by Role: 1,322 Staff (Software Engineer 256)"
     },
     {
@@ -2601,7 +2601,7 @@
       "canonical": "https://metix.ai/reports/series/snowflake-market-entry-geo-2026",
       "kind": "series",
       "slug": "snowflake-market-entry-geo-2026",
-      "lastmod": "2026-11-21",
+      "lastmod": "2026-11-28",
       "title": "Snowflake Employees by Country: United States (5,903) vs India (710)"
     },
     {
@@ -2617,7 +2617,7 @@
       "canonical": "https://metix.ai/reports/series/data-eng-data-infra-peer-pack-2026",
       "kind": "series",
       "slug": "data-eng-data-infra-peer-pack-2026",
-      "lastmod": "2026-11-20",
+      "lastmod": "2026-11-28",
       "title": "Data Engineer (Data Infra) Headcount: Databricks (76) vs Snowflake (49)"
     },
     {
@@ -2625,7 +2625,7 @@
       "canonical": "https://metix.ai/reports/series/design-tools-swe-vendor-bench-2026",
       "kind": "series",
       "slug": "design-tools-swe-vendor-bench-2026",
-      "lastmod": "2026-11-20",
+      "lastmod": "2026-11-28",
       "title": "Design &amp; Creative SaaS Software Engineer Headcount: Adobe (4,285) vs Canva (1,215)"
     },
     {
@@ -2633,7 +2633,7 @@
       "canonical": "https://metix.ai/reports/series/duolingo-company-teardown-2026",
       "kind": "series",
       "slug": "duolingo-company-teardown-2026",
-      "lastmod": "2026-11-20",
+      "lastmod": "2026-11-28",
       "title": "Duolingo Headcount by Role: 1,629 Staff (Software Engineer 321)"
     },
     {
@@ -2641,7 +2641,7 @@
       "canonical": "https://metix.ai/reports/series/hubspot-market-entry-geo-2026",
       "kind": "series",
       "slug": "hubspot-market-entry-geo-2026",
-      "lastmod": "2026-11-20",
+      "lastmod": "2026-11-28",
       "title": "HubSpot Employees by Country: United States (5,900) vs Ireland (1,254)"
     },
     {
@@ -2657,7 +2657,7 @@
       "canonical": "https://metix.ai/reports/series/microsoft-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "microsoft-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-20",
+      "lastmod": "2026-11-28",
       "title": "Ex-Microsoft Talent at Palantir (165) &amp; SpaceX Flow"
     },
     {
@@ -2673,7 +2673,7 @@
       "canonical": "https://metix.ai/reports/series/chime-company-teardown-2026",
       "kind": "series",
       "slug": "chime-company-teardown-2026",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-11-28",
       "title": "Chime Headcount by Role: 1,807 Staff (Software Engineer 341)"
     },
     {
@@ -2697,7 +2697,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at Datadog (280) &amp; MongoDB Flow"
     },
     {
@@ -2705,7 +2705,7 @@
       "canonical": "https://metix.ai/reports/series/instacart-market-entry-geo-2026",
       "kind": "series",
       "slug": "instacart-market-entry-geo-2026",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-11-28",
       "title": "Instacart Employees by Country: US (12,097) vs Canada (1,194)"
     },
     {
@@ -2721,7 +2721,7 @@
       "canonical": "https://metix.ai/reports/series/sec-eng-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "sec-eng-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-11-28",
       "title": "Security Engineer (Cybersecurity) Headcount: Palo Alto Networks (221) vs Fortinet (169)"
     },
     {
@@ -2729,7 +2729,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-17",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at SpaceX (362) &amp; Palantir Flow"
     },
     {
@@ -2745,7 +2745,7 @@
       "canonical": "https://metix.ai/reports/series/eng-mgr-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "eng-mgr-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-17",
+      "lastmod": "2026-11-28",
       "title": "Engineering Manager (Cybersecurity) Headcount: Palo Alto Networks (307) vs CrowdStrike (221)"
     },
     {
@@ -2753,7 +2753,7 @@
       "canonical": "https://metix.ai/reports/series/fde-employed-vs-open-2026",
       "kind": "series",
       "slug": "fde-employed-vs-open-2026",
-      "lastmod": "2026-11-17",
+      "lastmod": "2026-11-28",
       "title": "Forward Deployed Engineer Hiring vs Headcount: IBM (8.3×) &amp; Salesforce"
     },
     {
@@ -2761,7 +2761,7 @@
       "canonical": "https://metix.ai/reports/series/lyft-market-entry-geo-2026",
       "kind": "series",
       "slug": "lyft-market-entry-geo-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Lyft Employees by Country: United States (13,786) vs Canada (640)"
     },
     {
@@ -2777,7 +2777,7 @@
       "canonical": "https://metix.ai/reports/series/wiz-company-teardown-2026",
       "kind": "series",
       "slug": "wiz-company-teardown-2026",
-      "lastmod": "2026-11-17",
+      "lastmod": "2026-11-28",
       "title": "Wiz Headcount by Role: 2,086 Staff (Account Executive 290)"
     },
     {
@@ -2785,7 +2785,7 @@
       "canonical": "https://metix.ai/reports/series/ai-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "ai-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-15",
+      "lastmod": "2026-11-28",
       "title": "AI Engineer Hiring vs Headcount: IBM (44.6×) &amp; Microsoft"
     },
     {
@@ -2793,7 +2793,7 @@
       "canonical": "https://metix.ai/reports/series/autodesk-market-entry-geo-2026",
       "kind": "series",
       "slug": "autodesk-market-entry-geo-2026",
-      "lastmod": "2026-11-15",
+      "lastmod": "2026-11-28",
       "title": "Autodesk Employees by Country: United States (6,659) vs India (3,167)"
     },
     {
@@ -2801,7 +2801,7 @@
       "canonical": "https://metix.ai/reports/series/discord-company-teardown-2026",
       "kind": "series",
       "slug": "discord-company-teardown-2026",
-      "lastmod": "2026-11-15",
+      "lastmod": "2026-11-28",
       "title": "Discord Headcount by Role: 3,843 Staff (Software Engineer 289)"
     },
     {
@@ -2817,7 +2817,7 @@
       "canonical": "https://metix.ai/reports/series/meta-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "meta-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-15",
+      "lastmod": "2026-11-28",
       "title": "Ex-Meta Talent at Datadog (198) &amp; MongoDB Flow"
     },
     {
@@ -2833,7 +2833,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-arch-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "solutions-arch-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-15",
+      "lastmod": "2026-11-28",
       "title": "Solutions Architect (Cybersecurity) Headcount: Palo Alto Networks (129) vs Fortinet (56)"
     },
     {
@@ -2841,7 +2841,7 @@
       "canonical": "https://metix.ai/reports/series/apple-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "apple-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "title": "Ex-Apple Talent at SpaceX (185) &amp; Anduril Flow"
     },
     {
@@ -2849,7 +2849,7 @@
       "canonical": "https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026",
       "kind": "series",
       "slug": "financial-analyst-employed-vs-open-2026",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "title": "Financial Analyst Hiring vs Headcount: Oracle (28.9×) &amp; Amazon"
     },
     {
@@ -2857,7 +2857,7 @@
       "canonical": "https://metix.ai/reports/series/intuit-market-entry-geo-2026",
       "kind": "series",
       "slug": "intuit-market-entry-geo-2026",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "title": "Intuit Employees by Country: United States (18,562) vs India (2,750)"
     },
     {
@@ -2873,7 +2873,7 @@
       "canonical": "https://metix.ai/reports/series/rivian-company-teardown-2026",
       "kind": "series",
       "slug": "rivian-company-teardown-2026",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "title": "Rivian Headcount by Role: 10,087 Staff (Software Engineer 507)"
     },
     {
@@ -2881,7 +2881,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-eng-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "solutions-eng-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "title": "Solutions Engineer (Cybersecurity) Headcount: Okta (258) vs Palo Alto Networks (120)"
     },
     {
@@ -2897,7 +2897,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-fintech-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-fintech-talent-flow-2026",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at Coinbase (209) &amp; Robinhood Flow"
     },
     {
@@ -2913,7 +2913,7 @@
       "canonical": "https://metix.ai/reports/series/netflix-market-entry-geo-2026",
       "kind": "series",
       "slug": "netflix-market-entry-geo-2026",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-28",
       "title": "Netflix Employees by Country: US (14,367) vs UK (1,593)"
     },
     {
@@ -2921,7 +2921,7 @@
       "canonical": "https://metix.ai/reports/series/product-mgr-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "product-mgr-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-28",
       "title": "Product Manager (Cybersecurity): Palo Alto Networks (323) vs Okta (105)"
     },
     {
@@ -2929,7 +2929,7 @@
       "canonical": "https://metix.ai/reports/series/sales-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "sales-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-28",
       "title": "Sales Engineer Hiring vs Headcount: CrowdStrike (20.6×) &amp; Datadog"
     },
     {
@@ -2937,7 +2937,7 @@
       "canonical": "https://metix.ai/reports/series/sre-fintech-broad-peer-pack-2026",
       "kind": "series",
       "slug": "sre-fintech-broad-peer-pack-2026",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-28",
       "title": "SRE (Fintech) Headcount: Visa (425) vs Mastercard (363)"
     },
     {
@@ -2945,7 +2945,7 @@
       "canonical": "https://metix.ai/reports/series/zoom-company-teardown-2026",
       "kind": "series",
       "slug": "zoom-company-teardown-2026",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-28",
       "title": "Zoom Headcount by Role: 6,715 Staff (Account Executive 828)"
     },
     {
@@ -2953,7 +2953,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-autonomy-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-autonomy-talent-flow-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at Waymo (268) &amp; Zoox Flow"
     },
     {
@@ -2961,7 +2961,7 @@
       "canonical": "https://metix.ai/reports/series/billing-revops-swe-vendor-bench-2026",
       "kind": "series",
       "slug": "billing-revops-swe-vendor-bench-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "Billing &amp; RevOps Software Engineers: Stripe (3,247) vs Chargebee (270)"
     },
     {
@@ -2969,7 +2969,7 @@
       "canonical": "https://metix.ai/reports/series/compliance-analyst-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "compliance-analyst-fintech-peer-pack-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "Compliance Analyst (Fintech) Headcount: PayPal (184) vs Coinbase (164)"
     },
     {
@@ -2977,7 +2977,7 @@
       "canonical": "https://metix.ai/reports/series/infra-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "infra-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "Infrastructure Engineer Hiring vs Headcount: Amazon (21.5×) &amp; NVIDIA"
     },
     {
@@ -2985,7 +2985,7 @@
       "canonical": "https://metix.ai/reports/series/paypal-market-entry-geo-2026",
       "kind": "series",
       "slug": "paypal-market-entry-geo-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "PayPal Employees by Country: United States (12,776) vs India (7,439)"
     },
     {
@@ -2993,7 +2993,7 @@
       "canonical": "https://metix.ai/reports/series/roblox-company-teardown-2026",
       "kind": "series",
       "slug": "roblox-company-teardown-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "Roblox Headcount by Role: 5,577 Staff (Software Engineer 1,448)"
     },
     {
@@ -3001,7 +3001,7 @@
       "canonical": "https://metix.ai/reports/series/swe-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "swe-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-11-28",
       "title": "Software Engineer (Cybersecurity) Headcount: Palo Alto Networks (2,656) vs Zscaler (1,301)"
     },
     {
@@ -3009,7 +3009,7 @@
       "canonical": "https://metix.ai/reports/series/airbnb-market-entry-geo-2026",
       "kind": "series",
       "slug": "airbnb-market-entry-geo-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Airbnb Employees by Country: United States (12,144) vs India (2,763)"
     },
     {
@@ -3017,7 +3017,7 @@
       "canonical": "https://metix.ai/reports/series/fullstack-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "fullstack-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Full Stack Engineer Hiring vs Headcount: IBM (115.9×) &amp; Capital One"
     },
     {
@@ -3033,7 +3033,7 @@
       "canonical": "https://metix.ai/reports/series/microsoft-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "microsoft-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Ex-Microsoft Talent at Datadog (248) &amp; MongoDB Flow"
     },
     {
@@ -3041,7 +3041,7 @@
       "canonical": "https://metix.ai/reports/series/pinterest-company-teardown-2026",
       "kind": "series",
       "slug": "pinterest-company-teardown-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Pinterest Headcount by Role: 8,104 Staff (Software Engineer 1,336)"
     },
     {
@@ -3049,7 +3049,7 @@
       "canonical": "https://metix.ai/reports/series/pmm-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "pmm-fintech-peer-pack-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Product Marketing Manager (Fintech) Headcount: Stripe (41) vs Visa (27)"
     },
     {
@@ -3065,7 +3065,7 @@
       "canonical": "https://metix.ai/reports/series/cloud-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "cloud-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Cloud Engineer Hiring vs Headcount: Amazon (684.0×) &amp; Oracle"
     },
     {
@@ -3081,7 +3081,7 @@
       "canonical": "https://metix.ai/reports/series/l3harris-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "l3harris-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Ex-L3Harris Talent at SpaceX (152) &amp; Anduril Flow"
     },
     {
@@ -3089,7 +3089,7 @@
       "canonical": "https://metix.ai/reports/series/sales-eng-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "sales-eng-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Sales Engineer (Cybersecurity): CrowdStrike (373) vs Zscaler (361)"
     },
     {
@@ -3097,7 +3097,7 @@
       "canonical": "https://metix.ai/reports/series/samsara-company-teardown-2026",
       "kind": "series",
       "slug": "samsara-company-teardown-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Samsara Headcount by Role: 4,562 Staff (Account Executive 930)"
     },
     {
@@ -3105,7 +3105,7 @@
       "canonical": "https://metix.ai/reports/series/sdm-peer-pack-2026",
       "kind": "series",
       "slug": "sdm-peer-pack-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Software Development Manager Headcount: Oracle (908) vs IBM (415)"
     },
     {
@@ -3113,7 +3113,7 @@
       "canonical": "https://metix.ai/reports/series/staff-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "staff-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Staff Engineer (Fintech) Headcount: Visa (69) vs PayPal (59)"
     },
     {
@@ -3121,7 +3121,7 @@
       "canonical": "https://metix.ai/reports/series/stripe-adyen-fraud-risk-2026",
       "kind": "series",
       "slug": "stripe-adyen-fraud-risk-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "284 Stripe and Adyen fraud and financial-crime names"
     },
     {
@@ -3129,7 +3129,7 @@
       "canonical": "https://metix.ai/reports/series/support-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "support-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Support Engineer (Fintech) Headcount: PayPal (58) vs Capital One (46)"
     },
     {
@@ -3137,7 +3137,7 @@
       "canonical": "https://metix.ai/reports/series/visa-market-entry-geo-2026",
       "kind": "series",
       "slug": "visa-market-entry-geo-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Visa Employees by Country: United States (16,247) vs India (6,620)"
     },
     {
@@ -3145,7 +3145,7 @@
       "canonical": "https://metix.ai/reports/series/adobe-market-entry-geo-2026",
       "kind": "series",
       "slug": "adobe-market-entry-geo-2026",
-      "lastmod": "2026-11-09",
+      "lastmod": "2026-11-28",
       "title": "Adobe Employees by Country: United States (21,111) vs India (18,444)"
     },
     {
@@ -3153,7 +3153,7 @@
       "canonical": "https://metix.ai/reports/series/csm-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "csm-fintech-peer-pack-2026",
-      "lastmod": "2026-11-09",
+      "lastmod": "2026-11-28",
       "title": "Customer Success Manager (Fintech): PayPal (148) vs Visa (116)"
     },
     {
@@ -3161,7 +3161,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-09",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at Palo Alto Networks (316) &amp; CrowdStrike Flow"
     },
     {
@@ -3169,7 +3169,7 @@
       "canonical": "https://metix.ai/reports/series/ramp-company-teardown-2026",
       "kind": "series",
       "slug": "ramp-company-teardown-2026",
-      "lastmod": "2026-11-09",
+      "lastmod": "2026-11-28",
       "title": "Ramp Headcount by Role: 2,133 Staff (Software Engineer 373)"
     },
     {
@@ -3185,7 +3185,7 @@
       "canonical": "https://metix.ai/reports/series/staff-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "staff-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-09",
+      "lastmod": "2026-11-28",
       "title": "Staff Engineer Hiring vs Headcount: Palo Alto Networks (9.8×) &amp; Uber"
     },
     {
@@ -3193,7 +3193,7 @@
       "canonical": "https://metix.ai/reports/series/tam-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "tam-fintech-peer-pack-2026",
-      "lastmod": "2026-11-09",
+      "lastmod": "2026-11-28",
       "title": "Technical Account Manager (Fintech): Stripe (170) vs Visa (80)"
     },
     {
@@ -3201,7 +3201,7 @@
       "canonical": "https://metix.ai/reports/series/account-exec-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "account-exec-fintech-peer-pack-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "Account Executive (Fintech) Headcount: Stripe (691) vs PayPal (311)"
     },
     {
@@ -3209,7 +3209,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-fintech-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-fintech-talent-flow-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at Coinbase (517) &amp; Robinhood Flow"
     },
     {
@@ -3217,7 +3217,7 @@
       "canonical": "https://metix.ai/reports/series/brex-company-teardown-2026",
       "kind": "series",
       "slug": "brex-company-teardown-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "Brex Headcount by Role: 1,500 Staff (Software Engineer 254)"
     },
     {
@@ -3225,7 +3225,7 @@
       "canonical": "https://metix.ai/reports/series/chip-eda-swe-vendor-bench-2026",
       "kind": "series",
       "slug": "chip-eda-swe-vendor-bench-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "EDA &amp; Chip Tools Software Engineers: Siemens (5,766) vs Cadence (2,332)"
     },
     {
@@ -3233,7 +3233,7 @@
       "canonical": "https://metix.ai/reports/series/data-analyst-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "data-analyst-fintech-peer-pack-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "Data Analyst (Fintech) Headcount: Stripe (177) vs PayPal (157)"
     },
     {
@@ -3241,7 +3241,7 @@
       "canonical": "https://metix.ai/reports/series/platform-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "platform-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "Platform Engineer Hiring vs Headcount: IBM (52.8×) &amp; NVIDIA"
     },
     {
@@ -3249,7 +3249,7 @@
       "canonical": "https://metix.ai/reports/series/salesforce-market-entry-geo-2026",
       "kind": "series",
       "slug": "salesforce-market-entry-geo-2026",
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-11-28",
       "title": "Salesforce Employees by Country: US (38,938) vs India (18,063)"
     },
     {
@@ -3257,7 +3257,7 @@
       "canonical": "https://metix.ai/reports/series/devops-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "devops-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-07",
+      "lastmod": "2026-11-28",
       "title": "DevOps Engineer Hiring vs Headcount: IBM (120.1×) &amp; NVIDIA"
     },
     {
@@ -3265,7 +3265,7 @@
       "canonical": "https://metix.ai/reports/series/ibm-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "ibm-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-07",
+      "lastmod": "2026-11-28",
       "title": "Ex-IBM Talent at MongoDB (293) &amp; Datadog Flow"
     },
     {
@@ -3281,7 +3281,7 @@
       "canonical": "https://metix.ai/reports/series/product-designer-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "product-designer-fintech-peer-pack-2026",
-      "lastmod": "2026-11-07",
+      "lastmod": "2026-11-28",
       "title": "Product Designer (Fintech) Headcount: Stripe (100) vs Coinbase (74)"
     },
     {
@@ -3289,7 +3289,7 @@
       "canonical": "https://metix.ai/reports/series/tpm-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "tpm-fintech-peer-pack-2026",
-      "lastmod": "2026-11-07",
+      "lastmod": "2026-11-28",
       "title": "Technical Program Manager (Fintech): Stripe (72) vs PayPal (62)"
     },
     {
@@ -3297,7 +3297,7 @@
       "canonical": "https://metix.ai/reports/series/uber-market-entry-geo-2026",
       "kind": "series",
       "slug": "uber-market-entry-geo-2026",
-      "lastmod": "2026-11-07",
+      "lastmod": "2026-11-28",
       "title": "Uber Employees by Country: United States (46,071) vs Brazil (19,943)"
     },
     {
@@ -3305,7 +3305,7 @@
       "canonical": "https://metix.ai/reports/series/zoox-company-teardown-2026",
       "kind": "series",
       "slug": "zoox-company-teardown-2026",
-      "lastmod": "2026-11-07",
+      "lastmod": "2026-11-28",
       "title": "Zoox Headcount by Role: 4,410 Staff (Software Engineer 728)"
     },
     {
@@ -3313,7 +3313,7 @@
       "canonical": "https://metix.ai/reports/series/asana-company-teardown-2026",
       "kind": "series",
       "slug": "asana-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Asana Headcount by Role: 2,373 Staff (Software Engineer 417)"
     },
     {
@@ -3321,7 +3321,7 @@
       "canonical": "https://metix.ai/reports/series/data-analyst-employed-vs-open-2026",
       "kind": "series",
       "slug": "data-analyst-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Data Analyst Hiring vs Headcount: Amazon (396.3×) &amp; Capital One"
     },
     {
@@ -3329,7 +3329,7 @@
       "canonical": "https://metix.ai/reports/series/devops-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "devops-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "DevOps Engineer (Fintech): Capital One (450) vs Mastercard (218)"
     },
     {
@@ -3337,7 +3337,7 @@
       "canonical": "https://metix.ai/reports/series/fullstack-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "fullstack-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Full Stack Engineer (Fintech): Capital One (727) vs PayPal (175)"
     },
     {
@@ -3353,7 +3353,7 @@
       "canonical": "https://metix.ai/reports/series/linkedin-market-entry-geo-2026",
       "kind": "series",
       "slug": "linkedin-market-entry-geo-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "LinkedIn Employees by Country: United States (79,670) vs India (30,070)"
     },
     {
@@ -3361,7 +3361,7 @@
       "canonical": "https://metix.ai/reports/series/rtx-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "rtx-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-RTX Talent at SpaceX (307) &amp; Anduril Flow"
     },
     {
@@ -3369,7 +3369,7 @@
       "canonical": "https://metix.ai/reports/series/affirm-company-teardown-2026",
       "kind": "series",
       "slug": "affirm-company-teardown-2026",
-      "lastmod": "2026-11-05",
+      "lastmod": "2026-11-28",
       "title": "Affirm Headcount by Role: 2,687 Staff (Software Engineer 745)"
     },
     {
@@ -3377,7 +3377,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-05",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at Palo Alto Networks (473) &amp; CrowdStrike Flow"
     },
     {
@@ -3385,7 +3385,7 @@
       "canonical": "https://metix.ai/reports/series/be-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "be-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-05",
+      "lastmod": "2026-11-28",
       "title": "Backend Engineer (Fintech) Headcount: PayPal (59) vs Capital One (34)"
     },
     {
@@ -3401,7 +3401,7 @@
       "canonical": "https://metix.ai/reports/series/fe-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "fe-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-05",
+      "lastmod": "2026-11-28",
       "title": "Frontend Engineer (Fintech) Headcount: Capital One (76) vs PayPal (33)"
     },
     {
@@ -3409,7 +3409,7 @@
       "canonical": "https://metix.ai/reports/series/ibm-market-entry-geo-2026",
       "kind": "series",
       "slug": "ibm-market-entry-geo-2026",
-      "lastmod": "2026-11-05",
+      "lastmod": "2026-11-28",
       "title": "IBM Employees by Country: India (153,360) vs United States (97,321)"
     },
     {
@@ -3425,7 +3425,7 @@
       "canonical": "https://metix.ai/reports/series/block-company-teardown-2026",
       "kind": "series",
       "slug": "block-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Block Headcount by Role: 3,418 Staff (Software Engineer 563)"
     },
     {
@@ -3433,7 +3433,7 @@
       "canonical": "https://metix.ai/reports/series/cisco-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "cisco-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Cisco Talent at Cloudflare (348) &amp; Datadog Flow"
     },
     {
@@ -3449,7 +3449,7 @@
       "canonical": "https://metix.ai/reports/series/electrical-eng-peer-pack-2026",
       "kind": "series",
       "slug": "electrical-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Electrical Engineer Headcount: Apple (423) vs Tesla (158)"
     },
     {
@@ -3457,7 +3457,7 @@
       "canonical": "https://metix.ai/reports/series/figma-market-entry-geo-2026",
       "kind": "series",
       "slug": "figma-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Figma Employees by Country: US (1,881) vs UK (240)"
     },
     {
@@ -3465,7 +3465,7 @@
       "canonical": "https://metix.ai/reports/series/hrbp-peer-pack-2026",
       "kind": "series",
       "slug": "hrbp-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "HR Business Partner Headcount: Amazon (2,888) vs Microsoft (181)"
     },
     {
@@ -3473,7 +3473,7 @@
       "canonical": "https://metix.ai/reports/series/research-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "research-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Research Engineer Hiring vs Headcount: Meta (38.4×) &amp; NVIDIA"
     },
     {
@@ -3481,7 +3481,7 @@
       "canonical": "https://metix.ai/reports/series/bi-analytics-swe-vendor-bench-2026",
       "kind": "series",
       "slug": "bi-analytics-swe-vendor-bench-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "BI &amp; Analytics Software Engineer Headcount: Tableau (274) vs Qlik (262)"
     },
     {
@@ -3489,7 +3489,7 @@
       "canonical": "https://metix.ai/reports/series/canva-market-entry-geo-2026",
       "kind": "series",
       "slug": "canva-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Canva Employees by Country: Australia (3,331) vs United States (1,304)"
     },
     {
@@ -3497,7 +3497,7 @@
       "canonical": "https://metix.ai/reports/series/dropbox-company-teardown-2026",
       "kind": "series",
       "slug": "dropbox-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Dropbox Headcount by Role: 3,747 Staff (Software Engineer 722)"
     },
     {
@@ -3505,7 +3505,7 @@
       "canonical": "https://metix.ai/reports/series/financial-analyst-peer-pack-2026",
       "kind": "series",
       "slug": "financial-analyst-peer-pack-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Financial Analyst Headcount: Amazon (3,417) vs Google (576)"
     },
     {
@@ -3513,7 +3513,7 @@
       "canonical": "https://metix.ai/reports/series/ibm-to-ai-infra-talent-flow-2026",
       "kind": "series",
       "slug": "ibm-to-ai-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-IBM Talent at NVIDIA (1,215) &amp; CoreWeave Flow"
     },
     {
@@ -3521,7 +3521,7 @@
       "canonical": "https://metix.ai/reports/series/security-analyst-peer-pack-2026",
       "kind": "series",
       "slug": "security-analyst-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Security Analyst Headcount: IBM (773) vs Microsoft (199)"
     },
     {
@@ -3529,7 +3529,7 @@
       "canonical": "https://metix.ai/reports/series/tam-employed-vs-open-2026",
       "kind": "series",
       "slug": "tam-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Technical Account Manager Hiring vs Headcount: Amazon (522.2×)"
     },
     {
@@ -3537,7 +3537,7 @@
       "canonical": "https://metix.ai/reports/series/cloud-architect-peer-pack-2026",
       "kind": "series",
       "slug": "cloud-architect-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Cloud Architect Headcount: Oracle (877) vs Amazon (569)"
     },
     {
@@ -3545,7 +3545,7 @@
       "canonical": "https://metix.ai/reports/series/databricks-market-entry-geo-2026",
       "kind": "series",
       "slug": "databricks-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Databricks Employees by Country: United States (6,220) vs India (1,196)"
     },
     {
@@ -3553,7 +3553,7 @@
       "canonical": "https://metix.ai/reports/series/gusto-company-teardown-2026",
       "kind": "series",
       "slug": "gusto-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Gusto Headcount by Role: 3,394 Staff (Software Engineer 427)"
     },
     {
@@ -3561,7 +3561,7 @@
       "canonical": "https://metix.ai/reports/series/marketing-mgr-employed-vs-open-2026",
       "kind": "series",
       "slug": "marketing-mgr-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Marketing Manager Hiring vs Headcount: Salesforce (100.0×) &amp; Amazon"
     },
     {
@@ -3577,7 +3577,7 @@
       "canonical": "https://metix.ai/reports/series/microsoft-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "microsoft-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Microsoft Talent at Palo Alto Networks (514) &amp; CrowdStrike Flow"
     },
     {
@@ -3585,7 +3585,7 @@
       "canonical": "https://metix.ai/reports/series/technical-writer-peer-pack-2026",
       "kind": "series",
       "slug": "technical-writer-peer-pack-2026",
-      "lastmod": "2026-11-01",
+      "lastmod": "2026-11-28",
       "title": "Technical Writer Headcount: Google (401) vs Oracle (358)"
     },
     {
@@ -3593,7 +3593,7 @@
       "canonical": "https://metix.ai/reports/series/eng-mgr-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "eng-mgr-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Engineering Manager (Fintech) Headcount: PayPal (377) vs Stripe (289)"
     },
     {
@@ -3609,7 +3609,7 @@
       "canonical": "https://metix.ai/reports/series/partner-mgr-employed-vs-open-2026",
       "kind": "series",
       "slug": "partner-mgr-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Partner Manager Hiring vs Headcount: Amazon (10.4×) &amp; Datadog"
     },
     {
@@ -3617,7 +3617,7 @@
       "canonical": "https://metix.ai/reports/series/product-analyst-peer-pack-2026",
       "kind": "series",
       "slug": "product-analyst-peer-pack-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Product Analyst Headcount: Salesforce (41) vs Oracle (35)"
     },
     {
@@ -3625,7 +3625,7 @@
       "canonical": "https://metix.ai/reports/series/spotify-market-entry-geo-2026",
       "kind": "series",
       "slug": "spotify-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Spotify Employees by Country: US (136) vs UK (31)"
     },
     {
@@ -3633,7 +3633,7 @@
       "canonical": "https://metix.ai/reports/series/toast-company-teardown-2026",
       "kind": "series",
       "slug": "toast-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Toast Headcount by Role: 6,410 Staff (Account Executive 1,109)"
     },
     {
@@ -3641,7 +3641,7 @@
       "canonical": "https://metix.ai/reports/series/uber-to-fintech-talent-flow-2026",
       "kind": "series",
       "slug": "uber-to-fintech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Uber Talent at Coinbase (133) &amp; Robinhood Flow"
     },
     {
@@ -3649,7 +3649,7 @@
       "canonical": "https://metix.ai/reports/series/applied-scientist-employed-vs-open-2026",
       "kind": "series",
       "slug": "applied-scientist-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Applied Scientist Hiring vs Headcount: Microsoft (46.4×) &amp; Amazon"
     },
     {
@@ -3657,7 +3657,7 @@
       "canonical": "https://metix.ai/reports/series/cloudflare-market-entry-geo-2026",
       "kind": "series",
       "slug": "cloudflare-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Cloudflare Employees by Country: US (2,719) vs UK (589)"
     },
     {
@@ -3673,7 +3673,7 @@
       "canonical": "https://metix.ai/reports/series/release-eng-peer-pack-2026",
       "kind": "series",
       "slug": "release-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Release Engineer Headcount: Oracle (85) vs IBM (38)"
     },
     {
@@ -3689,7 +3689,7 @@
       "canonical": "https://metix.ai/reports/series/tesla-to-autonomy-talent-flow-2026",
       "kind": "series",
       "slug": "tesla-to-autonomy-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Tesla Talent at Zoox (273) &amp; Waymo Flow"
     },
     {
@@ -3697,7 +3697,7 @@
       "canonical": "https://metix.ai/reports/series/twilio-company-teardown-2026",
       "kind": "series",
       "slug": "twilio-company-teardown-2026",
-      "lastmod": "2026-11-04",
+      "lastmod": "2026-11-28",
       "title": "Twilio Headcount by Role: 5,768 Staff (Software Engineer 1,147)"
     },
     {
@@ -3705,7 +3705,7 @@
       "canonical": "https://metix.ai/reports/series/confluent-company-teardown-2026",
       "kind": "series",
       "slug": "confluent-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Confluent Headcount by Role: 3,243 Staff (Software Engineer 735)"
     },
     {
@@ -3713,7 +3713,7 @@
       "canonical": "https://metix.ai/reports/series/design-mgr-peer-pack-2026",
       "kind": "series",
       "slug": "design-mgr-peer-pack-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Design Manager Headcount: IBM (111) vs Adobe (89)"
     },
     {
@@ -3721,7 +3721,7 @@
       "canonical": "https://metix.ai/reports/series/okta-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "okta-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Okta Talent at Wiz (79) &amp; Palo Alto Networks Flow"
     },
     {
@@ -3729,7 +3729,7 @@
       "canonical": "https://metix.ai/reports/series/principal-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "principal-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Principal Engineer Hiring vs Headcount: Amazon (105.5×) &amp; Oracle"
     },
     {
@@ -3737,7 +3737,7 @@
       "canonical": "https://metix.ai/reports/series/shopify-market-entry-geo-2026",
       "kind": "series",
       "slug": "shopify-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Shopify Employees by Country: Canada (4,850) vs United States (3,293)"
     },
     {
@@ -3745,7 +3745,7 @@
       "canonical": "https://metix.ai/reports/series/swe-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "swe-fintech-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Software Engineer (Fintech) Headcount: PayPal (4,788) vs Stripe (2,770)"
     },
     {
@@ -3761,7 +3761,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-ai-infra-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-ai-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at NVIDIA (1,074) &amp; CoreWeave Flow"
     },
     {
@@ -3777,7 +3777,7 @@
       "canonical": "https://metix.ai/reports/series/plaid-company-teardown-2026",
       "kind": "series",
       "slug": "plaid-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Plaid Headcount by Role: 1,307 Staff (Software Engineer 245)"
     },
     {
@@ -3785,7 +3785,7 @@
       "canonical": "https://metix.ai/reports/series/program-mgr-employed-vs-open-2026",
       "kind": "series",
       "slug": "program-mgr-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Program Manager Hiring vs Headcount: Microsoft (106.6×) &amp; Amazon"
     },
     {
@@ -3793,7 +3793,7 @@
       "canonical": "https://metix.ai/reports/series/stripe-market-entry-geo-2026",
       "kind": "series",
       "slug": "stripe-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Stripe Employees by Country: United States (6,301) vs India (1,406)"
     },
     {
@@ -3809,7 +3809,7 @@
       "canonical": "https://metix.ai/reports/series/systems-eng-peer-pack-2026",
       "kind": "series",
       "slug": "systems-eng-peer-pack-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Systems Engineer Headcount: Cisco (938) vs IBM (552)"
     },
     {
@@ -3817,7 +3817,7 @@
       "canonical": "https://metix.ai/reports/series/meta-to-fintech-talent-flow-2026",
       "kind": "series",
       "slug": "meta-to-fintech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Meta Talent at Coinbase (188) &amp; Robinhood Flow"
     },
     {
@@ -3825,7 +3825,7 @@
       "canonical": "https://metix.ai/reports/series/openai-market-entry-geo-2026",
       "kind": "series",
       "slug": "openai-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "OpenAI Employees by Country: US (5,716) vs UK (237)"
     },
     {
@@ -3841,7 +3841,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "solutions-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Solutions Engineer Hiring vs Headcount: Databricks (36.9×) &amp; Snowflake"
     },
     {
@@ -3849,7 +3849,7 @@
       "canonical": "https://metix.ai/reports/series/swe-defense-tech-peer-pack-2026",
       "kind": "series",
       "slug": "swe-defense-tech-peer-pack-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Software Engineer (Defense Tech): Palantir (1,122) vs Anduril (947)"
     },
     {
@@ -3857,7 +3857,7 @@
       "canonical": "https://metix.ai/reports/series/zscaler-company-teardown-2026",
       "kind": "series",
       "slug": "zscaler-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Zscaler Headcount by Role: 8,621 Staff (Software Engineer 1,189)"
     },
     {
@@ -3865,7 +3865,7 @@
       "canonical": "https://metix.ai/reports/series/account-mgr-employed-vs-open-2026",
       "kind": "series",
       "slug": "account-mgr-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Account Manager Hiring vs Headcount: Microsoft (523.4×) &amp; Amazon"
     },
     {
@@ -3873,7 +3873,7 @@
       "canonical": "https://metix.ai/reports/series/anthropic-market-entry-geo-2026",
       "kind": "series",
       "slug": "anthropic-market-entry-geo-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Anthropic Employees by Country: US (2,849) vs UK (198)"
     },
     {
@@ -3881,7 +3881,7 @@
       "canonical": "https://metix.ai/reports/series/observability-sre-vendor-bench-2026",
       "kind": "series",
       "slug": "observability-sre-vendor-bench-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Observability SRE Headcount: Splunk (112) vs Elastic (56)"
     },
     {
@@ -3889,7 +3889,7 @@
       "canonical": "https://metix.ai/reports/series/partner-mgr-peer-pack-2026",
       "kind": "series",
       "slug": "partner-mgr-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Partner Manager Headcount: ServiceNow (136) vs SAP (127)"
     },
     {
@@ -3897,7 +3897,7 @@
       "canonical": "https://metix.ai/reports/series/servicenow-company-teardown-2026",
       "kind": "series",
       "slug": "servicenow-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "ServiceNow Headcount by Role: 29,127 Staff (Software Engineer 4,279)"
     },
     {
@@ -3905,7 +3905,7 @@
       "canonical": "https://metix.ai/reports/series/splunk-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "splunk-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Splunk Talent at Palo Alto Networks (169) &amp; CrowdStrike Flow"
     },
     {
@@ -3913,7 +3913,7 @@
       "canonical": "https://metix.ai/reports/series/swe-autonomy-peer-pack-2026",
       "kind": "series",
       "slug": "swe-autonomy-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Software Engineer (Autonomy) Headcount: Tesla (2,033) vs Waymo (1,107)"
     },
     {
@@ -3921,7 +3921,7 @@
       "canonical": "https://metix.ai/reports/series/apple-to-autonomy-talent-flow-2026",
       "kind": "series",
       "slug": "apple-to-autonomy-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Apple Talent at Zoox (174) &amp; Waymo Flow"
     },
     {
@@ -3929,7 +3929,7 @@
       "canonical": "https://metix.ai/reports/series/csm-employed-vs-open-2026",
       "kind": "series",
       "slug": "csm-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Customer Success Manager Hiring vs Headcount: Salesforce (33.8×)"
     },
     {
@@ -3937,7 +3937,7 @@
       "canonical": "https://metix.ai/reports/series/data-architect-peer-pack-2026",
       "kind": "series",
       "slug": "data-architect-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Data Architect Headcount: IBM (250) vs Adobe (63)"
     },
     {
@@ -3945,7 +3945,7 @@
       "canonical": "https://metix.ai/reports/series/palo-alto-networks-company-teardown-2026",
       "kind": "series",
       "slug": "palo-alto-networks-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Palo Alto Networks Headcount by Role: 18,339 Mapped Staff"
     },
     {
@@ -3961,7 +3961,7 @@
       "canonical": "https://metix.ai/reports/series/boeing-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "boeing-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Boeing Talent at SpaceX (367) &amp; Anduril Flow"
     },
     {
@@ -3969,7 +3969,7 @@
       "canonical": "https://metix.ai/reports/series/product-mgr-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "product-mgr-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Product Manager (Fintech) Headcount: PayPal (776) vs Stripe (199)"
     },
     {
@@ -3977,7 +3977,7 @@
       "canonical": "https://metix.ai/reports/series/robinhood-company-teardown-2026",
       "kind": "series",
       "slug": "robinhood-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Robinhood Headcount by Role: 3,551 Staff (Software Engineer 599)"
     },
     {
@@ -3985,7 +3985,7 @@
       "canonical": "https://metix.ai/reports/series/sdr-employed-vs-open-2026",
       "kind": "series",
       "slug": "sdr-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "SDR Hiring vs Headcount: Salesforce (246.1×) &amp; Okta"
     },
     {
@@ -3993,7 +3993,7 @@
       "canonical": "https://metix.ai/reports/series/sourcer-peer-pack-2026",
       "kind": "series",
       "slug": "sourcer-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Sourcer Headcount: Uber (96) vs IBM (89)"
     },
     {
@@ -4001,7 +4001,7 @@
       "canonical": "https://metix.ai/reports/series/business-analyst-peer-pack-2026",
       "kind": "series",
       "slug": "business-analyst-peer-pack-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Business Analyst Headcount: IBM (3,187) vs Oracle (1,406)"
     },
     {
@@ -4009,7 +4009,7 @@
       "canonical": "https://metix.ai/reports/series/data-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "data-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Data Engineer (Fintech) Headcount: PayPal (344) vs Block (47)"
     },
     {
@@ -4017,7 +4017,7 @@
       "canonical": "https://metix.ai/reports/series/network-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "network-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Network Engineer Hiring vs Headcount: Microsoft (270.0×) &amp; Meta"
     },
     {
@@ -4025,7 +4025,7 @@
       "canonical": "https://metix.ai/reports/series/okta-company-teardown-2026",
       "kind": "series",
       "slug": "okta-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Okta Headcount by Role: 6,867 Staff (Software Engineer 807)"
     },
     {
@@ -4033,7 +4033,7 @@
       "canonical": "https://metix.ai/reports/series/salesforce-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "salesforce-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Salesforce Talent at Datadog (198) &amp; MongoDB Flow"
     },
     {
@@ -4049,7 +4049,7 @@
       "canonical": "https://metix.ai/reports/series/datadog-company-teardown-2026",
       "kind": "series",
       "slug": "datadog-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Datadog Headcount by Role: 8,488 Staff (Software Engineer 2,187)"
     },
     {
@@ -4057,7 +4057,7 @@
       "canonical": "https://metix.ai/reports/series/microsoft-to-ai-infra-talent-flow-2026",
       "kind": "series",
       "slug": "microsoft-to-ai-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Microsoft Talent at NVIDIA (1,304) &amp; CoreWeave Flow"
     },
     {
@@ -4065,7 +4065,7 @@
       "canonical": "https://metix.ai/reports/series/perf-eng-peer-pack-2026",
       "kind": "series",
       "slug": "perf-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Performance Engineer Headcount: NVIDIA (118) vs IBM (107)"
     },
     {
@@ -4073,7 +4073,7 @@
       "canonical": "https://metix.ai/reports/series/pmm-employed-vs-open-2026",
       "kind": "series",
       "slug": "pmm-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Product Marketing Manager Hiring vs Headcount: Microsoft (169.8×)"
     },
     {
@@ -4081,7 +4081,7 @@
       "canonical": "https://metix.ai/reports/series/account-exec-employed-vs-open-2026",
       "kind": "series",
       "slug": "account-exec-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Account Executive Hiring vs Headcount: Amazon (61.5×) &amp; Salesforce"
     },
     {
@@ -4089,7 +4089,7 @@
       "canonical": "https://metix.ai/reports/series/ai-eng-peer-pack-2026",
       "kind": "series",
       "slug": "ai-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "AI Engineer Headcount: IBM (778) vs NVIDIA (96)"
     },
     {
@@ -4097,7 +4097,7 @@
       "canonical": "https://metix.ai/reports/series/cloudflare-company-teardown-2026",
       "kind": "series",
       "slug": "cloudflare-company-teardown-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Cloudflare Headcount by Role: 5,355 Staff (Account Executive 565)"
     },
     {
@@ -4105,7 +4105,7 @@
       "canonical": "https://metix.ai/reports/series/sec-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "sec-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Security Engineer (Fintech) Headcount: PayPal (138) vs Coinbase (53)"
     },
     {
@@ -4113,7 +4113,7 @@
       "canonical": "https://metix.ai/reports/series/uber-to-autonomy-talent-flow-2026",
       "kind": "series",
       "slug": "uber-to-autonomy-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Uber Talent at Aurora (357) &amp; Waymo Flow"
     },
     {
@@ -4121,7 +4121,7 @@
       "canonical": "https://metix.ai/reports/series/jpmorgan-chase-to-fintech-talent-flow-2026",
       "kind": "series",
       "slug": "jpmorgan-chase-to-fintech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-JPMorgan Chase Talent at Coinbase (120) &amp; Robinhood Flow"
     },
     {
@@ -4129,7 +4129,7 @@
       "canonical": "https://metix.ai/reports/series/recruiter-employed-vs-open-2026",
       "kind": "series",
       "slug": "recruiter-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Recruiter Hiring vs Headcount: Microsoft (153.9×) &amp; Amazon"
     },
     {
@@ -4137,7 +4137,7 @@
       "canonical": "https://metix.ai/reports/series/sdet-peer-pack-2026",
       "kind": "series",
       "slug": "sdet-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "SDET Headcount: IBM (500) vs Oracle (368)"
     },
     {
@@ -4145,7 +4145,7 @@
       "canonical": "https://metix.ai/reports/series/tam-data-infra-peer-pack-2026",
       "kind": "series",
       "slug": "tam-data-infra-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Technical Account Manager (Data Infra): Datadog (72) vs Cloudflare (32)"
     },
     {
@@ -4153,7 +4153,7 @@
       "canonical": "https://metix.ai/reports/series/workday-company-teardown-2026",
       "kind": "series",
       "slug": "workday-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Workday Headcount by Role: 20,583 Staff (Software Engineer 3,116)"
     },
     {
@@ -4161,7 +4161,7 @@
       "canonical": "https://metix.ai/reports/series/director-eng-peer-pack-2026",
       "kind": "series",
       "slug": "director-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Director of Engineering Headcount: Salesforce (173) vs Oracle (163)"
     },
     {
@@ -4169,7 +4169,7 @@
       "canonical": "https://metix.ai/reports/series/hubspot-company-teardown-2026",
       "kind": "series",
       "slug": "hubspot-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "HubSpot Headcount by Role: 10,599 Staff (Account Executive 1,548)"
     },
     {
@@ -4177,7 +4177,7 @@
       "canonical": "https://metix.ai/reports/series/ibm-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "ibm-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-IBM Talent at Palo Alto Networks (658) &amp; CrowdStrike Flow"
     },
     {
@@ -4185,7 +4185,7 @@
       "canonical": "https://metix.ai/reports/series/ml-eng-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "ml-eng-fintech-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "ML Engineer (Fintech) Headcount: PayPal (236) vs Block (101)"
     },
     {
@@ -4193,7 +4193,7 @@
       "canonical": "https://metix.ai/reports/series/systems-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "systems-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Systems Engineer Hiring vs Headcount: Cisco (85.3×) &amp; Amazon"
     },
     {
@@ -4201,7 +4201,7 @@
       "canonical": "https://metix.ai/reports/series/account-exec-security-vendors-peer-pack-2026",
       "kind": "series",
       "slug": "account-exec-security-vendors-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Account Executive (Cybersecurity): Zscaler (449) vs CrowdStrike (422)"
     },
     {
@@ -4209,7 +4209,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-consultant-peer-pack-2026",
       "kind": "series",
       "slug": "solutions-consultant-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Solutions Consultant Headcount: Adobe (445) vs ServiceNow (234)"
     },
     {
@@ -4217,7 +4217,7 @@
       "canonical": "https://metix.ai/reports/series/support-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "support-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Support Engineer Hiring vs Headcount: Microsoft (278.7×) &amp; Amazon"
     },
     {
@@ -4225,7 +4225,7 @@
       "canonical": "https://metix.ai/reports/series/tesla-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "tesla-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Tesla Talent at SpaceX (508) &amp; Anduril Flow"
     },
     {
@@ -4233,7 +4233,7 @@
       "canonical": "https://metix.ai/reports/series/waymo-company-teardown-2026",
       "kind": "series",
       "slug": "waymo-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Waymo Headcount by Role: 3,356 Staff (Software Engineer 1,107)"
     },
     {
@@ -4241,7 +4241,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-ai-infra-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-ai-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at NVIDIA (1,087) &amp; CoreWeave Flow"
     },
     {
@@ -4249,7 +4249,7 @@
       "canonical": "https://metix.ai/reports/series/coinbase-company-teardown-2026",
       "kind": "series",
       "slug": "coinbase-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Coinbase Headcount by Role: 6,396 Staff (Software Engineer 1,370)"
     },
     {
@@ -4257,7 +4257,7 @@
       "canonical": "https://metix.ai/reports/series/hardware-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "hardware-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Hardware Engineer Hiring vs Headcount: Microsoft (70.4×) &amp; Cisco"
     },
     {
@@ -4273,7 +4273,7 @@
       "canonical": "https://metix.ai/reports/series/security-architect-peer-pack-2026",
       "kind": "series",
       "slug": "security-architect-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Security Architect Headcount: IBM (339) vs Cisco (128)"
     },
     {
@@ -4281,7 +4281,7 @@
       "canonical": "https://metix.ai/reports/series/crowdstrike-company-teardown-2026",
       "kind": "series",
       "slug": "crowdstrike-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "CrowdStrike Headcount by Role: 9,362 Staff (Software Engineer 774)"
     },
     {
@@ -4289,7 +4289,7 @@
       "canonical": "https://metix.ai/reports/series/dba-peer-pack-2026",
       "kind": "series",
       "slug": "dba-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Database Administrator Headcount: IBM (2,136) vs Oracle (1,174)"
     },
     {
@@ -4297,7 +4297,7 @@
       "canonical": "https://metix.ai/reports/series/oracle-to-devtools-talent-flow-2026",
       "kind": "series",
       "slug": "oracle-to-devtools-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Oracle Talent at MongoDB (329) &amp; Datadog Flow"
     },
     {
@@ -4305,7 +4305,7 @@
       "canonical": "https://metix.ai/reports/series/research-eng-ai-labs-peer-pack-2026",
       "kind": "series",
       "slug": "research-eng-ai-labs-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Research Engineer (AI Labs) Headcount: Meta (440) vs NVIDIA (91)"
     },
     {
@@ -4313,7 +4313,7 @@
       "canonical": "https://metix.ai/reports/series/software-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "software-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Software Engineer Hiring vs Headcount: Amazon (568.5×) &amp; Microsoft"
     },
     {
@@ -4321,7 +4321,7 @@
       "canonical": "https://metix.ai/reports/series/data-scientist-fintech-peer-pack-2026",
       "kind": "series",
       "slug": "data-scientist-fintech-peer-pack-2026",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-11-28",
       "title": "Data Scientist (Fintech) Headcount: PayPal (561) vs Stripe (99)"
     },
     {
@@ -4329,7 +4329,7 @@
       "canonical": "https://metix.ai/reports/series/designer-employed-vs-open-2026",
       "kind": "series",
       "slug": "designer-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Designer Hiring vs Headcount: Microsoft (702.0×) &amp; Amazon"
     },
     {
@@ -4337,7 +4337,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-autonomy-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-autonomy-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at Waymo (800) &amp; Zoox Flow"
     },
     {
@@ -4345,7 +4345,7 @@
       "canonical": "https://metix.ai/reports/series/palantir-company-teardown-2026",
       "kind": "series",
       "slug": "palantir-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Palantir Headcount by Role: 4,665 Staff (Software Engineer 1,122)"
     },
     {
@@ -4353,7 +4353,7 @@
       "canonical": "https://metix.ai/reports/series/tech-writer-peer-pack-2026",
       "kind": "series",
       "slug": "tech-writer-peer-pack-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Technical Writer Headcount: Oracle (358) vs Salesforce (280)"
     },
     {
@@ -4361,7 +4361,7 @@
       "canonical": "https://metix.ai/reports/series/atlassian-company-teardown-2026",
       "kind": "series",
       "slug": "atlassian-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Atlassian Headcount by Role: 17,909 Staff (Software Engineer 4,809)"
     },
     {
@@ -4369,7 +4369,7 @@
       "canonical": "https://metix.ai/reports/series/cisco-to-security-vendors-talent-flow-2026",
       "kind": "series",
       "slug": "cisco-to-security-vendors-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Cisco Talent at Palo Alto Networks (1,687) &amp; Zscaler Flow"
     },
     {
@@ -4377,7 +4377,7 @@
       "canonical": "https://metix.ai/reports/series/program-mgr-peer-pack-2026",
       "kind": "series",
       "slug": "program-mgr-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Program Manager Headcount: IBM (2,989) vs Oracle (2,569)"
     },
     {
@@ -4385,7 +4385,7 @@
       "canonical": "https://metix.ai/reports/series/research-scientist-employed-vs-open-2026",
       "kind": "series",
       "slug": "research-scientist-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Research Scientist Hiring vs Headcount: Amazon (59.8×) &amp; Meta"
     },
     {
@@ -4393,7 +4393,7 @@
       "canonical": "https://metix.ai/reports/series/figma-company-teardown-2026",
       "kind": "series",
       "slug": "figma-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Figma Headcount by Role: 3,322 Staff (Software Engineer 505)"
     },
     {
@@ -4401,7 +4401,7 @@
       "canonical": "https://metix.ai/reports/series/goldman-sachs-to-fintech-talent-flow-2026",
       "kind": "series",
       "slug": "goldman-sachs-to-fintech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Goldman Sachs Talent at Coinbase (143) &amp; Robinhood Flow"
     },
     {
@@ -4409,7 +4409,7 @@
       "canonical": "https://metix.ai/reports/series/ml-eng-autonomy-peer-pack-2026",
       "kind": "series",
       "slug": "ml-eng-autonomy-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "ML Engineer (Autonomy) Headcount: NVIDIA (201) vs Tesla (143)"
     },
     {
@@ -4417,7 +4417,7 @@
       "canonical": "https://metix.ai/reports/series/software-architect-peer-pack-2026",
       "kind": "series",
       "slug": "software-architect-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Software Architect Headcount: IBM (513) vs SAP (248)"
     },
     {
@@ -4425,7 +4425,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-arch-employed-vs-open-2026",
       "kind": "series",
       "slug": "solutions-arch-employed-vs-open-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Solutions Architect Hiring vs Headcount: Amazon (133.2×) &amp; Databricks"
     },
     {
@@ -4433,7 +4433,7 @@
       "canonical": "https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026",
       "kind": "series",
       "slug": "account-exec-data-infra-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Account Executive (Data Infra): Databricks (1,403) vs Datadog (1,137)"
     },
     {
@@ -4441,7 +4441,7 @@
       "canonical": "https://metix.ai/reports/series/northrop-grumman-to-defense-tech-talent-flow-2026",
       "kind": "series",
       "slug": "northrop-grumman-to-defense-tech-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Northrop Grumman Talent at Anduril (522) &amp; SpaceX Flow"
     },
     {
@@ -4449,7 +4449,7 @@
       "canonical": "https://metix.ai/reports/series/qa-eng-peer-pack-2026",
       "kind": "series",
       "slug": "qa-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "QA Engineer Headcount: IBM (1,928) vs Oracle (1,455)"
     },
     {
@@ -4457,7 +4457,7 @@
       "canonical": "https://metix.ai/reports/series/rippling-company-teardown-2026",
       "kind": "series",
       "slug": "rippling-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Rippling Headcount by Role: 5,606 Staff (Software Engineer 874)"
     },
     {
@@ -4465,7 +4465,7 @@
       "canonical": "https://metix.ai/reports/series/tpm-employed-vs-open-2026",
       "kind": "series",
       "slug": "tpm-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Technical Program Manager Hiring vs Headcount: Microsoft (69.6×)"
     },
     {
@@ -4473,7 +4473,7 @@
       "canonical": "https://metix.ai/reports/series/analytics-eng-peer-pack-2026",
       "kind": "series",
       "slug": "analytics-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Analytics Engineer Headcount: Netflix (119) vs Airbnb (44)"
     },
     {
@@ -4481,7 +4481,7 @@
       "canonical": "https://metix.ai/reports/series/data-scientist-employed-vs-open-2026",
       "kind": "series",
       "slug": "data-scientist-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Data Scientist Hiring vs Headcount: Microsoft (104.2×) &amp; Meta"
     },
     {
@@ -4489,7 +4489,7 @@
       "canonical": "https://metix.ai/reports/series/impl-eng-peer-pack-2026",
       "kind": "series",
       "slug": "impl-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Implementation Engineer Headcount: Google (161) vs Meta (26)"
     },
     {
@@ -4497,7 +4497,7 @@
       "canonical": "https://metix.ai/reports/series/snowflake-company-teardown-2026",
       "kind": "series",
       "slug": "snowflake-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Snowflake Headcount by Role: 9,579 Staff (Software Engineer 1,675)"
     },
     {
@@ -4505,7 +4505,7 @@
       "canonical": "https://metix.ai/reports/series/uber-to-data-infra-talent-flow-2026",
       "kind": "series",
       "slug": "uber-to-data-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Uber Talent at Stripe (206) &amp; Databricks Flow"
     },
     {
@@ -4513,7 +4513,7 @@
       "canonical": "https://metix.ai/reports/series/apple-to-frontier-labs-talent-flow-2026",
       "kind": "series",
       "slug": "apple-to-frontier-labs-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Apple Talent at OpenAI (431) &amp; Anthropic Flow"
     },
     {
@@ -4521,7 +4521,7 @@
       "canonical": "https://metix.ai/reports/series/databricks-company-teardown-2026",
       "kind": "series",
       "slug": "databricks-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Databricks Headcount by Role: 11,373 Staff (Software Engineer 1,985)"
     },
     {
@@ -4529,7 +4529,7 @@
       "canonical": "https://metix.ai/reports/series/infra-eng-peer-pack-2026",
       "kind": "series",
       "slug": "infra-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Infrastructure Engineer Headcount: NVIDIA (113) vs Amazon (100)"
     },
     {
@@ -4537,7 +4537,7 @@
       "canonical": "https://metix.ai/reports/series/principal-eng-peer-pack-2026",
       "kind": "series",
       "slug": "principal-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Principal Engineer Headcount: Amazon (844) vs Oracle (682)"
     },
     {
@@ -4545,7 +4545,7 @@
       "canonical": "https://metix.ai/reports/series/sec-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "sec-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Security Engineer Hiring vs Headcount: Microsoft (69.0×) &amp; Amazon"
     },
     {
@@ -4553,7 +4553,7 @@
       "canonical": "https://metix.ai/reports/series/eng-manager-employed-vs-open-2026",
       "kind": "series",
       "slug": "eng-manager-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Engineering Manager Hiring vs Headcount: Meta (399.5×) &amp; Microsoft"
     },
     {
@@ -4561,7 +4561,7 @@
       "canonical": "https://metix.ai/reports/series/fullstack-eng-peer-pack-2026",
       "kind": "series",
       "slug": "fullstack-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Full Stack Engineer Headcount: Google (392) vs Amazon (386)"
     },
     {
@@ -4569,7 +4569,7 @@
       "canonical": "https://metix.ai/reports/series/microsoft-to-data-infra-talent-flow-2026",
       "kind": "series",
       "slug": "microsoft-to-data-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Microsoft Talent at Databricks (873) &amp; Snowflake Flow"
     },
     {
@@ -4577,7 +4577,7 @@
       "canonical": "https://metix.ai/reports/series/staff-eng-peer-pack-2026",
       "kind": "series",
       "slug": "staff-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Staff Engineer Headcount: Google (205) vs IBM (149)"
     },
     {
@@ -4585,7 +4585,7 @@
       "canonical": "https://metix.ai/reports/series/stripe-company-teardown-2026",
       "kind": "series",
       "slug": "stripe-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Stripe Headcount by Role: 11,452 Staff (Software Engineer 2,770)"
     },
     {
@@ -4593,7 +4593,7 @@
       "canonical": "https://metix.ai/reports/series/amazon-to-data-infra-talent-flow-2026",
       "kind": "series",
       "slug": "amazon-to-data-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Amazon Talent at Databricks (1,379) &amp; Stripe Flow"
     },
     {
@@ -4601,7 +4601,7 @@
       "canonical": "https://metix.ai/reports/series/appsec-eng-peer-pack-2026",
       "kind": "series",
       "slug": "appsec-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "AppSec Engineer Headcount: Amazon (117) vs Salesforce (54)"
     },
     {
@@ -4609,7 +4609,7 @@
       "canonical": "https://metix.ai/reports/series/mobile-eng-peer-pack-2026",
       "kind": "series",
       "slug": "mobile-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Mobile Engineer Headcount: Microsoft (161) vs Amazon (91)"
     },
     {
@@ -4617,7 +4617,7 @@
       "canonical": "https://metix.ai/reports/series/nvidia-company-teardown-2026",
       "kind": "series",
       "slug": "nvidia-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "NVIDIA Headcount by Role: 39,150 Staff (Software Engineer 6,875)"
     },
     {
@@ -4625,7 +4625,7 @@
       "canonical": "https://metix.ai/reports/series/pm-employed-vs-open-2026",
       "kind": "series",
       "slug": "pm-employed-vs-open-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Product Manager Hiring vs Headcount: Meta (42.9×) &amp; Google"
     },
     {
@@ -4633,7 +4633,7 @@
       "canonical": "https://metix.ai/reports/series/meta-to-data-infra-talent-flow-2026",
       "kind": "series",
       "slug": "meta-to-data-infra-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Meta Talent at Stripe (476) &amp; Databricks Flow"
     },
     {
@@ -4641,7 +4641,7 @@
       "canonical": "https://metix.ai/reports/series/openai-company-teardown-2026",
       "kind": "series",
       "slug": "openai-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "OpenAI Headcount by Role: 7,242 Staff (Member of Technical Staff 1,973)"
     },
     {
@@ -4649,7 +4649,7 @@
       "canonical": "https://metix.ai/reports/series/platform-eng-peer-pack-2026",
       "kind": "series",
       "slug": "platform-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Platform Engineer Headcount: Microsoft (42) vs NVIDIA (29)"
     },
     {
@@ -4657,7 +4657,7 @@
       "canonical": "https://metix.ai/reports/series/sre-employed-vs-open-2026",
       "kind": "series",
       "slug": "sre-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Site Reliability Engineer Hiring vs Headcount: Amazon (31.0×) &amp; Google"
     },
     {
@@ -4665,7 +4665,7 @@
       "canonical": "https://metix.ai/reports/series/support-eng-peer-pack-2026",
       "kind": "series",
       "slug": "support-eng-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Support Engineer Headcount: Twilio (252) vs Datadog (176)"
     },
     {
@@ -4673,7 +4673,7 @@
       "canonical": "https://metix.ai/reports/series/anthropic-company-teardown-2026",
       "kind": "series",
       "slug": "anthropic-company-teardown-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Anthropic Headcount by Role: 3,527 Mapped Staff"
     },
     {
@@ -4681,7 +4681,7 @@
       "canonical": "https://metix.ai/reports/series/data-analyst-peer-pack-2026",
       "kind": "series",
       "slug": "data-analyst-peer-pack-2026",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-11-28",
       "title": "Data Analyst Headcount: Amazon (2,910) vs Google (1,413)"
     },
     {
@@ -4689,7 +4689,7 @@
       "canonical": "https://metix.ai/reports/series/google-to-frontier-labs-talent-flow-2026",
       "kind": "series",
       "slug": "google-to-frontier-labs-talent-flow-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Ex-Google Talent at OpenAI (1,156) &amp; Anthropic Flow"
     },
     {
@@ -4697,7 +4697,7 @@
       "canonical": "https://metix.ai/reports/series/ml-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "ml-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Machine Learning Engineer Hiring vs Headcount: Meta (484.8×) &amp; Google"
     },
     {
@@ -4705,7 +4705,7 @@
       "canonical": "https://metix.ai/reports/series/tech-recruiter-peer-pack-2026",
       "kind": "series",
       "slug": "tech-recruiter-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Technical Recruiter Headcount: Amazon (1,132) vs Google (567)"
     },
     {
@@ -4713,7 +4713,7 @@
       "canonical": "https://metix.ai/reports/series/be-eng-peer-pack-2026",
       "kind": "series",
       "slug": "be-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Backend Engineer Headcount: LinkedIn (88) vs Shopify (49)"
     },
     {
@@ -4721,7 +4721,7 @@
       "canonical": "https://metix.ai/reports/series/ce-peer-pack-2026",
       "kind": "series",
       "slug": "ce-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Customer Engineer Headcount: Google (1,884) vs Microsoft (622)"
     },
     {
@@ -4729,7 +4729,7 @@
       "canonical": "https://metix.ai/reports/series/cloud-eng-peer-pack-2026",
       "kind": "series",
       "slug": "cloud-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Cloud Engineer Headcount: Amazon (1,441) vs Microsoft (467)"
     },
     {
@@ -4737,7 +4737,7 @@
       "canonical": "https://metix.ai/reports/series/devops-eng-peer-pack-2026",
       "kind": "series",
       "slug": "devops-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "DevOps Engineer Headcount: Amazon (560) vs Microsoft (296)"
     },
     {
@@ -4745,7 +4745,7 @@
       "canonical": "https://metix.ai/reports/series/fe-eng-peer-pack-2026",
       "kind": "series",
       "slug": "fe-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Frontend Engineer Headcount: Google (384) vs Meta (204)"
     },
     {
@@ -4753,7 +4753,7 @@
       "canonical": "https://metix.ai/reports/series/android-eng-peer-pack-2026",
       "kind": "series",
       "slug": "android-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Android Engineer Headcount: Google (345) vs Meta (61)"
     },
     {
@@ -4761,7 +4761,7 @@
       "canonical": "https://metix.ai/reports/series/fde-peer-pack-2026",
       "kind": "series",
       "slug": "fde-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Forward Deployed Engineer Headcount: Palantir (576) vs Meta (96)"
     },
     {
@@ -4769,7 +4769,7 @@
       "canonical": "https://metix.ai/reports/series/fw-eng-peer-pack-2026",
       "kind": "series",
       "slug": "fw-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Firmware Engineer Headcount: Apple (820) vs Qualcomm (521)"
     },
     {
@@ -4777,7 +4777,7 @@
       "canonical": "https://metix.ai/reports/series/hw-eng-peer-pack-2026",
       "kind": "series",
       "slug": "hw-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Hardware Engineer Headcount: Apple (828) vs Qualcomm (432)"
     },
     {
@@ -4785,7 +4785,7 @@
       "canonical": "https://metix.ai/reports/series/uxr-peer-pack-2026",
       "kind": "series",
       "slug": "uxr-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "UX Researcher Headcount: Google (1,121) vs Meta (634)"
     },
     {
@@ -4793,7 +4793,7 @@
       "canonical": "https://metix.ai/reports/series/data-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "data-eng-employed-vs-open-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Data Engineer Hiring vs Headcount: Airbnb (79.0×) &amp; Netflix"
     },
     {
@@ -4801,7 +4801,7 @@
       "canonical": "https://metix.ai/reports/series/data-eng-peer-pack-2026",
       "kind": "series",
       "slug": "data-eng-peer-pack-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-28",
       "title": "Data Engineer Headcount: Netflix (173) vs Uber (89)"
     },
     {
@@ -4809,7 +4809,7 @@
       "canonical": "https://metix.ai/reports/series/ios-eng-peer-pack-2026",
       "kind": "series",
       "slug": "ios-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "iOS Engineer Headcount: Apple (367) vs Meta (83)"
     },
     {
@@ -4817,7 +4817,7 @@
       "canonical": "https://metix.ai/reports/series/product-mgr-peer-pack-2026",
       "kind": "series",
       "slug": "product-mgr-peer-pack-2026",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "title": "Product Manager Headcount: Google (4,099) vs Meta (2,657)"
     },
     {
@@ -4825,7 +4825,7 @@
       "canonical": "https://metix.ai/reports/series/sales-eng-peer-pack-2026",
       "kind": "series",
       "slug": "sales-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Sales Engineer Headcount: Snowflake (328) vs Cisco (114)"
     },
     {
@@ -4833,7 +4833,7 @@
       "canonical": "https://metix.ai/reports/series/tpm-peer-pack-2026",
       "kind": "series",
       "slug": "tpm-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Technical Program Manager Headcount: Amazon (5,100) vs Google (3,831)"
     },
     {
@@ -4841,7 +4841,7 @@
       "canonical": "https://metix.ai/reports/series/applied-scientist-peer-pack-2026",
       "kind": "series",
       "slug": "applied-scientist-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Applied Scientist Headcount: Amazon (4,413) vs Microsoft (1,624)"
     },
     {
@@ -4849,7 +4849,7 @@
       "canonical": "https://metix.ai/reports/series/data-scientist-peer-pack-2026",
       "kind": "series",
       "slug": "data-scientist-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Data Scientist Headcount: Meta (2,593) vs Uber (378)"
     },
     {
@@ -4857,7 +4857,7 @@
       "canonical": "https://metix.ai/reports/series/product-designer-peer-pack-2026",
       "kind": "series",
       "slug": "product-designer-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Product Designer Headcount: Shopify (206) vs Adobe (138)"
     },
     {
@@ -4865,7 +4865,7 @@
       "canonical": "https://metix.ai/reports/series/research-scientist-peer-pack-2026",
       "kind": "series",
       "slug": "research-scientist-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Research Scientist Headcount: Meta (3,255) vs Google (790)"
     },
     {
@@ -4873,7 +4873,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-eng-peer-pack-2026",
       "kind": "series",
       "slug": "solutions-eng-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Solutions Engineer Headcount: Databricks (664) vs Cloudflare (327)"
     },
     {
@@ -4881,7 +4881,7 @@
       "canonical": "https://metix.ai/reports/series/infra-sre-peer-pack-2026",
       "kind": "series",
       "slug": "infra-sre-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Site Reliability Engineer Headcount: Elastic (56) vs MongoDB (43)"
     },
     {
@@ -4889,7 +4889,7 @@
       "canonical": "https://metix.ai/reports/series/ml-eng-peer-pack-2026",
       "kind": "series",
       "slug": "ml-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Machine Learning Engineer Headcount: Scale AI (89) vs Hugging Face (62)"
     },
     {
@@ -4897,7 +4897,7 @@
       "canonical": "https://metix.ai/reports/series/network-eng-peer-pack-2026",
       "kind": "series",
       "slug": "network-eng-peer-pack-2026",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Network Engineer Headcount: Cisco (1,896) vs Juniper (150)"
     },
     {
@@ -4905,7 +4905,7 @@
       "canonical": "https://metix.ai/reports/series/sec-eng-peer-pack-2026",
       "kind": "series",
       "slug": "sec-eng-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Security Engineer: Palo Alto Networks (193) vs CrowdStrike (100)"
     },
     {
@@ -4913,7 +4913,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-arch-peer-pack-2026",
       "kind": "series",
       "slug": "solutions-arch-peer-pack-2026",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-11-28",
       "title": "Solutions Architect Headcount: Databricks (1,505) vs Snowflake (322)"
     },
     {
@@ -4921,7 +4921,7 @@
       "canonical": "https://metix.ai/reports/series/sre-peer-pack-2026",
       "kind": "series",
       "slug": "sre-peer-pack-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-28",
       "title": "Site Reliability Engineer Headcount: GitLab (47) vs CrowdStrike (26)"
     },
     {
@@ -4929,7 +4929,7 @@
       "canonical": "https://metix.ai/reports/series/jpmorgan-goldman-markets-2026",
       "kind": "series",
       "slug": "jpmorgan-goldman-markets-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "Goldman 67 vs JPMorgan 38 | Electronic Trading / Trading Technology"
     },
     {
@@ -4937,7 +4937,7 @@
       "canonical": "https://metix.ai/reports/series/airbnb-booking-marketplace-2026",
       "kind": "series",
       "slug": "airbnb-booking-marketplace-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Airbnb 16 vs Booking 21 | Host Pricing / Marketplace"
     },
     {
@@ -4945,7 +4945,7 @@
       "canonical": "https://metix.ai/reports/series/skyworks-qorvo-rf-2026",
       "kind": "series",
       "slug": "skyworks-qorvo-rf-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Skyworks 80 vs Qorvo 92 | RF Front-End / RFIC"
     },
     {
@@ -4953,7 +4953,7 @@
       "canonical": "https://metix.ai/reports/series/ti-adi-analog-2026",
       "kind": "series",
       "slug": "ti-adi-analog-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "TI 692 vs ADI 374 | Analog / Mixed-Signal"
     },
     {
@@ -4961,7 +4961,7 @@
       "canonical": "https://metix.ai/reports/series/asml-kla-overlay-litho-process-control-2026",
       "kind": "series",
       "slug": "asml-kla-overlay-litho-process-control-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "ASML Eindhoven 191 vs HQ Veldhoven 21"
     },
     {
@@ -4969,7 +4969,7 @@
       "canonical": "https://metix.ai/reports/series/av-perception-talent-2026",
       "kind": "series",
       "slug": "av-perception-talent-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Waymo 48 / Zoox 9 Jobs | AV Perception"
     },
     {
@@ -4977,7 +4977,7 @@
       "canonical": "https://metix.ai/reports/series/cadence-synopsys-emulation-hav-2026",
       "kind": "series",
       "slug": "cadence-synopsys-emulation-hav-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Synopsys 43 HAV Seats vs Cadence 29"
     },
     {
@@ -4985,7 +4985,7 @@
       "canonical": "https://metix.ai/reports/series/coreweave-crusoe-dc-ops-2026",
       "kind": "series",
       "slug": "coreweave-crusoe-dc-ops-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "CoreWeave: 93 of 102 US DC-Ops Seats"
     },
     {
@@ -4993,7 +4993,7 @@
       "canonical": "https://metix.ai/reports/series/defense-ai-autonomy-talent-2026",
       "kind": "series",
       "slug": "defense-ai-autonomy-talent-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Anduril 54 / Shield AI 38 Jobs | Defense Autonomy"
     },
     {
@@ -5001,7 +5001,7 @@
       "canonical": "https://metix.ai/reports/series/joby-archer-evtol-gnc-2026",
       "kind": "series",
       "slug": "joby-archer-evtol-gnc-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Archer 84 vs Joby 38 | eVTOL GNC"
     },
     {
@@ -5009,7 +5009,7 @@
       "canonical": "https://metix.ai/reports/series/lam-amat-etch-deposition-process-2026",
       "kind": "series",
       "slug": "lam-amat-etch-deposition-process-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Applied 213 vs Lam 120 | Etch / Deposition"
     },
     {
@@ -5017,7 +5017,7 @@
       "canonical": "https://metix.ai/reports/series/mongodb-elastic-query-search-2026",
       "kind": "series",
       "slug": "mongodb-elastic-query-search-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Mongo 24 vs Elastic 31 | Query / Search Seats"
     },
     {
@@ -5025,7 +5025,7 @@
       "canonical": "https://metix.ai/reports/series/spacex-rocketlab-blueorigin-launch-gnc-2026",
       "kind": "series",
       "slug": "spacex-rocketlab-blueorigin-launch-gnc-2026",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-11-29",
       "title": "Blue Origin 318 GNC Jobs | Launch Flight Software"
     },
     {
@@ -5033,7 +5033,7 @@
       "canonical": "https://metix.ai/reports/series/legal-ai-talent-2026",
       "kind": "series",
       "slug": "legal-ai-talent-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "EvenUp Legal 195 vs Lawyer 3"
     },
     {
@@ -5041,7 +5041,7 @@
       "canonical": "https://metix.ai/reports/series/voice-speech-ai-talent-2026",
       "kind": "series",
       "slug": "voice-speech-ai-talent-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "ElevenLabs Voice AI: 622 Current, 219 Jobs"
     },
     {
@@ -5049,7 +5049,7 @@
       "canonical": "https://metix.ai/reports/series/fde-employed-vs-jd-2026",
       "kind": "series",
       "slug": "fde-employed-vs-jd-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Palantir FDE: 1 Exact Job, 1 Employed Title, 69 Job Titles"
     },
     {
@@ -5057,7 +5057,7 @@
       "canonical": "https://metix.ai/reports/series/inference-serving-talent-2026",
       "kind": "series",
       "slug": "inference-serving-talent-2026",
-      "lastmod": "2026-11-06",
+      "lastmod": "2026-11-29",
       "title": "Anyscale 489, Groq 1 Job | Inference Serving"
     },
     {
@@ -5073,7 +5073,7 @@
       "canonical": "https://metix.ai/reports/series/career-families",
       "kind": "series",
       "slug": "career-families",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Company &amp; Career-Family Report Directory"
     }
   ]

@@ -2,7 +2,7 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-11-28T15:30:09Z
+Generated: 2026-11-29T15:33:23Z
 Counts: 633 URLs (385 series, 246 mapping, 2 hubs).
 
 ## Canonical LLM indexes
@@ -21,8 +21,8 @@ Counts: 633 URLs (385 series, 246 mapping, 2 hubs).
 - [Metix AI Series Reports](https://metix.ai/reports/series/)
 - [AI Customer-Service Talent Map: 5,537 Staff Across 12 Firms &amp; 4 Org Models](https://metix.ai/reports/mapping/ai-customer-service-talent-map-2026)
 - [1,694 agent-native builders in August, 999 open roles in October](https://metix.ai/reports/mapping/sf-ai-customer-service-talent-2026)
-- [SI GenAI Delivery Bench 2026: 126 Mapped Seats Against 42 Jobs at Four Integrators](https://metix.ai/reports/mapping/si-genai-delivery-bench-2026)
 - [1,713 Salesforce US roles: R&amp;D is 10.4%, sales+delivery 6.4×](https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026)
+- [SI GenAI Delivery Bench 2026: 126 Mapped Seats Against 42 Jobs at Four Integrators](https://metix.ai/reports/mapping/si-genai-delivery-bench-2026)
 - [Senior Banker Mapping: 101 Moves Across 11 Banks](https://metix.ai/reports/mapping/wall-street-senior-banker-2026)
 - [Databricks AI Hiring Strategy: FDE Postings Up 40× (71.5/Mo) &amp; Agent Shift](https://metix.ai/reports/mapping/databricks-ai-talent-strategy-2026)
 - [US AI Infrastructure Hiring: 2,615 Data Center Engineer Postings/Day](https://metix.ai/reports/mapping/nvidia-ai-infrastructure-talent-race-2026)
@@ -43,7 +43,7 @@ Counts: 633 URLs (385 series, 246 mapping, 2 hubs).
 - [1,044 technical staff at 13 embodied players: 26.4% hardware](https://metix.ai/reports/mapping/embodied-ai-humanoid-2026)
 - [World Model Talent Map: 72 of 618 Staff With Game-Engine &amp; Graphics Pedigree](https://metix.ai/reports/mapping/game-engine-world-model-2026)
 - [6,167,276 jobs outside China: the US holds 54.0%](https://metix.ai/reports/mapping/job-distribution-ex-china-2026)
-- [How Metix talent maps are built](https://metix.ai/reports/methodology)
+- [How Metix AI talent maps are built](https://metix.ai/reports/methodology)
 - [AI Infrastructure &amp; Chip Talent Hub: 2,615 Daily US Jobs &amp; 21 Chipmakers](https://metix.ai/reports/topics/ai-infra-chips)
 - [Clinical AI &amp; TechBio Talent Hub: 6,415 Healthcare AI &amp; 1,015 Drug Discovery Staff](https://metix.ai/reports/topics/clinical-techbio)
 - [Embodied AI &amp; Humanoid Robotics Talent Hub: 1,930 Profiles at 13 Firms](https://metix.ai/reports/topics/embodied-robotics)
@@ -134,13 +134,13 @@ Counts: 633 URLs (385 series, 246 mapping, 2 hubs).
 - [Company Talent &amp; Headcount Benchmarks Directory](https://metix.ai/reports/companies/)
 - [Amazon Engineering Headcount, Hiring &amp; Talent Reports (65 Cuts)](https://metix.ai/reports/companies/amazon)
 - [NVIDIA Headcount, Roles &amp; Talent Reports (39,150 Mapped)](https://metix.ai/reports/companies/nvidia)
-- [Meta Engineering Headcount, Hiring &amp; Talent Reports (52 Cuts)](https://metix.ai/reports/companies/meta)
+- [Meta Engineering Headcount, Hiring &amp; Talent Reports (51 Cuts)](https://metix.ai/reports/companies/meta)
 - [Microsoft Engineering Headcount, Hiring &amp; Talent Reports (50 Cuts)](https://metix.ai/reports/companies/microsoft)
 - [Stripe Headcount, Roles &amp; Talent Reports (11,452 Mapped)](https://metix.ai/reports/companies/stripe)
 - [Oracle Engineering Headcount, Hiring &amp; Talent Reports (44 Cuts)](https://metix.ai/reports/companies/oracle)
 - [Salesforce Employees by Country &amp; Role Benchmarks (85,282 Staff)](https://metix.ai/reports/companies/salesforce)
 - [IBM Employees by Country &amp; Role Benchmarks (410,668 Staff)](https://metix.ai/reports/companies/ibm)
-- [Google Engineering Headcount, Hiring &amp; Talent Reports (36 Cuts)](https://metix.ai/reports/companies/google)
+- [Google Engineering Headcount, Hiring &amp; Talent Reports (37 Cuts)](https://metix.ai/reports/companies/google)
 - [Databricks Headcount, Roles &amp; Talent Reports (11,373 Mapped)](https://metix.ai/reports/companies/databricks)
 - [Cisco Employees by Country &amp; Role Benchmarks (96,932 Staff)](https://metix.ai/reports/companies/cisco)
 - [Snowflake Headcount, Roles &amp; Talent Reports (9,579 Mapped)](https://metix.ai/reports/companies/snowflake)
