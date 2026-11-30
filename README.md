@@ -15,9 +15,9 @@ Metix publishes structured talent reports (series peer packs / benches and mappi
 - Series sitemap: https://metix.ai/reports/series/sitemap.xml
 - Mapping sitemap: https://metix.ai/reports/sitemap.xml
 
-## Catalog (633 URLs)
+## Catalog (639 URLs)
 
-Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping · 2 hubs).
+Generated `2026-11-30T19:06:52Z` from live sitemaps (385 series · 252 mapping · 2 hubs).
 
 ### Series
 
@@ -74,7 +74,7 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Cloudflare Headcount by Role: 5,355 Staff (Account Executive 565)](https://metix.ai/reports/series/cloudflare-company-teardown-2026) — lastmod `2026-11-28`
 - [Coinbase Headcount by Role: 6,396 Staff (Software Engineer 1,370)](https://metix.ai/reports/series/coinbase-company-teardown-2026) — lastmod `2026-11-28`
 - [Collaboration SaaS Software Engineer Headcount: Atlassian (4,657) vs Smartsheet (414)](https://metix.ai/reports/series/collab-suite-swe-vendor-bench-2026) — lastmod `2026-11-28`
-- [Company &amp; Career-Family Report Directory](https://metix.ai/reports/series/career-families) — lastmod `2026-11-29`
+- [Company &amp; Career-Family Report Directory](https://metix.ai/reports/series/career-families) — lastmod `2026-12-01`
 - [Compliance Analyst (Fintech) Headcount: PayPal (184) vs Coinbase (164)](https://metix.ai/reports/series/compliance-analyst-fintech-peer-pack-2026) — lastmod `2026-11-28`
 - [Confluent Headcount by Role: 3,243 Staff (Software Engineer 735)](https://metix.ai/reports/series/confluent-company-teardown-2026) — lastmod `2026-11-28`
 - [Controller Hiring vs Headcount: Siemens (41.0×) &amp; JPMorgan Chase](https://metix.ai/reports/series/controller-employed-vs-open-2026) — lastmod `2026-11-28`
@@ -439,7 +439,7 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Apple Engineering Headcount, Hiring &amp; Talent Reports (14 Cuts)](https://metix.ai/reports/companies/apple) — lastmod `2026-11-25`
 - [Asana Headcount, Roles &amp; Talent Reports (2,373 Mapped)](https://metix.ai/reports/companies/asana) — lastmod `2026-11-05`
 - [Atlassian Headcount, Roles &amp; Talent Reports (17,909 Mapped)](https://metix.ai/reports/companies/atlassian) — lastmod `2026-11-27`
-- [Aurora Engineering Headcount, Hiring &amp; Talent Reports (6 Cuts)](https://metix.ai/reports/companies/aurora) — lastmod `2026-11-25`
+- [Aurora Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)](https://metix.ai/reports/companies/aurora) — lastmod `2026-11-25`
 - [Autodesk Headcount, Roles &amp; Talent Reports (18,592 Mapped)](https://metix.ai/reports/companies/autodesk) — lastmod `2026-11-27`
 - [Backend Engineer Headcount by Company: LinkedIn vs PayPal](https://metix.ai/reports/roles/backend-engineer) — lastmod `2026-11-04`
 - [Block Headcount, Roles &amp; Talent Reports (3,418 Mapped)](https://metix.ai/reports/companies/block) — lastmod `2026-11-03`
@@ -450,7 +450,7 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Cerebras Engineering Headcount, Hiring &amp; Talent Reports (5 Cuts)](https://metix.ai/reports/companies/cerebras) — lastmod `2026-11-25`
 - [Chime Headcount, Roles &amp; Talent Reports (1,807 Mapped)](https://metix.ai/reports/companies/chime) — lastmod `2026-11-18`
 - [Cisco Employees by Country &amp; Role Benchmarks (96,932 Staff)](https://metix.ai/reports/companies/cisco) — lastmod `2026-11-25`
-- [Clinical AI &amp; TechBio Talent Hub: 6,415 Healthcare AI &amp; 1,015 Drug Discovery Staff](https://metix.ai/reports/topics/clinical-techbio) — lastmod `2026-11-28`
+- [Clinical AI &amp; TechBio Talent Hub: 6,415 Healthcare AI &amp; 1,015 Drug Discovery Staff](https://metix.ai/reports/topics/clinical-techbio) — lastmod `2026-11-29`
 - [Cloudflare Headcount, Roles &amp; Talent Reports (5,355 Mapped)](https://metix.ai/reports/companies/cloudflare) — lastmod `2026-10-29`
 - [Coinbase Headcount, Roles &amp; Talent Reports (6,396 Mapped)](https://metix.ai/reports/companies/coinbase) — lastmod `2026-10-13`
 - [Company Talent &amp; Headcount Benchmarks Directory](https://metix.ai/reports/companies/) — lastmod `2026-11-25`
@@ -469,23 +469,22 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Dropbox Headcount, Roles &amp; Talent Reports (3,747 Mapped)](https://metix.ai/reports/companies/dropbox) — lastmod `2026-11-01`
 - [Dynatrace Headcount, Roles &amp; Talent Reports (5,127 Mapped)](https://metix.ai/reports/companies/dynatrace) — lastmod `2026-11-22`
 - [Elastic Headcount, Roles &amp; Talent Reports (3,763 Mapped)](https://metix.ai/reports/companies/elastic) — lastmod `2026-11-26`
-- [Embodied AI &amp; Humanoid Robotics Talent Hub: 1,930 Profiles at 13 Firms](https://metix.ai/reports/topics/embodied-robotics) — lastmod `2026-11-28`
+- [Embodied AI &amp; Humanoid Robotics Talent Hub: 1,930 Profiles at 13 Firms](https://metix.ai/reports/topics/embodied-robotics) — lastmod `2026-12-01`
 - [Engineering Manager Headcount by Company: Microsoft vs Google](https://metix.ai/reports/roles/engineering-manager) — lastmod `2026-11-27`
 - [Fastly Engineering Headcount, Hiring &amp; Talent Reports (3 Cuts)](https://metix.ai/reports/companies/fastly) — lastmod `2026-11-25`
 - [Figma Headcount, Roles &amp; Talent Reports (3,322 Mapped)](https://metix.ai/reports/companies/figma) — lastmod `2026-11-03`
-- [FinTech Engineering &amp; Quant-to-AI Talent Hub: 25,860 Engineers &amp; 364 Quant Moves](https://metix.ai/reports/topics/fintech-ai) — lastmod `2026-11-28`
+- [FinTech Engineering &amp; Quant-to-AI Talent Hub: 25,860 Engineers &amp; 364 Quant Moves](https://metix.ai/reports/topics/fintech-ai) — lastmod `2026-11-29`
 - [FinTech Engineering Headcount &amp; Talent Flow: 25,860 Engineers Across 30 Firms](https://metix.ai/reports/mapping/fintech-talent-momentum-2026) — lastmod `2026-11-28`
 - [Fortinet Headcount, Roles &amp; Talent Reports (13,192 Mapped)](https://metix.ai/reports/companies/fortinet) — lastmod `2026-11-27`
 - [Frontend Engineer Headcount by Company: Google vs Meta](https://metix.ai/reports/roles/frontend-engineer) — lastmod `2026-11-04`
-- [Frontier AI Labs Talent Hub: 19,057 Profiles Across OpenAI, Anthropic &amp; xAI](https://metix.ai/reports/topics/frontier-ai-labs) — lastmod `2026-11-28`
+- [Frontier AI Labs Talent Hub: 19,057 Profiles Across OpenAI, Anthropic &amp; xAI](https://metix.ai/reports/topics/frontier-ai-labs) — lastmod `2026-11-29`
 - [Full Stack Engineer Headcount by Company: IBM vs Capital One](https://metix.ai/reports/roles/full-stack-engineer) — lastmod `2026-11-10`
 - [GitLab Engineering Headcount, Hiring &amp; Talent Reports (4 Cuts)](https://metix.ai/reports/companies/gitlab) — lastmod `2026-11-25`
 - [Glean Headcount, Roles &amp; Talent Reports (1,322 Mapped)](https://metix.ai/reports/companies/glean) — lastmod `2026-11-20`
-- [Global Tech Jobs &amp; Overseas Chip Talent Hub: 6.17M Jobs &amp; 101,975 Chip Leads](https://metix.ai/reports/topics/overseas-chinese-talent) — lastmod `2026-11-28`
 - [Global Tech Talent &amp; Headcount by Country Directory](https://metix.ai/reports/locations/) — lastmod `2026-11-25`
 - [Google Engineering Headcount, Hiring &amp; Talent Reports (37 Cuts)](https://metix.ai/reports/companies/google) — lastmod `2026-11-25`
 - [Gusto Headcount, Roles &amp; Talent Reports (3,394 Mapped)](https://metix.ai/reports/companies/gusto) — lastmod `2026-10-31`
-- [How big is the hardware-by-AI hybrid bench in embodied AI?](https://metix.ai/reports/questions/embodied-hardware-ai-hybrids) — lastmod `2026-11-28`
+- [How big is the hardware-by-AI hybrid bench in embodied AI?](https://metix.ai/reports/questions/embodied-hardware-ai-hybrids) — lastmod `2026-11-29`
 - [How commercial is Anthropic’s talent mix? (GTM 22.6%)](https://metix.ai/reports/questions/anthropic-gtm-share) — lastmod `2026-11-28`
 - [How do Infosys and Cognizant compare on GenAI delivery staffing?](https://metix.ai/reports/questions/infosys-vs-cognizant-genai-bench) — lastmod `2026-11-28`
 - [How do Salesforce US sales and delivery openings compare with R&amp;D?](https://metix.ai/reports/questions/salesforce-sales-delivery-vs-rd-ratio) — lastmod `2026-11-28`
@@ -493,21 +492,21 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [How fast did Lakebase hiring mentions grow at Databricks?](https://metix.ai/reports/questions/databricks-lakebase-hiring-surge) — lastmod `2026-11-28`
 - [How fast is electrical and power hiring growing versus data-center engineers?](https://metix.ai/reports/questions/ai-infra-electrical-power-growth) — lastmod `2026-11-28`
 - [How fast is Jacobs hiring for data centers? (Jacobs +295.0%)](https://metix.ai/reports/questions/jacobs-datacenter-hiring-growth) — lastmod `2026-11-28`
-- [How large is the embodied-AI technical pool? (1,044 technical)](https://metix.ai/reports/questions/embodied-ai-technical-pool) — lastmod `2026-11-28`
+- [How large is the embodied-AI technical pool? (1,044 technical)](https://metix.ai/reports/questions/embodied-ai-technical-pool) — lastmod `2026-11-29`
 - [How large is the engine-side technical pool?](https://metix.ai/reports/questions/game-engine-technical-pool) — lastmod `2026-11-28`
-- [How large is the TechBio computational and ML pool?](https://metix.ai/reports/questions/techbio-computational-ml-pool) — lastmod `2026-11-28`
+- [How large is the TechBio computational and ML pool?](https://metix.ai/reports/questions/techbio-computational-ml-pool) — lastmod `2026-11-29`
 - [How large is the US chip and AI-infra talent pool? (56,861)](https://metix.ai/reports/questions/us-chip-ai-infra-headcount) — lastmod `2026-11-28`
-- [How large is the visible quant-to-AI-lab corridor?](https://metix.ai/reports/questions/quant-ai-corridor-size) — lastmod `2026-11-28`
+- [How large is the visible quant-to-AI-lab corridor?](https://metix.ai/reports/questions/quant-ai-corridor-size) — lastmod `2026-11-29`
 - [How large is the wider SF Bay Area agent and LLM talent pool?](https://metix.ai/reports/questions/sf-bay-agent-llm-builder-pool) — lastmod `2026-11-28`
 - [How many accountability seats connect AI-infra capital to delivery?](https://metix.ai/reports/questions/ai-infra-accountability-seats) — lastmod `2026-08-20`
 - [How many Agent job descriptions are in the US map? (259 Agent JDs)](https://metix.ai/reports/questions/us-agent-jd-count) — lastmod `2026-11-28`
 - [How many agent-native builders work in the SF Bay Area?](https://metix.ai/reports/questions/sf-bay-agent-native-builders) — lastmod `2026-11-28`
-- [How many clinical-by-ML bilingual people are mapped?](https://metix.ai/reports/questions/clinical-ml-bilingual-talent) — lastmod `2026-11-28`
+- [How many clinical-by-ML bilingual people are mapped?](https://metix.ai/reports/questions/clinical-ml-bilingual-talent) — lastmod `2026-11-29`
 - [How many companies are on the overseas chip map? (58 companies)](https://metix.ai/reports/questions/overseas-chip-company-map) — lastmod `2026-11-28`
 - [How many core companies are on the AI-infra capital talent map?](https://metix.ai/reports/questions/ai-infra-core-company-map) — lastmod `2026-08-20`
-- [How many current profiles are at the 25 quant firms? (29,317 profiles)](https://metix.ai/reports/questions/quant-ai-current-pool) — lastmod `2026-11-28`
+- [How many current profiles are at the 25 quant firms? (29,317 profiles)](https://metix.ai/reports/questions/quant-ai-current-pool) — lastmod `2026-11-29`
 - [How many Databricks employees hold AI/ML titles? (137 AI/ML, 40.6% YoY)](https://metix.ai/reports/questions/databricks-ai-ml-title-headcount) — lastmod `2026-11-28`
-- [How many embodied-AI companies and profiles are mapped?](https://metix.ai/reports/questions/embodied-ai-headcount) — lastmod `2026-11-28`
+- [How many embodied-AI companies and profiles are mapped?](https://metix.ai/reports/questions/embodied-ai-headcount) — lastmod `2026-11-29`
 - [How many engine-side graphics specialists are mapped? (486 graphics)](https://metix.ai/reports/questions/game-engine-graphics-talent) — lastmod `2026-11-28`
 - [How many engineers are in the fintech momentum table?](https://metix.ai/reports/questions/fintech-engineer-headcount) — lastmod `2026-11-28`
 - [How many founder capabilities does the Discovery Loop map name?](https://metix.ai/reports/questions/discovery-loop-founder-capabilities) — lastmod `2026-11-28`
@@ -519,19 +518,19 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [How many overseas chip talent leads are mapped?](https://metix.ai/reports/questions/overseas-chip-talent-leads) — lastmod `2026-11-28`
 - [How many overseas jobs are in the US? (US 3,329,273 / 54.0%)](https://metix.ai/reports/questions/overseas-jobs-us-share) — lastmod `2026-11-28`
 - [How many peer postings are in the Discovery Loop map?](https://metix.ai/reports/questions/discovery-loop-peer-postings) — lastmod `2026-11-28`
-- [How many people are in the 13-lab technical pool?](https://metix.ai/reports/questions/frontier-labs-headcount) — lastmod `2026-11-28`
+- [How many people are in the 13-lab technical pool?](https://metix.ai/reports/questions/frontier-labs-headcount) — lastmod `2026-11-29`
 - [How many people at AI video companies are builders?](https://metix.ai/reports/questions/ai-video-builder-share) — lastmod `2026-11-28`
-- [How many people in the clinical-AI map have a clinical background?](https://metix.ai/reports/questions/clinical-background-share) — lastmod `2026-11-28`
-- [How many profiles are in the TechBio map?](https://metix.ai/reports/questions/techbio-headcount) — lastmod `2026-11-28`
+- [How many people in the clinical-AI map have a clinical background?](https://metix.ai/reports/questions/clinical-background-share) — lastmod `2026-11-29`
+- [How many profiles are in the TechBio map?](https://metix.ai/reports/questions/techbio-headcount) — lastmod `2026-11-29`
 - [How many Salesforce Agentforce job postings are R&amp;D roles?](https://metix.ai/reports/questions/salesforce-agentforce-rd-share) — lastmod `2026-11-28`
 - [How many senior bankers moved from Bulge Bracket banks to elite boutiques?](https://metix.ai/reports/questions/bulge-bracket-to-elite-boutique-banker-flow) — lastmod `2026-11-28`
 - [How many senior-banker moves occurred across top US investment banks?](https://metix.ai/reports/questions/wall-street-senior-banker-moves) — lastmod `2026-11-28`
-- [How many TechBio target companies are mapped?](https://metix.ai/reports/questions/techbio-target-companies) — lastmod `2026-11-28`
+- [How many TechBio target companies are mapped?](https://metix.ai/reports/questions/techbio-target-companies) — lastmod `2026-11-29`
 - [How many US Agent professionals are in the supply-demand map?](https://metix.ai/reports/questions/us-agent-talent-headcount) — lastmod `2026-11-28`
-- [How many US clinical-AI profiles are mapped? (22 companies, 6,415 US)](https://metix.ai/reports/questions/clinical-ai-headcount) — lastmod `2026-11-28`
+- [How many US clinical-AI profiles are mapped? (22 companies, 6,415 US)](https://metix.ai/reports/questions/clinical-ai-headcount) — lastmod `2026-11-29`
 - [How many US data-center engineer jobs post per day? (2,615 / day)](https://metix.ai/reports/questions/ai-infra-datacenter-engineer-postings) — lastmod `2026-11-28`
 - [How many visible moves from OpenAI to Anthropic? (47 vs 10)](https://metix.ai/reports/questions/openai-to-anthropic-moves) — lastmod `2026-11-28`
-- [How many visible moves run from quant firms to AI labs?](https://metix.ai/reports/questions/quant-to-ai-lab-flow) — lastmod `2026-11-28`
+- [How many visible moves run from quant firms to AI labs?](https://metix.ai/reports/questions/quant-to-ai-lab-flow) — lastmod `2026-11-29`
 - [How Metix AI talent maps are built](https://metix.ai/reports/methodology) — lastmod `2026-09-26`
 - [How new is Anthropic’s engineering team? (median 13 months)](https://metix.ai/reports/questions/anthropic-tenure) — lastmod `2026-11-28`
 - [How new is OpenAI’s engineering team? (median 17 months)](https://metix.ai/reports/questions/openai-tenure) — lastmod `2026-11-28`
@@ -546,14 +545,16 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Lyft Employees by Country &amp; Role Benchmarks (15,031 Staff)](https://metix.ai/reports/companies/lyft) — lastmod `2026-11-15`
 - [Machine Learning Engineer Headcount by Company: Databricks vs Meta](https://metix.ai/reports/roles/machine-learning-engineer) — lastmod `2026-11-13`
 - [Mastercard Engineering Headcount, Hiring &amp; Talent Reports (3 Cuts)](https://metix.ai/reports/companies/mastercard) — lastmod `2026-11-25`
-- [Meta Engineering Headcount, Hiring &amp; Talent Reports (51 Cuts)](https://metix.ai/reports/companies/meta) — lastmod `2026-11-25`
+- [Meta Engineering Headcount, Hiring &amp; Talent Reports (52 Cuts)](https://metix.ai/reports/companies/meta) — lastmod `2026-11-25`
 - [Microsoft Engineering Headcount, Hiring &amp; Talent Reports (50 Cuts)](https://metix.ai/reports/companies/microsoft) — lastmod `2026-11-25`
 - [Mobile, iOS &amp; Android Engineer Headcount by Company: Apple vs Google](https://metix.ai/reports/roles/mobile-engineer) — lastmod `2026-09-29`
 - [MongoDB Engineering Headcount, Hiring &amp; Talent Reports (21 Cuts)](https://metix.ai/reports/companies/mongodb) — lastmod `2026-11-25`
+- [NA AV Chinese Algorithm Talent &amp; Overseas Tech Jobs Hub: 2,693 AV Engineers](https://metix.ai/reports/topics/overseas-chinese-talent) — lastmod `2026-12-01`
 - [Netflix Employees by Country &amp; Role Benchmarks (24,497 Staff)](https://metix.ai/reports/companies/netflix) — lastmod `2026-11-12`
 - [Netskope Headcount, Roles &amp; Talent Reports (2,938 Mapped)](https://metix.ai/reports/companies/netskope) — lastmod `2026-11-25`
 - [Network Engineer Headcount by Company: Cisco vs Microsoft](https://metix.ai/reports/roles/network-engineer) — lastmod `2026-10-21`
 - [New Relic Headcount, Roles &amp; Talent Reports (2,480 Mapped)](https://metix.ai/reports/companies/new-relic) — lastmod `2026-11-24`
+- [North America AV Ethnic-Chinese Talent Map: 2,693 Engineers Across 36 Firms](https://metix.ai/reports/mapping/na-av-chinese-talent-2026) — lastmod `2026-12-01`
 - [NVIDIA Headcount, Roles &amp; Talent Reports (39,150 Mapped)](https://metix.ai/reports/companies/nvidia) — lastmod `2026-11-26`
 - [Okta Headcount, Roles &amp; Talent Reports (6,867 Mapped)](https://metix.ai/reports/companies/okta) — lastmod `2026-10-21`
 - [OpenAI Headcount, Roles &amp; Talent Reports (7,242 Mapped)](https://metix.ai/reports/companies/openai) — lastmod `2026-10-26`
@@ -567,7 +568,7 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Product Designer &amp; UX Researcher Headcount &amp; Hiring Benchmarks (5 Re](https://metix.ai/reports/roles/product-designer) — lastmod `2026-11-06`
 - [Product Manager Headcount by Company: Google vs Google](https://metix.ai/reports/roles/product-manager) — lastmod `2026-11-26`
 - [QA &amp; Test Automation Engineer Headcount by Company: IBM vs Oracle](https://metix.ai/reports/roles/qa-test-engineer) — lastmod `2026-10-16`
-- [Qualcomm Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)](https://metix.ai/reports/companies/qualcomm) — lastmod `2026-11-25`
+- [Qualcomm Engineering Headcount, Hiring &amp; Talent Reports (8 Cuts)](https://metix.ai/reports/companies/qualcomm) — lastmod `2026-11-25`
 - [Ramp Headcount, Roles &amp; Talent Reports (2,133 Mapped)](https://metix.ai/reports/companies/ramp) — lastmod `2026-11-08`
 - [Rippling Headcount, Roles &amp; Talent Reports (5,606 Mapped)](https://metix.ai/reports/companies/rippling) — lastmod `2026-10-05`
 - [Robinhood Headcount, Roles &amp; Talent Reports (3,551 Mapped)](https://metix.ai/reports/companies/robinhood) — lastmod `2026-10-22`
@@ -585,7 +586,7 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Siemens Engineering Headcount, Hiring &amp; Talent Reports (6 Cuts)](https://metix.ai/reports/companies/siemens) — lastmod `2026-11-25`
 - [Site Reliability Engineer (SRE) Headcount by Company: Google vs Visa](https://metix.ai/reports/roles/site-reliability-engineer) — lastmod `2026-11-27`
 - [Snowflake Headcount, Roles &amp; Talent Reports (9,579 Mapped)](https://metix.ai/reports/companies/snowflake) — lastmod `2026-11-20`
-- [SoFi Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)](https://metix.ai/reports/companies/sofi) — lastmod `2026-11-25`
+- [SoFi Engineering Headcount, Hiring &amp; Talent Reports (8 Cuts)](https://metix.ai/reports/companies/sofi) — lastmod `2026-11-25`
 - [Software Engineer Headcount by Company: Amazon vs Amazon](https://metix.ai/reports/roles/software-engineer) — lastmod `2026-11-27`
 - [Solutions Architect &amp; Solutions Engineer Headcount &amp; Hiring Benchmar](https://metix.ai/reports/roles/solutions-architect) — lastmod `2026-11-26`
 - [SpaceX Engineering Headcount, Hiring &amp; Talent Reports (13 Cuts)](https://metix.ai/reports/companies/spacex) — lastmod `2026-11-25`
@@ -611,7 +612,7 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Tech Company Headcount in United States: IBM, LinkedIn (34 Firms)](https://metix.ai/reports/locations/united-states) — lastmod `2026-11-27`
 - [Tech Role Headcount &amp; Hiring Velocity Benchmarks](https://metix.ai/reports/roles/) — lastmod `2026-11-25`
 - [Technical Program Manager (TPM) Headcount by Company: Amazon vs Amazon](https://metix.ai/reports/roles/technical-program-manager) — lastmod `2026-11-27`
-- [Tesla Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)](https://metix.ai/reports/companies/tesla) — lastmod `2026-11-25`
+- [Tesla Engineering Headcount, Hiring &amp; Talent Reports (8 Cuts)](https://metix.ai/reports/companies/tesla) — lastmod `2026-11-25`
 - [Twilio Headcount, Roles &amp; Talent Reports (5,768 Mapped)](https://metix.ai/reports/companies/twilio) — lastmod `2026-10-29`
 - [Uber Employees by Country &amp; Role Benchmarks (110,100 Staff)](https://metix.ai/reports/companies/uber) — lastmod `2026-11-06`
 - [US AI Infrastructure Hiring: 2,615 Data Center Engineer Postings/Day](https://metix.ai/reports/mapping/nvidia-ai-infrastructure-talent-race-2026) — lastmod `2026-11-28`
@@ -627,14 +628,17 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [What share of AI video builders joined in the last two years?](https://metix.ai/reports/questions/ai-video-joined-two-years) — lastmod `2026-11-28`
 - [What share of Anthropic staff are Member of Technical Staff?](https://metix.ai/reports/questions/anthropic-mts-share) — lastmod `2026-11-28`
 - [What share of Anthropic technical staff hold a PhD? (15.5% of 1,281)](https://metix.ai/reports/questions/anthropic-phd-share) — lastmod `2026-11-28`
-- [What share of embodied-AI technical talent come from hardware or autonomy?](https://metix.ai/reports/questions/embodied-ai-autonomy-hardware-share) — lastmod `2026-11-28`
+- [What share of embodied-AI technical talent come from hardware or autonomy?](https://metix.ai/reports/questions/embodied-ai-autonomy-hardware-share) — lastmod `2026-11-29`
 - [What share of fintech engineers joined in the last year?](https://metix.ai/reports/questions/fintech-joined-last-year) — lastmod `2026-11-28`
-- [What share of frontier-lab staff are on a research track?](https://metix.ai/reports/questions/frontier-labs-research-share) — lastmod `2026-11-28`
+- [What share of frontier-lab staff are on a research track?](https://metix.ai/reports/questions/frontier-labs-research-share) — lastmod `2026-11-29`
+- [What share of North-American AV algorithm engineers are ethnic-Chinese?](https://metix.ai/reports/questions/na-av-chinese-share) — lastmod `2026-12-01`
+- [What share of North-American ethnic-Chinese AV algorithm engineers hold a PhD?](https://metix.ai/reports/questions/na-av-chinese-phd-rate) — lastmod `2026-12-01`
+- [What share of North-American ethnic-Chinese AV engineers sit in the Bay Area?](https://metix.ai/reports/questions/na-av-chinese-bay-area) — lastmod `2026-12-01`
 - [What share of NVIDIA engineers does the chip map call golden-handcuffed? (NVIDIA 1/7)](https://metix.ai/reports/questions/nvidia-golden-handcuff-share) — lastmod `2026-11-28`
 - [What share of OpenAI technical staff are in the US? (88% in the US)](https://metix.ai/reports/questions/openai-us-share) — lastmod `2026-11-28`
 - [What share of OpenAI technical staff hold a PhD? (14.4% of 3,041)](https://metix.ai/reports/questions/openai-phd-share) — lastmod `2026-11-28`
 - [What share of Salesforce US open roles are product R&amp;D?](https://metix.ai/reports/questions/salesforce-us-rd-open-share) — lastmod `2026-11-28`
-- [What share of the frontier AI lab technical pool sits at Meta and DeepMind?](https://metix.ai/reports/questions/meta-deepmind-frontier-technical-share) — lastmod `2026-11-28`
+- [What share of the frontier AI lab technical pool sits at Meta and DeepMind?](https://metix.ai/reports/questions/meta-deepmind-frontier-technical-share) — lastmod `2026-11-29`
 - [What share of world-model talent comes from game engines?](https://metix.ai/reports/questions/world-model-engine-origin) — lastmod `2026-11-28`
 - [What share of xAI is Human Data &amp; Evaluation? (28.4%, 425 / 1,496)](https://metix.ai/reports/questions/xai-human-data-share) — lastmod `2026-08-20`
 - [What talent sits behind the $500B+ AI-infra capital target?](https://metix.ai/reports/questions/nvidia-500b-capital-talent) — lastmod `2026-08-20`
@@ -647,10 +651,12 @@ Generated `2026-11-30T09:49:55Z` from live sitemaps (385 series · 246 mapping �
 - [Which fintech company is the top net importer in the peer circle?](https://metix.ai/reports/questions/fintech-ramp-net-import) — lastmod `2026-11-28`
 - [Which functions dominate overseas hiring? (four functions 44.7%)](https://metix.ai/reports/questions/overseas-jobs-function-mix) — lastmod `2026-11-28`
 - [Which industries dominate overseas hiring? (three industries 49.8%)](https://metix.ai/reports/questions/overseas-jobs-industry-mix) — lastmod `2026-11-28`
+- [Which North-American AV companies employ the most ethnic-Chinese algorithm engineers?](https://metix.ai/reports/questions/na-av-chinese-top-employers) — lastmod `2026-12-01`
+- [Which North-American AV teams have the highest ethnic-Chinese engineer density?](https://metix.ai/reports/questions/na-av-chinese-density) — lastmod `2026-12-01`
 - [Wiz Headcount, Roles &amp; Talent Reports (2,086 Mapped)](https://metix.ai/reports/companies/wiz) — lastmod `2026-11-15`
 - [Workday Headcount, Roles &amp; Talent Reports (20,583 Mapped)](https://metix.ai/reports/companies/workday) — lastmod `2026-11-26`
 - [World Model Talent Map: 72 of 618 Staff With Game-Engine &amp; Graphics Pedigree](https://metix.ai/reports/mapping/game-engine-world-model-2026) — lastmod `2026-11-28`
-- [xAI Engineering Headcount, Hiring &amp; Talent Reports (3 Cuts)](https://metix.ai/reports/companies/xai) — lastmod `2026-11-25`
+- [xAI Engineering Headcount, Hiring &amp; Talent Reports (4 Cuts)](https://metix.ai/reports/companies/xai) — lastmod `2026-11-25`
 - [Zendesk Headcount, Roles &amp; Talent Reports (4,845 Mapped)](https://metix.ai/reports/companies/zendesk) — lastmod `2026-11-27`
 - [Zoom Headcount, Roles &amp; Talent Reports (6,715 Mapped)](https://metix.ai/reports/companies/zoom) — lastmod `2026-11-12`
 - [Zoox Headcount, Roles &amp; Talent Reports (4,410 Mapped)](https://metix.ai/reports/companies/zoox) — lastmod `2026-11-06`

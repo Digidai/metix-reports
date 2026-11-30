@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T09:49:55Z",
+  "generated_at": "2026-11-30T19:06:52Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 633,
+    "total": 639,
     "hubs": 2,
     "series": 385,
-    "mapping": 246
+    "mapping": 252
   },
   "entries": [
     {
@@ -17,7 +17,7 @@
       "canonical": "https://metix.ai/reports/",
       "kind": "hub",
       "slug": null,
-      "lastmod": "2026-11-29",
+      "lastmod": "2026-12-01",
       "title": "Metix AI Reports"
     },
     {
@@ -25,7 +25,7 @@
       "canonical": "https://metix.ai/reports/series/",
       "kind": "hub",
       "slug": null,
-      "lastmod": "2026-11-29",
+      "lastmod": "2026-12-01",
       "title": "Metix AI Series Reports"
     },
     {
@@ -45,20 +45,20 @@
       "title": "1,694 agent-native builders in August, 999 open roles in October"
     },
     {
-      "url": "https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026",
-      "canonical": "https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026",
-      "kind": "mapping",
-      "slug": "salesforce-agentforce-hiring-2026",
-      "lastmod": "2026-11-28",
-      "title": "1,713 Salesforce US roles: R&amp;D is 10.4%, sales+delivery 6.4×"
-    },
-    {
       "url": "https://metix.ai/reports/mapping/si-genai-delivery-bench-2026",
       "canonical": "https://metix.ai/reports/mapping/si-genai-delivery-bench-2026",
       "kind": "mapping",
       "slug": "si-genai-delivery-bench-2026",
       "lastmod": "2026-11-28",
       "title": "SI GenAI Delivery Bench 2026: 126 Mapped Seats Against 42 Jobs at Four Integrators"
+    },
+    {
+      "url": "https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026",
+      "canonical": "https://metix.ai/reports/mapping/salesforce-agentforce-hiring-2026",
+      "kind": "mapping",
+      "slug": "salesforce-agentforce-hiring-2026",
+      "lastmod": "2026-11-28",
+      "title": "1,713 Salesforce US roles: R&amp;D is 10.4%, sales+delivery 6.4×"
     },
     {
       "url": "https://metix.ai/reports/mapping/wall-street-senior-banker-2026",
@@ -213,6 +213,14 @@
       "title": "World Model Talent Map: 72 of 618 Staff With Game-Engine &amp; Graphics Pedigree"
     },
     {
+      "url": "https://metix.ai/reports/mapping/na-av-chinese-talent-2026",
+      "canonical": "https://metix.ai/reports/mapping/na-av-chinese-talent-2026",
+      "kind": "mapping",
+      "slug": "na-av-chinese-talent-2026",
+      "lastmod": "2026-12-01",
+      "title": "North America AV Ethnic-Chinese Talent Map: 2,693 Engineers Across 36 Firms"
+    },
+    {
       "url": "https://metix.ai/reports/mapping/job-distribution-ex-china-2026",
       "canonical": "https://metix.ai/reports/mapping/job-distribution-ex-china-2026",
       "kind": "mapping",
@@ -241,7 +249,7 @@
       "canonical": "https://metix.ai/reports/topics/clinical-techbio",
       "kind": "mapping",
       "slug": "clinical-techbio",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Clinical AI &amp; TechBio Talent Hub: 6,415 Healthcare AI &amp; 1,015 Drug Discovery Staff"
     },
     {
@@ -249,7 +257,7 @@
       "canonical": "https://metix.ai/reports/topics/embodied-robotics",
       "kind": "mapping",
       "slug": "embodied-robotics",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-12-01",
       "title": "Embodied AI &amp; Humanoid Robotics Talent Hub: 1,930 Profiles at 13 Firms"
     },
     {
@@ -257,7 +265,7 @@
       "canonical": "https://metix.ai/reports/topics/fintech-ai",
       "kind": "mapping",
       "slug": "fintech-ai",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "FinTech Engineering &amp; Quant-to-AI Talent Hub: 25,860 Engineers &amp; 364 Quant Moves"
     },
     {
@@ -265,7 +273,7 @@
       "canonical": "https://metix.ai/reports/topics/frontier-ai-labs",
       "kind": "mapping",
       "slug": "frontier-ai-labs",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "Frontier AI Labs Talent Hub: 19,057 Profiles Across OpenAI, Anthropic &amp; xAI"
     },
     {
@@ -273,8 +281,8 @@
       "canonical": "https://metix.ai/reports/topics/overseas-chinese-talent",
       "kind": "mapping",
       "slug": "overseas-chinese-talent",
-      "lastmod": "2026-11-28",
-      "title": "Global Tech Jobs &amp; Overseas Chip Talent Hub: 6.17M Jobs &amp; 101,975 Chip Leads"
+      "lastmod": "2026-12-01",
+      "title": "NA AV Chinese Algorithm Talent &amp; Overseas Tech Jobs Hub: 2,693 AV Engineers"
     },
     {
       "url": "https://metix.ai/reports/questions/accenture-capgemini-genai-delivery-seats",
@@ -433,7 +441,7 @@
       "canonical": "https://metix.ai/reports/questions/clinical-ai-headcount",
       "kind": "mapping",
       "slug": "clinical-ai-headcount",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many US clinical-AI profiles are mapped? (22 companies, 6,415 US)"
     },
     {
@@ -441,7 +449,7 @@
       "canonical": "https://metix.ai/reports/questions/clinical-background-share",
       "kind": "mapping",
       "slug": "clinical-background-share",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many people in the clinical-AI map have a clinical background?"
     },
     {
@@ -449,7 +457,7 @@
       "canonical": "https://metix.ai/reports/questions/clinical-ml-bilingual-talent",
       "kind": "mapping",
       "slug": "clinical-ml-bilingual-talent",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many clinical-by-ML bilingual people are mapped?"
     },
     {
@@ -505,7 +513,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-ai-autonomy-hardware-share",
       "kind": "mapping",
       "slug": "embodied-ai-autonomy-hardware-share",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "What share of embodied-AI technical talent come from hardware or autonomy?"
     },
     {
@@ -513,7 +521,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-ai-headcount",
       "kind": "mapping",
       "slug": "embodied-ai-headcount",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many embodied-AI companies and profiles are mapped?"
     },
     {
@@ -521,7 +529,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-ai-technical-pool",
       "kind": "mapping",
       "slug": "embodied-ai-technical-pool",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How large is the embodied-AI technical pool? (1,044 technical)"
     },
     {
@@ -529,7 +537,7 @@
       "canonical": "https://metix.ai/reports/questions/embodied-hardware-ai-hybrids",
       "kind": "mapping",
       "slug": "embodied-hardware-ai-hybrids",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How big is the hardware-by-AI hybrid bench in embodied AI?"
     },
     {
@@ -561,7 +569,7 @@
       "canonical": "https://metix.ai/reports/questions/frontier-labs-headcount",
       "kind": "mapping",
       "slug": "frontier-labs-headcount",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many people are in the 13-lab technical pool?"
     },
     {
@@ -569,7 +577,7 @@
       "canonical": "https://metix.ai/reports/questions/frontier-labs-research-share",
       "kind": "mapping",
       "slug": "frontier-labs-research-share",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "What share of frontier-lab staff are on a research track?"
     },
     {
@@ -625,8 +633,48 @@
       "canonical": "https://metix.ai/reports/questions/meta-deepmind-frontier-technical-share",
       "kind": "mapping",
       "slug": "meta-deepmind-frontier-technical-share",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "What share of the frontier AI lab technical pool sits at Meta and DeepMind?"
+    },
+    {
+      "url": "https://metix.ai/reports/questions/na-av-chinese-bay-area",
+      "canonical": "https://metix.ai/reports/questions/na-av-chinese-bay-area",
+      "kind": "mapping",
+      "slug": "na-av-chinese-bay-area",
+      "lastmod": "2026-12-01",
+      "title": "What share of North-American ethnic-Chinese AV engineers sit in the Bay Area?"
+    },
+    {
+      "url": "https://metix.ai/reports/questions/na-av-chinese-density",
+      "canonical": "https://metix.ai/reports/questions/na-av-chinese-density",
+      "kind": "mapping",
+      "slug": "na-av-chinese-density",
+      "lastmod": "2026-12-01",
+      "title": "Which North-American AV teams have the highest ethnic-Chinese engineer density?"
+    },
+    {
+      "url": "https://metix.ai/reports/questions/na-av-chinese-phd-rate",
+      "canonical": "https://metix.ai/reports/questions/na-av-chinese-phd-rate",
+      "kind": "mapping",
+      "slug": "na-av-chinese-phd-rate",
+      "lastmod": "2026-12-01",
+      "title": "What share of North-American ethnic-Chinese AV algorithm engineers hold a PhD?"
+    },
+    {
+      "url": "https://metix.ai/reports/questions/na-av-chinese-share",
+      "canonical": "https://metix.ai/reports/questions/na-av-chinese-share",
+      "kind": "mapping",
+      "slug": "na-av-chinese-share",
+      "lastmod": "2026-12-01",
+      "title": "What share of North-American AV algorithm engineers are ethnic-Chinese?"
+    },
+    {
+      "url": "https://metix.ai/reports/questions/na-av-chinese-top-employers",
+      "canonical": "https://metix.ai/reports/questions/na-av-chinese-top-employers",
+      "kind": "mapping",
+      "slug": "na-av-chinese-top-employers",
+      "lastmod": "2026-12-01",
+      "title": "Which North-American AV companies employ the most ethnic-Chinese algorithm engineers?"
     },
     {
       "url": "https://metix.ai/reports/questions/nvidia-500b-capital-talent",
@@ -769,7 +817,7 @@
       "canonical": "https://metix.ai/reports/questions/quant-ai-corridor-size",
       "kind": "mapping",
       "slug": "quant-ai-corridor-size",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How large is the visible quant-to-AI-lab corridor?"
     },
     {
@@ -777,7 +825,7 @@
       "canonical": "https://metix.ai/reports/questions/quant-ai-current-pool",
       "kind": "mapping",
       "slug": "quant-ai-current-pool",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many current profiles are at the 25 quant firms? (29,317 profiles)"
     },
     {
@@ -785,7 +833,7 @@
       "canonical": "https://metix.ai/reports/questions/quant-to-ai-lab-flow",
       "kind": "mapping",
       "slug": "quant-to-ai-lab-flow",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many visible moves run from quant firms to AI labs?"
     },
     {
@@ -849,7 +897,7 @@
       "canonical": "https://metix.ai/reports/questions/techbio-computational-ml-pool",
       "kind": "mapping",
       "slug": "techbio-computational-ml-pool",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How large is the TechBio computational and ML pool?"
     },
     {
@@ -857,7 +905,7 @@
       "canonical": "https://metix.ai/reports/questions/techbio-headcount",
       "kind": "mapping",
       "slug": "techbio-headcount",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many profiles are in the TechBio map?"
     },
     {
@@ -865,7 +913,7 @@
       "canonical": "https://metix.ai/reports/questions/techbio-target-companies",
       "kind": "mapping",
       "slug": "techbio-target-companies",
-      "lastmod": "2026-11-28",
+      "lastmod": "2026-11-29",
       "title": "How many TechBio target companies are mapped?"
     },
     {
@@ -954,7 +1002,7 @@
       "kind": "mapping",
       "slug": "meta",
       "lastmod": "2026-11-25",
-      "title": "Meta Engineering Headcount, Hiring &amp; Talent Reports (51 Cuts)"
+      "title": "Meta Engineering Headcount, Hiring &amp; Talent Reports (52 Cuts)"
     },
     {
       "url": "https://metix.ai/reports/companies/microsoft",
@@ -1069,20 +1117,20 @@
       "title": "CrowdStrike Headcount, Roles &amp; Talent Reports (9,362 Mapped)"
     },
     {
-      "url": "https://metix.ai/reports/companies/adobe",
-      "canonical": "https://metix.ai/reports/companies/adobe",
-      "kind": "mapping",
-      "slug": "adobe",
-      "lastmod": "2026-11-08",
-      "title": "Adobe Employees by Country &amp; Role Benchmarks (64,187 Staff)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/coinbase",
       "canonical": "https://metix.ai/reports/companies/coinbase",
       "kind": "mapping",
       "slug": "coinbase",
       "lastmod": "2026-10-13",
       "title": "Coinbase Headcount, Roles &amp; Talent Reports (6,396 Mapped)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/adobe",
+      "canonical": "https://metix.ai/reports/companies/adobe",
+      "kind": "mapping",
+      "slug": "adobe",
+      "lastmod": "2026-11-08",
+      "title": "Adobe Employees by Country &amp; Role Benchmarks (64,187 Staff)"
     },
     {
       "url": "https://metix.ai/reports/companies/zscaler",
@@ -1133,6 +1181,14 @@
       "title": "OpenAI Headcount, Roles &amp; Talent Reports (7,242 Mapped)"
     },
     {
+      "url": "https://metix.ai/reports/companies/robinhood",
+      "canonical": "https://metix.ai/reports/companies/robinhood",
+      "kind": "mapping",
+      "slug": "robinhood",
+      "lastmod": "2026-10-22",
+      "title": "Robinhood Headcount, Roles &amp; Talent Reports (3,551 Mapped)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/sap",
       "canonical": "https://metix.ai/reports/companies/sap",
       "kind": "mapping",
@@ -1149,12 +1205,12 @@
       "title": "Atlassian Headcount, Roles &amp; Talent Reports (17,909 Mapped)"
     },
     {
-      "url": "https://metix.ai/reports/companies/robinhood",
-      "canonical": "https://metix.ai/reports/companies/robinhood",
+      "url": "https://metix.ai/reports/companies/block",
+      "canonical": "https://metix.ai/reports/companies/block",
       "kind": "mapping",
-      "slug": "robinhood",
-      "lastmod": "2026-10-22",
-      "title": "Robinhood Headcount, Roles &amp; Talent Reports (3,551 Mapped)"
+      "slug": "block",
+      "lastmod": "2026-11-03",
+      "title": "Block Headcount, Roles &amp; Talent Reports (3,418 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/apple",
@@ -1163,14 +1219,6 @@
       "slug": "apple",
       "lastmod": "2026-11-25",
       "title": "Apple Engineering Headcount, Hiring &amp; Talent Reports (14 Cuts)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/block",
-      "canonical": "https://metix.ai/reports/companies/block",
-      "kind": "mapping",
-      "slug": "block",
-      "lastmod": "2026-11-03",
-      "title": "Block Headcount, Roles &amp; Talent Reports (3,418 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/fortinet",
@@ -1237,36 +1285,12 @@
       "title": "Visa Employees by Country &amp; Role Benchmarks (41,535 Staff)"
     },
     {
-      "url": "https://metix.ai/reports/companies/elastic",
-      "canonical": "https://metix.ai/reports/companies/elastic",
-      "kind": "mapping",
-      "slug": "elastic",
-      "lastmod": "2026-11-26",
-      "title": "Elastic Headcount, Roles &amp; Talent Reports (3,763 Mapped)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/palantir",
-      "canonical": "https://metix.ai/reports/companies/palantir",
-      "kind": "mapping",
-      "slug": "palantir",
-      "lastmod": "2026-10-08",
-      "title": "Palantir Headcount, Roles &amp; Talent Reports (4,665 Mapped)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/waymo",
       "canonical": "https://metix.ai/reports/companies/waymo",
       "kind": "mapping",
       "slug": "waymo",
       "lastmod": "2026-10-14",
       "title": "Waymo Headcount, Roles &amp; Talent Reports (3,356 Mapped)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/workday",
-      "canonical": "https://metix.ai/reports/companies/workday",
-      "kind": "mapping",
-      "slug": "workday",
-      "lastmod": "2026-11-26",
-      "title": "Workday Headcount, Roles &amp; Talent Reports (20,583 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/zoox",
@@ -1285,12 +1309,28 @@
       "title": "Anthropic Headcount, Roles &amp; Talent Reports (3,527 Mapped)"
     },
     {
-      "url": "https://metix.ai/reports/companies/linkedin",
-      "canonical": "https://metix.ai/reports/companies/linkedin",
+      "url": "https://metix.ai/reports/companies/elastic",
+      "canonical": "https://metix.ai/reports/companies/elastic",
       "kind": "mapping",
-      "slug": "linkedin",
-      "lastmod": "2026-11-05",
-      "title": "LinkedIn Employees by Country &amp; Role Benchmarks (277,785 Staff)"
+      "slug": "elastic",
+      "lastmod": "2026-11-26",
+      "title": "Elastic Headcount, Roles &amp; Talent Reports (3,763 Mapped)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/palantir",
+      "canonical": "https://metix.ai/reports/companies/palantir",
+      "kind": "mapping",
+      "slug": "palantir",
+      "lastmod": "2026-10-08",
+      "title": "Palantir Headcount, Roles &amp; Talent Reports (4,665 Mapped)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/workday",
+      "canonical": "https://metix.ai/reports/companies/workday",
+      "kind": "mapping",
+      "slug": "workday",
+      "lastmod": "2026-11-26",
+      "title": "Workday Headcount, Roles &amp; Talent Reports (20,583 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/plaid",
@@ -1301,6 +1341,22 @@
       "title": "Plaid Headcount, Roles &amp; Talent Reports (1,307 Mapped)"
     },
     {
+      "url": "https://metix.ai/reports/companies/linkedin",
+      "canonical": "https://metix.ai/reports/companies/linkedin",
+      "kind": "mapping",
+      "slug": "linkedin",
+      "lastmod": "2026-11-05",
+      "title": "LinkedIn Employees by Country &amp; Role Benchmarks (277,785 Staff)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/qualcomm",
+      "canonical": "https://metix.ai/reports/companies/qualcomm",
+      "kind": "mapping",
+      "slug": "qualcomm",
+      "lastmod": "2026-11-25",
+      "title": "Qualcomm Engineering Headcount, Hiring &amp; Talent Reports (8 Cuts)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/shopify",
       "canonical": "https://metix.ai/reports/companies/shopify",
       "kind": "mapping",
@@ -1309,12 +1365,28 @@
       "title": "Shopify Employees by Country &amp; Role Benchmarks (16,746 Staff)"
     },
     {
-      "url": "https://metix.ai/reports/companies/qualcomm",
-      "canonical": "https://metix.ai/reports/companies/qualcomm",
+      "url": "https://metix.ai/reports/companies/sofi",
+      "canonical": "https://metix.ai/reports/companies/sofi",
       "kind": "mapping",
-      "slug": "qualcomm",
+      "slug": "sofi",
       "lastmod": "2026-11-25",
-      "title": "Qualcomm Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)"
+      "title": "SoFi Engineering Headcount, Hiring &amp; Talent Reports (8 Cuts)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/tesla",
+      "canonical": "https://metix.ai/reports/companies/tesla",
+      "kind": "mapping",
+      "slug": "tesla",
+      "lastmod": "2026-11-25",
+      "title": "Tesla Engineering Headcount, Hiring &amp; Talent Reports (8 Cuts)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/aurora",
+      "canonical": "https://metix.ai/reports/companies/aurora",
+      "kind": "mapping",
+      "slug": "aurora",
+      "lastmod": "2026-11-25",
+      "title": "Aurora Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)"
     },
     {
       "url": "https://metix.ai/reports/companies/sentinelone",
@@ -1325,28 +1397,12 @@
       "title": "SentinelOne Headcount, Roles &amp; Talent Reports (2,612 Mapped)"
     },
     {
-      "url": "https://metix.ai/reports/companies/sofi",
-      "canonical": "https://metix.ai/reports/companies/sofi",
+      "url": "https://metix.ai/reports/companies/affirm",
+      "canonical": "https://metix.ai/reports/companies/affirm",
       "kind": "mapping",
-      "slug": "sofi",
-      "lastmod": "2026-11-25",
-      "title": "SoFi Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/tesla",
-      "canonical": "https://metix.ai/reports/companies/tesla",
-      "kind": "mapping",
-      "slug": "tesla",
-      "lastmod": "2026-11-25",
-      "title": "Tesla Engineering Headcount, Hiring &amp; Talent Reports (7 Cuts)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/aurora",
-      "canonical": "https://metix.ai/reports/companies/aurora",
-      "kind": "mapping",
-      "slug": "aurora",
-      "lastmod": "2026-11-25",
-      "title": "Aurora Engineering Headcount, Hiring &amp; Talent Reports (6 Cuts)"
+      "slug": "affirm",
+      "lastmod": "2026-11-04",
+      "title": "Affirm Headcount, Roles &amp; Talent Reports (2,687 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/netflix",
@@ -1355,6 +1411,14 @@
       "slug": "netflix",
       "lastmod": "2026-11-12",
       "title": "Netflix Employees by Country &amp; Role Benchmarks (24,497 Staff)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/ramp",
+      "canonical": "https://metix.ai/reports/companies/ramp",
+      "kind": "mapping",
+      "slug": "ramp",
+      "lastmod": "2026-11-08",
+      "title": "Ramp Headcount, Roles &amp; Talent Reports (2,133 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/shield-ai",
@@ -1379,14 +1443,6 @@
       "slug": "splunk",
       "lastmod": "2026-11-27",
       "title": "Splunk Headcount, Roles &amp; Talent Reports (7,558 Mapped)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/affirm",
-      "canonical": "https://metix.ai/reports/companies/affirm",
-      "kind": "mapping",
-      "slug": "affirm",
-      "lastmod": "2026-11-04",
-      "title": "Affirm Headcount, Roles &amp; Talent Reports (2,687 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/amd",
@@ -1419,14 +1475,6 @@
       "slug": "jpmorgan-chase",
       "lastmod": "2026-11-25",
       "title": "JPMorgan Chase Engineering Headcount, Hiring &amp; Talent Reports (5 Cuts)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/ramp",
-      "canonical": "https://metix.ai/reports/companies/ramp",
-      "kind": "mapping",
-      "slug": "ramp",
-      "lastmod": "2026-11-08",
-      "title": "Ramp Headcount, Roles &amp; Talent Reports (2,133 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/scale-ai",
@@ -1477,12 +1525,36 @@
       "title": "Synopsys Engineering Headcount, Hiring &amp; Talent Reports (4 Cuts)"
     },
     {
+      "url": "https://metix.ai/reports/companies/xai",
+      "canonical": "https://metix.ai/reports/companies/xai",
+      "kind": "mapping",
+      "slug": "xai",
+      "lastmod": "2026-11-25",
+      "title": "xAI Engineering Headcount, Hiring &amp; Talent Reports (4 Cuts)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/brex",
+      "canonical": "https://metix.ai/reports/companies/brex",
+      "kind": "mapping",
+      "slug": "brex",
+      "lastmod": "2026-11-07",
+      "title": "Brex Headcount, Roles &amp; Talent Reports (1,500 Mapped)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/canva",
       "canonical": "https://metix.ai/reports/companies/canva",
       "kind": "mapping",
       "slug": "canva",
       "lastmod": "2026-11-01",
       "title": "Canva Employees by Country &amp; Role Benchmarks (12,727 Staff)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/chime",
+      "canonical": "https://metix.ai/reports/companies/chime",
+      "kind": "mapping",
+      "slug": "chime",
+      "lastmod": "2026-11-18",
+      "title": "Chime Headcount, Roles &amp; Talent Reports (1,807 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/fastly",
@@ -1549,14 +1621,6 @@
       "title": "Wiz Headcount, Roles &amp; Talent Reports (2,086 Mapped)"
     },
     {
-      "url": "https://metix.ai/reports/companies/xai",
-      "canonical": "https://metix.ai/reports/companies/xai",
-      "kind": "mapping",
-      "slug": "xai",
-      "lastmod": "2026-11-25",
-      "title": "xAI Engineering Headcount, Hiring &amp; Talent Reports (3 Cuts)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/asana",
       "canonical": "https://metix.ai/reports/companies/asana",
       "kind": "mapping",
@@ -1571,22 +1635,6 @@
       "slug": "autodesk",
       "lastmod": "2026-11-27",
       "title": "Autodesk Headcount, Roles &amp; Talent Reports (18,592 Mapped)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/brex",
-      "canonical": "https://metix.ai/reports/companies/brex",
-      "kind": "mapping",
-      "slug": "brex",
-      "lastmod": "2026-11-07",
-      "title": "Brex Headcount, Roles &amp; Talent Reports (1,500 Mapped)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/chime",
-      "canonical": "https://metix.ai/reports/companies/chime",
-      "kind": "mapping",
-      "slug": "chime",
-      "lastmod": "2026-11-18",
-      "title": "Chime Headcount, Roles &amp; Talent Reports (1,807 Mapped)"
     },
     {
       "url": "https://metix.ai/reports/companies/deel",
@@ -5073,7 +5121,7 @@
       "canonical": "https://metix.ai/reports/series/career-families",
       "kind": "series",
       "slug": "career-families",
-      "lastmod": "2026-11-29",
+      "lastmod": "2026-12-01",
       "title": "Company &amp; Career-Family Report Directory"
     }
   ]
