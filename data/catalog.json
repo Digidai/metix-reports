@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T02:00:20Z",
+  "generated_at": "2026-12-04T14:48:01Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 647,
+    "total": 654,
     "hubs": 2,
-    "series": 392,
+    "series": 399,
     "mapping": 253
   },
   "entries": [
@@ -17,7 +17,7 @@
       "canonical": "https://metix.ai/reports/",
       "kind": "hub",
       "slug": null,
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Metix AI Reports"
     },
     {
@@ -25,7 +25,7 @@
       "canonical": "https://metix.ai/reports/series/",
       "kind": "hub",
       "slug": null,
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Metix AI Series Reports"
     },
     {
@@ -986,7 +986,7 @@
       "kind": "mapping",
       "slug": "amazon",
       "lastmod": "2026-11-25",
-      "title": "Amazon Headcount &amp; Hiring 2026 (66 Benchmarks)"
+      "title": "Amazon Headcount &amp; Hiring 2026 (67 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/nvidia",
@@ -1002,7 +1002,7 @@
       "kind": "mapping",
       "slug": "meta",
       "lastmod": "2026-11-25",
-      "title": "Meta Headcount &amp; Hiring 2026 (53 Benchmarks)"
+      "title": "Meta Headcount &amp; Hiring 2026 (54 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/microsoft",
@@ -1013,20 +1013,20 @@
       "title": "Microsoft Headcount &amp; Hiring 2026 (50 Benchmarks)"
     },
     {
-      "url": "https://metix.ai/reports/companies/salesforce",
-      "canonical": "https://metix.ai/reports/companies/salesforce",
-      "kind": "mapping",
-      "slug": "salesforce",
-      "lastmod": "2026-11-07",
-      "title": "Salesforce Employees by Country 2026 (85,282)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/stripe",
       "canonical": "https://metix.ai/reports/companies/stripe",
       "kind": "mapping",
       "slug": "stripe",
       "lastmod": "2026-10-27",
       "title": "Stripe Headcount &amp; Employees 2026 (11,452)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/salesforce",
+      "canonical": "https://metix.ai/reports/companies/salesforce",
+      "kind": "mapping",
+      "slug": "salesforce",
+      "lastmod": "2026-11-07",
+      "title": "Salesforce Employees by Country 2026 (85,282)"
     },
     {
       "url": "https://metix.ai/reports/companies/oracle",
@@ -1085,20 +1085,20 @@
       "title": "Datadog Headcount &amp; Employees 2026 (8,488)"
     },
     {
-      "url": "https://metix.ai/reports/companies/cloudflare",
-      "canonical": "https://metix.ai/reports/companies/cloudflare",
-      "kind": "mapping",
-      "slug": "cloudflare",
-      "lastmod": "2026-10-29",
-      "title": "Cloudflare Headcount &amp; Employees 2026 (5,355)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/paypal",
       "canonical": "https://metix.ai/reports/companies/paypal",
       "kind": "mapping",
       "slug": "paypal",
       "lastmod": "2026-11-11",
       "title": "PayPal Employees by Country 2026 (30,511)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/cloudflare",
+      "canonical": "https://metix.ai/reports/companies/cloudflare",
+      "kind": "mapping",
+      "slug": "cloudflare",
+      "lastmod": "2026-10-29",
+      "title": "Cloudflare Headcount &amp; Employees 2026 (5,355)"
     },
     {
       "url": "https://metix.ai/reports/companies/palo-alto-networks",
@@ -1181,14 +1181,6 @@
       "title": "Okta Headcount &amp; Employees 2026 (6,867)"
     },
     {
-      "url": "https://metix.ai/reports/companies/sap",
-      "canonical": "https://metix.ai/reports/companies/sap",
-      "kind": "mapping",
-      "slug": "sap",
-      "lastmod": "2026-11-25",
-      "title": "SAP Headcount &amp; Hiring 2026 (17 Benchmarks)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/atlassian",
       "canonical": "https://metix.ai/reports/companies/atlassian",
       "kind": "mapping",
@@ -1197,12 +1189,12 @@
       "title": "Atlassian Headcount &amp; Employees 2026 (17,909)"
     },
     {
-      "url": "https://metix.ai/reports/companies/robinhood",
-      "canonical": "https://metix.ai/reports/companies/robinhood",
+      "url": "https://metix.ai/reports/companies/sap",
+      "canonical": "https://metix.ai/reports/companies/sap",
       "kind": "mapping",
-      "slug": "robinhood",
-      "lastmod": "2026-10-22",
-      "title": "Robinhood Headcount &amp; Employees 2026 (3,551)"
+      "slug": "sap",
+      "lastmod": "2026-11-25",
+      "title": "SAP Headcount &amp; Hiring 2026 (17 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/block",
@@ -1213,12 +1205,28 @@
       "title": "Block Headcount &amp; Employees 2026 (3,418)"
     },
     {
+      "url": "https://metix.ai/reports/companies/robinhood",
+      "canonical": "https://metix.ai/reports/companies/robinhood",
+      "kind": "mapping",
+      "slug": "robinhood",
+      "lastmod": "2026-10-22",
+      "title": "Robinhood Headcount &amp; Employees 2026 (3,551)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/apple",
       "canonical": "https://metix.ai/reports/companies/apple",
       "kind": "mapping",
       "slug": "apple",
       "lastmod": "2026-11-25",
       "title": "Apple Headcount &amp; Hiring 2026 (14 Benchmarks)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/capital-one",
+      "canonical": "https://metix.ai/reports/companies/capital-one",
+      "kind": "mapping",
+      "slug": "capital-one",
+      "lastmod": "2026-11-25",
+      "title": "Capital One Headcount &amp; Hiring 2026 (14 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/fortinet",
@@ -1229,12 +1237,12 @@
       "title": "Fortinet Headcount &amp; Employees 2026 (13,192)"
     },
     {
-      "url": "https://metix.ai/reports/companies/capital-one",
-      "canonical": "https://metix.ai/reports/companies/capital-one",
+      "url": "https://metix.ai/reports/companies/intuit",
+      "canonical": "https://metix.ai/reports/companies/intuit",
       "kind": "mapping",
-      "slug": "capital-one",
-      "lastmod": "2026-11-25",
-      "title": "Capital One Headcount &amp; Hiring 2026 (13 Benchmarks)"
+      "slug": "intuit",
+      "lastmod": "2026-12-03",
+      "title": "Intuit Headcount &amp; Employees 2026 (22,646)"
     },
     {
       "url": "https://metix.ai/reports/companies/spacex",
@@ -1267,14 +1275,6 @@
       "slug": "coreweave",
       "lastmod": "2026-11-25",
       "title": "CoreWeave Headcount &amp; Hiring 2026 (11 Benchmarks)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/intuit",
-      "canonical": "https://metix.ai/reports/companies/intuit",
-      "kind": "mapping",
-      "slug": "intuit",
-      "lastmod": "2026-11-13",
-      "title": "Intuit Employees by Country 2026 (23,983)"
     },
     {
       "url": "https://metix.ai/reports/companies/visa",
@@ -1341,20 +1341,12 @@
       "title": "Plaid Headcount &amp; Employees 2026 (1,307)"
     },
     {
-      "url": "https://metix.ai/reports/companies/linkedin",
-      "canonical": "https://metix.ai/reports/companies/linkedin",
-      "kind": "mapping",
-      "slug": "linkedin",
-      "lastmod": "2026-11-05",
-      "title": "LinkedIn Employees by Country 2026 (277,785)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/qualcomm",
       "canonical": "https://metix.ai/reports/companies/qualcomm",
       "kind": "mapping",
       "slug": "qualcomm",
       "lastmod": "2026-11-25",
-      "title": "Qualcomm Headcount &amp; Hiring 2026 (8 Benchmarks)"
+      "title": "Qualcomm Headcount &amp; Hiring 2026 (9 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/shopify",
@@ -1363,6 +1355,22 @@
       "slug": "shopify",
       "lastmod": "2026-10-28",
       "title": "Shopify Employees by Country 2026 (16,746)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/linkedin",
+      "canonical": "https://metix.ai/reports/companies/linkedin",
+      "kind": "mapping",
+      "slug": "linkedin",
+      "lastmod": "2026-11-05",
+      "title": "LinkedIn Employees by Country 2026 (277,785)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/sentinelone",
+      "canonical": "https://metix.ai/reports/companies/sentinelone",
+      "kind": "mapping",
+      "slug": "sentinelone",
+      "lastmod": "2026-11-26",
+      "title": "SentinelOne Headcount &amp; Employees 2026 (2,612)"
     },
     {
       "url": "https://metix.ai/reports/companies/sofi",
@@ -1389,20 +1397,20 @@
       "title": "Aurora Headcount &amp; Hiring 2026 (7 Benchmarks)"
     },
     {
-      "url": "https://metix.ai/reports/companies/sentinelone",
-      "canonical": "https://metix.ai/reports/companies/sentinelone",
-      "kind": "mapping",
-      "slug": "sentinelone",
-      "lastmod": "2026-11-26",
-      "title": "SentinelOne Headcount &amp; Employees 2026 (2,612)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/affirm",
       "canonical": "https://metix.ai/reports/companies/affirm",
       "kind": "mapping",
       "slug": "affirm",
       "lastmod": "2026-11-04",
       "title": "Affirm Headcount &amp; Employees 2026 (2,687)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/amd",
+      "canonical": "https://metix.ai/reports/companies/amd",
+      "kind": "mapping",
+      "slug": "amd",
+      "lastmod": "2026-11-25",
+      "title": "AMD Headcount &amp; Hiring 2026 (6 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/confluent",
@@ -1453,20 +1461,20 @@
       "title": "Splunk Headcount &amp; Employees 2026 (7,558)"
     },
     {
-      "url": "https://metix.ai/reports/companies/amd",
-      "canonical": "https://metix.ai/reports/companies/amd",
-      "kind": "mapping",
-      "slug": "amd",
-      "lastmod": "2026-11-25",
-      "title": "AMD Headcount &amp; Hiring 2026 (5 Benchmarks)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/cerebras",
       "canonical": "https://metix.ai/reports/companies/cerebras",
       "kind": "mapping",
       "slug": "cerebras",
       "lastmod": "2026-11-25",
       "title": "Cerebras Headcount &amp; Hiring 2026 (5 Benchmarks)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/intel",
+      "canonical": "https://metix.ai/reports/companies/intel",
+      "kind": "mapping",
+      "slug": "intel",
+      "lastmod": "2026-11-25",
+      "title": "Intel Headcount &amp; Hiring 2026 (5 Benchmarks)"
     },
     {
       "url": "https://metix.ai/reports/companies/jpmorgan-chase",
@@ -1493,6 +1501,14 @@
       "title": "Twilio Headcount &amp; Employees 2026 (5,768)"
     },
     {
+      "url": "https://metix.ai/reports/companies/canva",
+      "canonical": "https://metix.ai/reports/companies/canva",
+      "kind": "mapping",
+      "slug": "canva",
+      "lastmod": "2026-11-01",
+      "title": "Canva Employees by Country 2026 (12,727)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/figma",
       "canonical": "https://metix.ai/reports/companies/figma",
       "kind": "mapping",
@@ -1509,12 +1525,12 @@
       "title": "GitLab Headcount &amp; Hiring 2026 (4 Benchmarks)"
     },
     {
-      "url": "https://metix.ai/reports/companies/intel",
-      "canonical": "https://metix.ai/reports/companies/intel",
+      "url": "https://metix.ai/reports/companies/pinterest",
+      "canonical": "https://metix.ai/reports/companies/pinterest",
       "kind": "mapping",
-      "slug": "intel",
-      "lastmod": "2026-11-25",
-      "title": "Intel Headcount &amp; Hiring 2026 (4 Benchmarks)"
+      "slug": "pinterest",
+      "lastmod": "2026-12-03",
+      "title": "Pinterest Headcount &amp; Employees 2026 (8,104)"
     },
     {
       "url": "https://metix.ai/reports/companies/synopsys",
@@ -1525,6 +1541,14 @@
       "title": "Synopsys Headcount &amp; Hiring 2026 (4 Benchmarks)"
     },
     {
+      "url": "https://metix.ai/reports/companies/wiz",
+      "canonical": "https://metix.ai/reports/companies/wiz",
+      "kind": "mapping",
+      "slug": "wiz",
+      "lastmod": "2026-11-15",
+      "title": "Wiz Headcount &amp; Employees 2026 (2,086)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/xai",
       "canonical": "https://metix.ai/reports/companies/xai",
       "kind": "mapping",
@@ -1533,20 +1557,20 @@
       "title": "xAI Headcount &amp; Hiring 2026 (4 Benchmarks)"
     },
     {
+      "url": "https://metix.ai/reports/companies/autodesk",
+      "canonical": "https://metix.ai/reports/companies/autodesk",
+      "kind": "mapping",
+      "slug": "autodesk",
+      "lastmod": "2026-11-27",
+      "title": "Autodesk Headcount &amp; Employees 2026 (18,592)"
+    },
+    {
       "url": "https://metix.ai/reports/companies/brex",
       "canonical": "https://metix.ai/reports/companies/brex",
       "kind": "mapping",
       "slug": "brex",
       "lastmod": "2026-11-07",
       "title": "Brex Headcount &amp; Employees 2026 (1,500)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/canva",
-      "canonical": "https://metix.ai/reports/companies/canva",
-      "kind": "mapping",
-      "slug": "canva",
-      "lastmod": "2026-11-01",
-      "title": "Canva Employees by Country 2026 (12,727)"
     },
     {
       "url": "https://metix.ai/reports/companies/chime",
@@ -1605,36 +1629,12 @@
       "title": "New Relic Headcount &amp; Employees 2026 (2,480)"
     },
     {
-      "url": "https://metix.ai/reports/companies/pinterest",
-      "canonical": "https://metix.ai/reports/companies/pinterest",
-      "kind": "mapping",
-      "slug": "pinterest",
-      "lastmod": "2026-11-10",
-      "title": "Pinterest Headcount &amp; Employees 2026 (8,104)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/wiz",
-      "canonical": "https://metix.ai/reports/companies/wiz",
-      "kind": "mapping",
-      "slug": "wiz",
-      "lastmod": "2026-11-15",
-      "title": "Wiz Headcount &amp; Employees 2026 (2,086)"
-    },
-    {
       "url": "https://metix.ai/reports/companies/asana",
       "canonical": "https://metix.ai/reports/companies/asana",
       "kind": "mapping",
       "slug": "asana",
       "lastmod": "2026-11-05",
       "title": "Asana Headcount &amp; Employees 2026 (2,373)"
-    },
-    {
-      "url": "https://metix.ai/reports/companies/autodesk",
-      "canonical": "https://metix.ai/reports/companies/autodesk",
-      "kind": "mapping",
-      "slug": "autodesk",
-      "lastmod": "2026-11-27",
-      "title": "Autodesk Headcount &amp; Employees 2026 (18,592)"
     },
     {
       "url": "https://metix.ai/reports/companies/deel",
@@ -1729,7 +1729,7 @@
       "canonical": "https://metix.ai/reports/roles/software-engineer",
       "kind": "mapping",
       "slug": "software-engineer",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-03",
       "title": "Software Engineer Headcount 2026: Amazon (68,793)"
     },
     {
@@ -1741,20 +1741,20 @@
       "title": "Solutions Arch Headcount 2026: Amazon vs Google"
     },
     {
+      "url": "https://metix.ai/reports/roles/systems-hardware-engineer",
+      "canonical": "https://metix.ai/reports/roles/systems-hardware-engineer",
+      "kind": "mapping",
+      "slug": "systems-hardware-engineer",
+      "lastmod": "2026-12-03",
+      "title": "Systems &amp; Hardware Headcount 2026 (14 Reports)"
+    },
+    {
       "url": "https://metix.ai/reports/roles/ai-research-scientist",
       "canonical": "https://metix.ai/reports/roles/ai-research-scientist",
       "kind": "mapping",
       "slug": "ai-research-scientist",
       "lastmod": "2026-11-27",
       "title": "AI Research Headcount 2026: Amazon vs Meta"
-    },
-    {
-      "url": "https://metix.ai/reports/roles/systems-hardware-engineer",
-      "canonical": "https://metix.ai/reports/roles/systems-hardware-engineer",
-      "kind": "mapping",
-      "slug": "systems-hardware-engineer",
-      "lastmod": "2026-12-02",
-      "title": "Systems &amp; Hardware Headcount 2026 (13 Reports)"
     },
     {
       "url": "https://metix.ai/reports/roles/customer-success-tam",
@@ -1781,6 +1781,14 @@
       "title": "BizOps &amp; Finance Headcount 2026: Amazon vs IBM"
     },
     {
+      "url": "https://metix.ai/reports/roles/product-manager",
+      "canonical": "https://metix.ai/reports/roles/product-manager",
+      "kind": "mapping",
+      "slug": "product-manager",
+      "lastmod": "2026-12-03",
+      "title": "Product Manager Headcount 2026: Google vs Meta"
+    },
+    {
       "url": "https://metix.ai/reports/roles/security-engineer",
       "canonical": "https://metix.ai/reports/roles/security-engineer",
       "kind": "mapping",
@@ -1795,14 +1803,6 @@
       "slug": "machine-learning-engineer",
       "lastmod": "2026-11-13",
       "title": "ML Engineer Headcount 2026: Databricks vs Meta"
-    },
-    {
-      "url": "https://metix.ai/reports/roles/product-manager",
-      "canonical": "https://metix.ai/reports/roles/product-manager",
-      "kind": "mapping",
-      "slug": "product-manager",
-      "lastmod": "2026-11-26",
-      "title": "Product Manager Headcount 2026: Google vs Meta"
     },
     {
       "url": "https://metix.ai/reports/roles/account-executive",
@@ -1893,6 +1893,14 @@
       "title": "Mobile Engineer Headcount 2026: Apple vs Google"
     },
     {
+      "url": "https://metix.ai/reports/roles/qa-test-engineer",
+      "canonical": "https://metix.ai/reports/roles/qa-test-engineer",
+      "kind": "mapping",
+      "slug": "qa-test-engineer",
+      "lastmod": "2026-12-03",
+      "title": "QA &amp; SDET Headcount by Company 2026: IBM vs Oracle"
+    },
+    {
       "url": "https://metix.ai/reports/roles/backend-engineer",
       "canonical": "https://metix.ai/reports/roles/backend-engineer",
       "kind": "mapping",
@@ -1917,14 +1925,6 @@
       "title": "Network Engineer Headcount 2026: Cisco vs Microsoft"
     },
     {
-      "url": "https://metix.ai/reports/roles/qa-test-engineer",
-      "canonical": "https://metix.ai/reports/roles/qa-test-engineer",
-      "kind": "mapping",
-      "slug": "qa-test-engineer",
-      "lastmod": "2026-10-16",
-      "title": "QA &amp; SDET Headcount by Company 2026: IBM vs Oracle"
-    },
-    {
       "url": "https://metix.ai/reports/locations/",
       "canonical": "https://metix.ai/reports/locations/",
       "kind": "mapping",
@@ -1937,7 +1937,7 @@
       "canonical": "https://metix.ai/reports/locations/united-states",
       "kind": "mapping",
       "slug": "united-states",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-03",
       "title": "Tech Headcount in United States 2026: IBM, LinkedIn"
     },
     {
@@ -1945,7 +1945,7 @@
       "canonical": "https://metix.ai/reports/locations/united-kingdom",
       "kind": "mapping",
       "slug": "united-kingdom",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-03",
       "title": "Tech Headcount in UK 2026: LinkedIn, IBM"
     },
     {
@@ -1953,7 +1953,7 @@
       "canonical": "https://metix.ai/reports/locations/india",
       "kind": "mapping",
       "slug": "india",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-12-03",
       "title": "Tech Headcount in India 2026: IBM, LinkedIn"
     },
     {
@@ -1961,7 +1961,7 @@
       "canonical": "https://metix.ai/reports/locations/canada",
       "kind": "mapping",
       "slug": "canada",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-03",
       "title": "Tech Headcount in Canada 2026: IBM, Shopify"
     },
     {
@@ -1969,7 +1969,7 @@
       "canonical": "https://metix.ai/reports/locations/ireland",
       "kind": "mapping",
       "slug": "ireland",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-12-03",
       "title": "Ireland Tech Headcount 2026: Salesforce &amp; LinkedIn"
     },
     {
@@ -1977,7 +1977,7 @@
       "canonical": "https://metix.ai/reports/locations/germany",
       "kind": "mapping",
       "slug": "germany",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-12-03",
       "title": "Tech Headcount in Germany 2026: IBM, Adobe"
     },
     {
@@ -2051,6 +2051,62 @@
       "slug": "france",
       "lastmod": "2026-11-27",
       "title": "Tech Headcount in France 2026: Fortinet, Snap"
+    },
+    {
+      "url": "https://metix.ai/reports/series/adobe-to-design-saas-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/adobe-to-design-saas-talent-flow-2026",
+      "kind": "series",
+      "slug": "adobe-to-design-saas-talent-flow-2026",
+      "lastmod": "2026-12-04",
+      "title": "Ex-Adobe at Atlassian (195): Design Saas 2026"
+    },
+    {
+      "url": "https://metix.ai/reports/series/cloud-security-cnapp-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/cloud-security-cnapp-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "cloud-security-cnapp-swe-vendor-bench-2026",
+      "lastmod": "2026-12-04",
+      "title": "Cloud Security SWE 2026: Palo Alto (2,554)"
+    },
+    {
+      "url": "https://metix.ai/reports/series/intuit-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/intuit-company-teardown-2026",
+      "kind": "series",
+      "slug": "intuit-company-teardown-2026",
+      "lastmod": "2026-12-04",
+      "title": "Intuit Headcount 2026: 22,646 Staff (SWE 4,653)"
+    },
+    {
+      "url": "https://metix.ai/reports/series/pinterest-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/pinterest-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "pinterest-market-entry-geo-2026",
+      "lastmod": "2026-12-04",
+      "title": "Pinterest Headcount 2026: US 4,537 vs Ireland 515"
+    },
+    {
+      "url": "https://metix.ai/reports/series/product-mgr-commerce-platforms-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/product-mgr-commerce-platforms-peer-pack-2026",
+      "kind": "series",
+      "slug": "product-mgr-commerce-platforms-peer-pack-2026",
+      "lastmod": "2026-12-04",
+      "title": "PM (Commerce) 2026: PayPal 752 vs Intuit 649"
+    },
+    {
+      "url": "https://metix.ai/reports/series/quality-eng-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/quality-eng-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "quality-eng-employed-vs-open-2026",
+      "lastmod": "2026-12-04",
+      "title": "Quality Engineer Hiring 2026: Amazon (8.2×) &amp; IBM"
+    },
+    {
+      "url": "https://metix.ai/reports/series/systems-eng-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/systems-eng-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "systems-eng-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-04",
+      "title": "Systems Eng (Chips) 2026: Qualcomm 304 vs Intel 187"
     },
     {
       "url": "https://metix.ai/reports/series/docusign-company-teardown-2026",
@@ -4249,7 +4305,7 @@
       "canonical": "https://metix.ai/reports/series/sdet-peer-pack-2026",
       "kind": "series",
       "slug": "sdet-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "SDET 2026: IBM 500 vs Oracle 368"
     },
     {
@@ -4321,7 +4377,7 @@
       "canonical": "https://metix.ai/reports/series/solutions-consultant-peer-pack-2026",
       "kind": "series",
       "slug": "solutions-consultant-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Sol Consultant 2026: Adobe 445 vs ServiceNow 234"
     },
     {
@@ -4401,7 +4457,7 @@
       "canonical": "https://metix.ai/reports/series/dba-peer-pack-2026",
       "kind": "series",
       "slug": "dba-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "DBA 2026: IBM 2,136 vs Oracle 1,174"
     },
     {
@@ -4489,7 +4545,7 @@
       "canonical": "https://metix.ai/reports/series/program-mgr-peer-pack-2026",
       "kind": "series",
       "slug": "program-mgr-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Program Manager 2026: IBM 2,989 vs Oracle 2,569"
     },
     {
@@ -4561,7 +4617,7 @@
       "canonical": "https://metix.ai/reports/series/qa-eng-peer-pack-2026",
       "kind": "series",
       "slug": "qa-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "QA Engineer 2026: IBM 1,928 vs Oracle 1,455"
     },
     {
@@ -4585,7 +4641,7 @@
       "canonical": "https://metix.ai/reports/series/analytics-eng-peer-pack-2026",
       "kind": "series",
       "slug": "analytics-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Analytics Engineer 2026: Netflix 119 vs Airbnb 44"
     },
     {
@@ -4689,7 +4745,7 @@
       "canonical": "https://metix.ai/reports/series/staff-eng-peer-pack-2026",
       "kind": "series",
       "slug": "staff-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Staff Engineer 2026: Google 205 vs IBM 149"
     },
     {
@@ -4713,7 +4769,7 @@
       "canonical": "https://metix.ai/reports/series/appsec-eng-peer-pack-2026",
       "kind": "series",
       "slug": "appsec-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "AppSec Engineer 2026: Amazon 117 vs Salesforce 54"
     },
     {
@@ -4753,8 +4809,8 @@
       "canonical": "https://metix.ai/reports/series/openai-company-teardown-2026",
       "kind": "series",
       "slug": "openai-company-teardown-2026",
-      "lastmod": "2026-12-03",
-      "title": "OpenAI Headcount 2026: 7,242 Staff"
+      "lastmod": "2026-12-04",
+      "title": "OpenAI Headcount 2026: 8,771 Staff"
     },
     {
       "url": "https://metix.ai/reports/series/platform-eng-peer-pack-2026",
@@ -4785,8 +4841,8 @@
       "canonical": "https://metix.ai/reports/series/anthropic-company-teardown-2026",
       "kind": "series",
       "slug": "anthropic-company-teardown-2026",
-      "lastmod": "2026-12-03",
-      "title": "Anthropic Headcount 2026: 3,527 Staff"
+      "lastmod": "2026-12-04",
+      "title": "Anthropic Headcount 2026: 4,407 Staff"
     },
     {
       "url": "https://metix.ai/reports/series/data-analyst-peer-pack-2026",
@@ -4809,15 +4865,15 @@
       "canonical": "https://metix.ai/reports/series/ml-eng-employed-vs-open-2026",
       "kind": "series",
       "slug": "ml-eng-employed-vs-open-2026",
-      "lastmod": "2026-12-03",
-      "title": "ML Engineer Hiring 2026: Meta (484.8×) &amp; Google"
+      "lastmod": "2026-12-04",
+      "title": "ML Engineer Hiring 2026: Meta (204.8×) &amp; Google"
     },
     {
       "url": "https://metix.ai/reports/series/tech-recruiter-peer-pack-2026",
       "canonical": "https://metix.ai/reports/series/tech-recruiter-peer-pack-2026",
       "kind": "series",
       "slug": "tech-recruiter-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Technical Recruiter 2026: Amazon vs Google (1,132)"
     },
     {
@@ -4825,7 +4881,7 @@
       "canonical": "https://metix.ai/reports/series/be-eng-peer-pack-2026",
       "kind": "series",
       "slug": "be-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Backend Engineer 2026: LinkedIn 88 vs Shopify 49"
     },
     {
@@ -4849,7 +4905,7 @@
       "canonical": "https://metix.ai/reports/series/devops-eng-peer-pack-2026",
       "kind": "series",
       "slug": "devops-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "DevOps Engineer 2026: Amazon 560 vs Microsoft 296"
     },
     {
@@ -4881,7 +4937,7 @@
       "canonical": "https://metix.ai/reports/series/fw-eng-peer-pack-2026",
       "kind": "series",
       "slug": "fw-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Firmware Engineer 2026: Apple 820 vs Qualcomm 521"
     },
     {
@@ -4921,7 +4977,7 @@
       "canonical": "https://metix.ai/reports/series/ios-eng-peer-pack-2026",
       "kind": "series",
       "slug": "ios-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "iOS Engineer 2026: Apple 367 vs Meta 83"
     },
     {
@@ -4945,7 +5001,7 @@
       "canonical": "https://metix.ai/reports/series/tpm-peer-pack-2026",
       "kind": "series",
       "slug": "tpm-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "TPM 2026: Amazon 5,100 vs Google 3,831"
     },
     {
@@ -4953,7 +5009,7 @@
       "canonical": "https://metix.ai/reports/series/applied-scientist-peer-pack-2026",
       "kind": "series",
       "slug": "applied-scientist-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Applied Scientist 2026: Amazon vs Microsoft (4,413)"
     },
     {
@@ -4977,7 +5033,7 @@
       "canonical": "https://metix.ai/reports/series/research-scientist-peer-pack-2026",
       "kind": "series",
       "slug": "research-scientist-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Research Scientist 2026: Meta 3,255 vs Google 790"
     },
     {
@@ -5009,7 +5065,7 @@
       "canonical": "https://metix.ai/reports/series/network-eng-peer-pack-2026",
       "kind": "series",
       "slug": "network-eng-peer-pack-2026",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Network Engineer 2026: Cisco 1,896 vs Juniper 150"
     },
     {
@@ -5185,7 +5241,7 @@
       "canonical": "https://metix.ai/reports/series/career-families",
       "kind": "series",
       "slug": "career-families",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "title": "Company &amp; Career-Family Directory 2026"
     }
   ]
