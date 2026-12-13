@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-12T22:06:23Z
-Counts: 688 URLs (427 series, 259 mapping, 2 hubs).
+Generated: 2026-12-13T21:28:17Z
+Counts: 695 URLs (434 series, 259 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -705,3 +705,10 @@ Counts: 688 URLs (427 series, 259 mapping, 2 hubs).
 - [Inference Serving 2026: Anyscale 489, Groq 1 Job](https://metix.ai/reports/series/inference-serving-talent-2026)
 - [Series methodology](https://metix.ai/reports/series/methodology)
 - [Company &amp; Career-Family Directory 2026](https://metix.ai/reports/series/career-families)
+- [Fivetran Headcount 2026: 1,423 Staff, 296 SWE](https://metix.ai/reports/series/fivetran-company-teardown-2026)
+- [Microsoft to SaaS 2026: Salesforce 3,018 Alumni](https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026)
+- [Chips PM 2026: NVIDIA 489 vs Intel 459](https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026)
+- [Sales Operations Hiring 2026: Amazon 24.5× vs Cisco](https://metix.ai/reports/series/sales-ops-employed-vs-open-2026)
+- [SIEM SWEs 2026: Microsoft 55,906 vs Splunk 1,290](https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026)
+- [Sol Arch 2026: Databricks 1,540 vs MongoDB 293](https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026)
+- [Twilio Staff by Country 2026: US 2,831 vs India 887](https://metix.ai/reports/series/twilio-market-entry-geo-2026)
