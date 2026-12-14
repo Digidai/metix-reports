@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-13T21:28:17Z
-Counts: 695 URLs (434 series, 259 mapping, 2 hubs).
+Generated: 2026-12-14T15:36:12Z
+Counts: 702 URLs (441 series, 259 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -278,6 +278,20 @@ Counts: 695 URLs (434 series, 259 mapping, 2 hubs).
 - [Poland Tech Headcount 2026: 3,229 Staff, 3 Firms](https://metix.ai/reports/locations/poland)
 - [Mexico Tech Headcount 2026: 867 Staff, 3 Firms](https://metix.ai/reports/locations/mexico)
 - [France Tech Headcount 2026: 658 Staff, 2 Firms](https://metix.ai/reports/locations/france)
+- [Apple to Fintech 2026: Coinbase 87, Robinhood 59](https://metix.ai/reports/series/apple-to-fintech-talent-flow-2026)
+- [Chips Eng Mgr 2026: Intel 2,369 vs NVIDIA 800](https://metix.ai/reports/series/eng-mgr-semiconductors-peer-pack-2026)
+- [Grafana Labs Headcount 2026: 1,560 Staff, 387 SWE](https://metix.ai/reports/series/grafana-labs-company-teardown-2026)
+- [Secrets &amp; Vault SWE 2026: HashiCorp 299 vs CyberArk](https://metix.ai/reports/series/secrets-vault-swe-vendor-bench-2026)
+- [Tech Recruiter Hiring 2026: IBM 81.4× vs Amazon](https://metix.ai/reports/series/tech-recruiter-employed-vs-open-2026)
+- [DevTools TPM 2026: Atlassian 86 vs Cloudflare 48](https://metix.ai/reports/series/tpm-devtools-peer-pack-2026)
+- [Zscaler Employees 2026: US 3,126 vs India 3,040](https://metix.ai/reports/series/zscaler-market-entry-geo-2026)
+- [Fivetran Headcount 2026: 1,423 Staff, 296 SWE](https://metix.ai/reports/series/fivetran-company-teardown-2026)
+- [Microsoft to SaaS 2026: Salesforce 3,018 Alumni](https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026)
+- [Chips PM 2026: NVIDIA 489 vs Intel 459](https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026)
+- [Sales Operations Hiring 2026: Amazon 24.5× vs Cisco](https://metix.ai/reports/series/sales-ops-employed-vs-open-2026)
+- [SIEM SWEs 2026: Microsoft 55,906 vs Splunk 1,290](https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026)
+- [Sol Arch 2026: Databricks 1,540 vs MongoDB 293](https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026)
+- [Twilio Staff by Country 2026: US 2,831 vs India 887](https://metix.ai/reports/series/twilio-market-entry-geo-2026)
 - [SaaS Data Eng 2026: Adobe 164 vs Atlassian 152](https://metix.ai/reports/series/data-eng-enterprise-saas-peer-pack-2026)
 - [Data Governance SWE 2026: Informatica 552 Staff](https://metix.ai/reports/series/data-governance-swe-vendor-bench-2026)
 - [Eng Mgr Hiring 2026: Microsoft 168.3× vs Meta](https://metix.ai/reports/series/eng-manager-employed-vs-open-2026)
@@ -705,10 +719,3 @@ Counts: 695 URLs (434 series, 259 mapping, 2 hubs).
 - [Inference Serving 2026: Anyscale 489, Groq 1 Job](https://metix.ai/reports/series/inference-serving-talent-2026)
 - [Series methodology](https://metix.ai/reports/series/methodology)
 - [Company &amp; Career-Family Directory 2026](https://metix.ai/reports/series/career-families)
-- [Fivetran Headcount 2026: 1,423 Staff, 296 SWE](https://metix.ai/reports/series/fivetran-company-teardown-2026)
-- [Microsoft to SaaS 2026: Salesforce 3,018 Alumni](https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026)
-- [Chips PM 2026: NVIDIA 489 vs Intel 459](https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026)
-- [Sales Operations Hiring 2026: Amazon 24.5× vs Cisco](https://metix.ai/reports/series/sales-ops-employed-vs-open-2026)
-- [SIEM SWEs 2026: Microsoft 55,906 vs Splunk 1,290](https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026)
-- [Sol Arch 2026: Databricks 1,540 vs MongoDB 293](https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026)
-- [Twilio Staff by Country 2026: US 2,831 vs India 887](https://metix.ai/reports/series/twilio-market-entry-geo-2026)

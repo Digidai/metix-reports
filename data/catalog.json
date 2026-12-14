@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T21:28:17Z",
+  "generated_at": "2026-12-14T15:36:12Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 695,
+    "total": 702,
     "hubs": 2,
-    "series": 434,
+    "series": 441,
     "mapping": 259
   },
   "entries": [
@@ -2099,6 +2099,118 @@
       "slug": "france",
       "lastmod": "2026-11-27",
       "title": "France Tech Headcount 2026: 658 Staff, 2 Firms"
+    },
+    {
+      "url": "https://metix.ai/reports/series/apple-to-fintech-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/apple-to-fintech-talent-flow-2026",
+      "kind": "series",
+      "slug": "apple-to-fintech-talent-flow-2026",
+      "lastmod": "2026-12-14",
+      "title": "Apple to Fintech 2026: Coinbase 87, Robinhood 59"
+    },
+    {
+      "url": "https://metix.ai/reports/series/eng-mgr-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/eng-mgr-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "eng-mgr-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-14",
+      "title": "Chips Eng Mgr 2026: Intel 2,369 vs NVIDIA 800"
+    },
+    {
+      "url": "https://metix.ai/reports/series/grafana-labs-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/grafana-labs-company-teardown-2026",
+      "kind": "series",
+      "slug": "grafana-labs-company-teardown-2026",
+      "lastmod": "2026-12-14",
+      "title": "Grafana Labs Headcount 2026: 1,560 Staff, 387 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/secrets-vault-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/secrets-vault-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "secrets-vault-swe-vendor-bench-2026",
+      "lastmod": "2026-12-14",
+      "title": "Secrets &amp; Vault SWE 2026: HashiCorp 299 vs CyberArk"
+    },
+    {
+      "url": "https://metix.ai/reports/series/tech-recruiter-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/tech-recruiter-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "tech-recruiter-employed-vs-open-2026",
+      "lastmod": "2026-12-14",
+      "title": "Tech Recruiter Hiring 2026: IBM 81.4× vs Amazon"
+    },
+    {
+      "url": "https://metix.ai/reports/series/tpm-devtools-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/tpm-devtools-peer-pack-2026",
+      "kind": "series",
+      "slug": "tpm-devtools-peer-pack-2026",
+      "lastmod": "2026-12-14",
+      "title": "DevTools TPM 2026: Atlassian 86 vs Cloudflare 48"
+    },
+    {
+      "url": "https://metix.ai/reports/series/zscaler-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/zscaler-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "zscaler-market-entry-geo-2026",
+      "lastmod": "2026-12-14",
+      "title": "Zscaler Employees 2026: US 3,126 vs India 3,040"
+    },
+    {
+      "url": "https://metix.ai/reports/series/fivetran-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/fivetran-company-teardown-2026",
+      "kind": "series",
+      "slug": "fivetran-company-teardown-2026",
+      "lastmod": "2026-12-13",
+      "title": "Fivetran Headcount 2026: 1,423 Staff, 296 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026",
+      "kind": "series",
+      "slug": "microsoft-to-enterprise-saas-talent-flow-2026",
+      "lastmod": "2026-12-13",
+      "title": "Microsoft to SaaS 2026: Salesforce 3,018 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "product-mgr-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-13",
+      "title": "Chips PM 2026: NVIDIA 489 vs Intel 459"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sales-ops-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/sales-ops-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "sales-ops-employed-vs-open-2026",
+      "lastmod": "2026-12-13",
+      "title": "Sales Operations Hiring 2026: Amazon 24.5× vs Cisco"
+    },
+    {
+      "url": "https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "siem-soar-swe-vendor-bench-2026",
+      "lastmod": "2026-12-13",
+      "title": "SIEM SWEs 2026: Microsoft 55,906 vs Splunk 1,290"
+    },
+    {
+      "url": "https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026",
+      "kind": "series",
+      "slug": "solutions-arch-data-infra-peer-pack-2026",
+      "lastmod": "2026-12-13",
+      "title": "Sol Arch 2026: Databricks 1,540 vs MongoDB 293"
+    },
+    {
+      "url": "https://metix.ai/reports/series/twilio-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/twilio-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "twilio-market-entry-geo-2026",
+      "lastmod": "2026-12-13",
+      "title": "Twilio Staff by Country 2026: US 2,831 vs India 887"
     },
     {
       "url": "https://metix.ai/reports/series/data-eng-enterprise-saas-peer-pack-2026",
@@ -5515,62 +5627,6 @@
       "slug": "career-families",
       "lastmod": "2026-12-10",
       "title": "Company &amp; Career-Family Directory 2026"
-    },
-    {
-      "url": "https://metix.ai/reports/series/fivetran-company-teardown-2026",
-      "canonical": "https://metix.ai/reports/series/fivetran-company-teardown-2026",
-      "kind": "series",
-      "slug": "fivetran-company-teardown-2026",
-      "lastmod": "2026-12-13",
-      "title": "Fivetran Headcount 2026: 1,423 Staff, 296 SWE"
-    },
-    {
-      "url": "https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026",
-      "canonical": "https://metix.ai/reports/series/microsoft-to-enterprise-saas-talent-flow-2026",
-      "kind": "series",
-      "slug": "microsoft-to-enterprise-saas-talent-flow-2026",
-      "lastmod": "2026-12-13",
-      "title": "Microsoft to SaaS 2026: Salesforce 3,018 Alumni"
-    },
-    {
-      "url": "https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026",
-      "canonical": "https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026",
-      "kind": "series",
-      "slug": "product-mgr-semiconductors-peer-pack-2026",
-      "lastmod": "2026-12-13",
-      "title": "Chips PM 2026: NVIDIA 489 vs Intel 459"
-    },
-    {
-      "url": "https://metix.ai/reports/series/sales-ops-employed-vs-open-2026",
-      "canonical": "https://metix.ai/reports/series/sales-ops-employed-vs-open-2026",
-      "kind": "series",
-      "slug": "sales-ops-employed-vs-open-2026",
-      "lastmod": "2026-12-13",
-      "title": "Sales Operations Hiring 2026: Amazon 24.5× vs Cisco"
-    },
-    {
-      "url": "https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026",
-      "canonical": "https://metix.ai/reports/series/siem-soar-swe-vendor-bench-2026",
-      "kind": "series",
-      "slug": "siem-soar-swe-vendor-bench-2026",
-      "lastmod": "2026-12-13",
-      "title": "SIEM SWEs 2026: Microsoft 55,906 vs Splunk 1,290"
-    },
-    {
-      "url": "https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026",
-      "canonical": "https://metix.ai/reports/series/solutions-arch-data-infra-peer-pack-2026",
-      "kind": "series",
-      "slug": "solutions-arch-data-infra-peer-pack-2026",
-      "lastmod": "2026-12-13",
-      "title": "Sol Arch 2026: Databricks 1,540 vs MongoDB 293"
-    },
-    {
-      "url": "https://metix.ai/reports/series/twilio-market-entry-geo-2026",
-      "canonical": "https://metix.ai/reports/series/twilio-market-entry-geo-2026",
-      "kind": "series",
-      "slug": "twilio-market-entry-geo-2026",
-      "lastmod": "2026-12-13",
-      "title": "Twilio Staff by Country 2026: US 2,831 vs India 887"
     }
   ]
 }

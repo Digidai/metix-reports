@@ -15,9 +15,9 @@ Metix publishes structured talent reports (series peer packs / benches and mappi
 - Series sitemap: https://metix.ai/reports/series/sitemap.xml
 - Mapping sitemap: https://metix.ai/reports/sitemap.xml
 
-## Catalog (695 URLs)
+## Catalog (702 URLs)
 
-Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping · 2 hubs).
+Generated `2026-12-14T15:36:12Z` from live sitemaps (441 series · 259 mapping · 2 hubs).
 
 ### Series
 
@@ -61,6 +61,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [Apple to Autonomy 2026: Zoox 174, Waymo 172](https://metix.ai/reports/series/apple-to-autonomy-talent-flow-2026) — lastmod `2026-11-04`
 - [Apple to Defense Tech 2026: SpaceX 185, Anduril 55](https://metix.ai/reports/series/apple-to-defense-tech-talent-flow-2026) — lastmod `2026-11-14`
 - [Apple to DevTools 2026: Atlassian 149, Datadog 92](https://metix.ai/reports/series/apple-to-devtools-talent-flow-2026) — lastmod `2026-11-27`
+- [Apple to Fintech 2026: Coinbase 87, Robinhood 59](https://metix.ai/reports/series/apple-to-fintech-talent-flow-2026) — lastmod `2026-12-14`
 - [Apple to Frontier Labs 2026: OpenAI 431 Alumni](https://metix.ai/reports/series/apple-to-frontier-labs-talent-flow-2026) — lastmod `2026-11-04`
 - [Applied Sci 2026: Amazon 4,413 vs Microsoft 1,624](https://metix.ai/reports/series/applied-scientist-peer-pack-2026) — lastmod `2026-11-04`
 - [Applied Sci Hiring 2026: Microsoft 46.4× vs Amazon](https://metix.ai/reports/series/applied-scientist-employed-vs-open-2026) — lastmod `2026-11-04`
@@ -88,6 +89,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [Canva Employees 2026: Australia 3,331 vs US 1,304](https://metix.ai/reports/series/canva-market-entry-geo-2026) — lastmod `2026-11-04`
 - [CDN &amp; Edge Delivery SWE 2026: Amazon 67,667 Staff](https://metix.ai/reports/series/cdn-edge-swe-vendor-bench-2026) — lastmod `2026-12-06`
 - [Chime Headcount 2026: 1,807 Staff, 341 SWE](https://metix.ai/reports/series/chime-company-teardown-2026) — lastmod `2026-11-19`
+- [Chips Eng Mgr 2026: Intel 2,369 vs NVIDIA 800](https://metix.ai/reports/series/eng-mgr-semiconductors-peer-pack-2026) — lastmod `2026-12-14`
 - [Chips HW Eng 2026: Intel 811 vs Qualcomm 456](https://metix.ai/reports/series/hw-eng-semiconductors-peer-pack-2026) — lastmod `2026-11-28`
 - [Chips PM 2026: NVIDIA 489 vs Intel 459](https://metix.ai/reports/series/product-mgr-semiconductors-peer-pack-2026) — lastmod `2026-12-13`
 - [Chips SWE 2026: NVIDIA 7,781 vs Intel 5,885](https://metix.ai/reports/series/swe-semiconductors-peer-pack-2026) — lastmod `2026-11-27`
@@ -157,6 +159,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [DevTools Sol Arch 2026: GitLab 104 vs Twilio 53](https://metix.ai/reports/series/solutions-arch-devtools-peer-pack-2026) — lastmod `2026-12-05`
 - [DevTools SRE 2026: Atlassian 84 vs GitLab 61](https://metix.ai/reports/series/sre-devtools-peer-pack-2026) — lastmod `2026-11-28`
 - [DevTools SWE 2026: Atlassian 4,809 vs Datadog 2,187](https://metix.ai/reports/series/swe-devtools-peer-pack-2026) — lastmod `2026-11-11`
+- [DevTools TPM 2026: Atlassian 86 vs Cloudflare 48](https://metix.ai/reports/series/tpm-devtools-peer-pack-2026) — lastmod `2026-12-14`
 - [Discord Headcount 2026: 3,843 Staff, 289 SWE](https://metix.ai/reports/series/discord-company-teardown-2026) — lastmod `2026-11-15`
 - [DocuSign Headcount 2026: 7,250 Staff, 975 AE](https://metix.ai/reports/series/docusign-company-teardown-2026) — lastmod `2026-12-03`
 - [Dropbox Headcount 2026: 3,747 Staff, 722 SWE](https://metix.ai/reports/series/dropbox-company-teardown-2026) — lastmod `2026-11-04`
@@ -227,6 +230,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [Google to Fintech 2026: Coinbase 209, Robinhood 108](https://metix.ai/reports/series/google-to-fintech-talent-flow-2026) — lastmod `2026-11-13`
 - [Google to Frontier Labs 2026: OpenAI 1,156 Alumni](https://metix.ai/reports/series/google-to-frontier-labs-talent-flow-2026) — lastmod `2026-11-04`
 - [Google to Security 2026: Palo Alto 316 Alumni](https://metix.ai/reports/series/google-to-security-vendors-talent-flow-2026) — lastmod `2026-11-09`
+- [Grafana Labs Headcount 2026: 1,560 Staff, 387 SWE](https://metix.ai/reports/series/grafana-labs-company-teardown-2026) — lastmod `2026-12-14`
 - [Gusto Headcount 2026: 3,394 Staff, 427 SWE](https://metix.ai/reports/series/gusto-company-teardown-2026) — lastmod `2026-11-04`
 - [Hardware Engineer 2026: Apple 828 vs Qualcomm 432](https://metix.ai/reports/series/hw-eng-peer-pack-2026) — lastmod `2026-11-04`
 - [HashiCorp Headcount 2026: 1,686 Staff, 299 SWE](https://metix.ai/reports/series/hashicorp-company-teardown-2026) — lastmod `2026-12-12`
@@ -373,6 +377,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [Search Infra SWEs 2026: Elastic 567 vs Algolia 108](https://metix.ai/reports/series/search-retrieval-swe-vendor-bench-2026) — lastmod `2026-11-28`
 - [Sec Eng 2026: Palo Alto 193 vs CrowdStrike 100](https://metix.ai/reports/series/sec-eng-peer-pack-2026) — lastmod `2026-11-04`
 - [Sec Eng Hiring 2026: Microsoft 69.0× vs Amazon](https://metix.ai/reports/series/sec-eng-employed-vs-open-2026) — lastmod `2026-11-05`
+- [Secrets &amp; Vault SWE 2026: HashiCorp 299 vs CyberArk](https://metix.ai/reports/series/secrets-vault-swe-vendor-bench-2026) — lastmod `2026-12-14`
 - [Security AE 2026: Zscaler 449 vs CrowdStrike 422](https://metix.ai/reports/series/account-exec-security-vendors-peer-pack-2026) — lastmod `2026-11-04`
 - [Security Analyst 2026: IBM 773 vs Microsoft 199](https://metix.ai/reports/series/security-analyst-peer-pack-2026) — lastmod `2026-11-04`
 - [Security Architect 2026: IBM 339 vs Cisco 128](https://metix.ai/reports/series/security-architect-peer-pack-2026) — lastmod `2026-10-24`
@@ -427,6 +432,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [Systems Engineer Hiring 2026: Cisco 85.3× vs Amazon](https://metix.ai/reports/series/systems-eng-employed-vs-open-2026) — lastmod `2026-11-05`
 - [TAM Hiring 2026: Amazon 522.2× vs Datadog](https://metix.ai/reports/series/tam-employed-vs-open-2026) — lastmod `2026-11-05`
 - [Tech Recruiter 2026: Amazon 1,132 vs Google 567](https://metix.ai/reports/series/tech-recruiter-peer-pack-2026) — lastmod `2026-11-04`
+- [Tech Recruiter Hiring 2026: IBM 81.4× vs Amazon](https://metix.ai/reports/series/tech-recruiter-employed-vs-open-2026) — lastmod `2026-12-14`
 - [Technical PM Hiring 2026: Amazon 100.3× vs JPMorgan](https://metix.ai/reports/series/technical-pm-employed-vs-open-2026) — lastmod `2026-11-28`
 - [Technical Writer 2026: Google 401 vs Oracle 358](https://metix.ai/reports/series/technical-writer-peer-pack-2026) — lastmod `2026-11-01`
 - [Technical Writer 2026: Oracle 358 vs Salesforce 280](https://metix.ai/reports/series/tech-writer-peer-pack-2026) — lastmod `2026-11-11`
@@ -454,6 +460,7 @@ Generated `2026-12-13T21:28:17Z` from live sitemaps (434 series · 259 mapping �
 - [Zero Trust SWE 2026: Cisco 11,743 vs Palo Alto](https://metix.ai/reports/series/sase-zerotrust-swe-vendor-bench-2026) — lastmod `2026-11-27`
 - [Zoom Headcount 2026: 6,715 Staff, 828 AE](https://metix.ai/reports/series/zoom-company-teardown-2026) — lastmod `2026-11-13`
 - [Zoox Headcount 2026: 4,410 Staff, 728 SWE](https://metix.ai/reports/series/zoox-company-teardown-2026) — lastmod `2026-11-07`
+- [Zscaler Employees 2026: US 3,126 vs India 3,040](https://metix.ai/reports/series/zscaler-market-entry-geo-2026) — lastmod `2026-12-14`
 - [Zscaler Headcount 2026: 8,621 Staff, 1,189 SWE](https://metix.ai/reports/series/zscaler-company-teardown-2026) — lastmod `2026-11-04`
 
 ### Mapping
