@@ -2,7 +2,7 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-16T12:22:54Z
+Generated: 2026-12-16T17:13:59Z
 Counts: 712 URLs (448 series, 262 mapping, 2 hubs).
 
 ## Canonical LLM indexes
@@ -455,7 +455,7 @@ Counts: 712 URLs (448 series, 262 mapping, 2 hubs).
 - [AI Infra Sol Arch 2026: Databricks 1,652 vs NVIDIA](https://metix.ai/reports/series/solutions-arch-ai-infra-peer-pack-2026)
 - [Security Sol Arch 2026: Palo Alto 129 vs Fortinet](https://metix.ai/reports/series/solutions-arch-security-vendors-peer-pack-2026)
 - [Apple to Defense Tech 2026: SpaceX 185, Anduril 55](https://metix.ai/reports/series/apple-to-defense-tech-talent-flow-2026)
-- [financial-analyst-employed-vs-open-2026](https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026)
+- [Fin Analyst Hiring 2026: Oracle 28.9× vs Amazon](https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026)
 - [Intuit Employees 2026: US 18,562 vs India 2,750](https://metix.ai/reports/series/intuit-market-entry-geo-2026)
 - [AI Infra MLE 2026: NVIDIA 250 vs Databricks 73](https://metix.ai/reports/series/ml-eng-ai-infra-peer-pack-2026)
 - [Rivian Headcount 2026: 10,087 Staff, 507 SWE](https://metix.ai/reports/series/rivian-company-teardown-2026)

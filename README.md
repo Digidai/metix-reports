@@ -17,7 +17,7 @@ Metix publishes structured talent reports (series peer packs / benches and mappi
 
 ## Catalog (712 URLs)
 
-Generated `2026-12-16T12:22:54Z` from live sitemaps (448 series · 262 mapping · 2 hubs).
+Generated `2026-12-16T17:13:59Z` from live sitemaps (448 series · 262 mapping · 2 hubs).
 
 ### Series
 
@@ -191,8 +191,8 @@ Generated `2026-12-16T12:22:54Z` from live sitemaps (448 series · 262 mapping �
 - [FDE Hiring 2026: IBM 8.3× vs Salesforce](https://metix.ai/reports/series/fde-employed-vs-open-2026) — lastmod `2026-11-18`
 - [Figma Headcount 2026: 3,322 Staff, 505 SWE](https://metix.ai/reports/series/figma-company-teardown-2026) — lastmod `2026-11-04`
 - [Figma Staff by Country 2026: US 1,881 vs UK 240](https://metix.ai/reports/series/figma-market-entry-geo-2026) — lastmod `2026-11-04`
+- [Fin Analyst Hiring 2026: Oracle 28.9× vs Amazon](https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026) — lastmod `2026-11-14`
 - [Financial Analyst 2026: Amazon 3,417 vs Google 576](https://metix.ai/reports/series/financial-analyst-peer-pack-2026) — lastmod `2026-11-04`
-- [financial-analyst-employed-vs-open-2026](https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026) — lastmod `2026-11-14`
 - [Fintech AE 2026: Stripe 691 vs PayPal 311](https://metix.ai/reports/series/account-exec-fintech-peer-pack-2026) — lastmod `2026-11-08`
 - [Fintech Backend 2026: PayPal 59 vs Capital One 34](https://metix.ai/reports/series/be-eng-fintech-peer-pack-2026) — lastmod `2026-11-05`
 - [Fintech Compliance 2026: PayPal 184 vs Coinbase 164](https://metix.ai/reports/series/compliance-analyst-fintech-peer-pack-2026) — lastmod `2026-11-12`
