@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T02:19:08Z",
+  "generated_at": "2026-12-16T12:22:54Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 702,
+    "total": 712,
     "hubs": 2,
-    "series": 441,
-    "mapping": 259
+    "series": 448,
+    "mapping": 262
   },
   "entries": [
     {
@@ -987,6 +987,30 @@
       "slug": "amazon",
       "lastmod": "2026-11-25",
       "title": "Amazon Engineers, Roles &amp; Hiring (2026)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/cyberark",
+      "canonical": "https://metix.ai/reports/companies/cyberark",
+      "kind": "mapping",
+      "slug": "cyberark",
+      "lastmod": "2026-12-15",
+      "title": "CyberArk Headcount 2026: Roles, Seniority &amp; Flows"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/fivetran",
+      "canonical": "https://metix.ai/reports/companies/fivetran",
+      "kind": "mapping",
+      "slug": "fivetran",
+      "lastmod": "2026-12-12",
+      "title": "Fivetran Headcount 2026: Roles, Seniority &amp; Flows"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/grafana-labs",
+      "canonical": "https://metix.ai/reports/companies/grafana-labs",
+      "kind": "mapping",
+      "slug": "grafana-labs",
+      "lastmod": "2026-12-13",
+      "title": "Grafana Labs Engineers, Roles &amp; Hiring (2026)"
     },
     {
       "url": "https://metix.ai/reports/companies/nvidia",
@@ -2099,6 +2123,62 @@
       "slug": "france",
       "lastmod": "2026-11-27",
       "title": "France Tech Headcount 2026: 658 Staff, 2 Firms"
+    },
+    {
+      "url": "https://metix.ai/reports/series/confluent-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/confluent-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "confluent-market-entry-geo-2026",
+      "lastmod": "2026-12-16",
+      "title": "Confluent Employees 2026: US 1,307 vs India 611"
+    },
+    {
+      "url": "https://metix.ai/reports/series/cyberark-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/cyberark-company-teardown-2026",
+      "kind": "series",
+      "slug": "cyberark-company-teardown-2026",
+      "lastmod": "2026-12-16",
+      "title": "CyberArk Headcount 2026: 1,739 Staff, 230 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/design-mgr-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/design-mgr-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "design-mgr-employed-vs-open-2026",
+      "lastmod": "2026-12-16",
+      "title": "Design Manager Hiring 2026: Amazon at 9.0× Ratio"
+    },
+    {
+      "url": "https://metix.ai/reports/series/devops-eng-enterprise-saas-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/devops-eng-enterprise-saas-peer-pack-2026",
+      "kind": "series",
+      "slug": "devops-eng-enterprise-saas-peer-pack-2026",
+      "lastmod": "2026-12-16",
+      "title": "SaaS DevOps 2026: Salesforce 141 vs Workday 103"
+    },
+    {
+      "url": "https://metix.ai/reports/series/meta-to-enterprise-saas-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/meta-to-enterprise-saas-talent-flow-2026",
+      "kind": "series",
+      "slug": "meta-to-enterprise-saas-talent-flow-2026",
+      "lastmod": "2026-12-16",
+      "title": "Meta to SaaS 2026: Adobe 447, Salesforce 375"
+    },
+    {
+      "url": "https://metix.ai/reports/series/solutions-eng-devtools-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/solutions-eng-devtools-peer-pack-2026",
+      "kind": "series",
+      "slug": "solutions-eng-devtools-peer-pack-2026",
+      "lastmod": "2026-12-16",
+      "title": "DevTools Sol Eng 2026: Cloudflare 380 vs Atlassian"
+    },
+    {
+      "url": "https://metix.ai/reports/series/testing-qa-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/testing-qa-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "testing-qa-swe-vendor-bench-2026",
+      "lastmod": "2026-12-16",
+      "title": "Test Tools SWE 2026: BrowserStack 424 vs SmartBear"
     },
     {
       "url": "https://metix.ai/reports/series/apple-to-fintech-talent-flow-2026",
@@ -3442,7 +3522,7 @@
       "kind": "series",
       "slug": "financial-analyst-employed-vs-open-2026",
       "lastmod": "2026-11-14",
-      "title": "Fin Analyst Hiring 2026: Oracle 28.9× vs Amazon"
+      "title": "financial-analyst-employed-vs-open-2026"
     },
     {
       "url": "https://metix.ai/reports/series/intuit-market-entry-geo-2026",

@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-16T02:19:08Z
-Counts: 702 URLs (441 series, 259 mapping, 2 hubs).
+Generated: 2026-12-16T12:22:54Z
+Counts: 712 URLs (448 series, 262 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -139,6 +139,9 @@ Counts: 702 URLs (441 series, 259 mapping, 2 hubs).
 - [xAI Human Data Share 2026: 28.4%, 425 / 1,496](https://metix.ai/reports/questions/xai-human-data-share)
 - [Company Headcount &amp; Talent Benchmarks 2026](https://metix.ai/reports/companies/)
 - [Amazon Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/amazon)
+- [CyberArk Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/cyberark)
+- [Fivetran Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/fivetran)
+- [Grafana Labs Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/grafana-labs)
 - [NVIDIA Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/nvidia)
 - [Meta Headcount 2026: 56 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/meta)
 - [Microsoft Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/microsoft)
@@ -278,6 +281,13 @@ Counts: 702 URLs (441 series, 259 mapping, 2 hubs).
 - [Poland Tech Headcount 2026: 3,229 Staff, 3 Firms](https://metix.ai/reports/locations/poland)
 - [Mexico Tech Headcount 2026: 867 Staff, 3 Firms](https://metix.ai/reports/locations/mexico)
 - [France Tech Headcount 2026: 658 Staff, 2 Firms](https://metix.ai/reports/locations/france)
+- [Confluent Employees 2026: US 1,307 vs India 611](https://metix.ai/reports/series/confluent-market-entry-geo-2026)
+- [CyberArk Headcount 2026: 1,739 Staff, 230 SWE](https://metix.ai/reports/series/cyberark-company-teardown-2026)
+- [Design Manager Hiring 2026: Amazon at 9.0× Ratio](https://metix.ai/reports/series/design-mgr-employed-vs-open-2026)
+- [SaaS DevOps 2026: Salesforce 141 vs Workday 103](https://metix.ai/reports/series/devops-eng-enterprise-saas-peer-pack-2026)
+- [Meta to SaaS 2026: Adobe 447, Salesforce 375](https://metix.ai/reports/series/meta-to-enterprise-saas-talent-flow-2026)
+- [DevTools Sol Eng 2026: Cloudflare 380 vs Atlassian](https://metix.ai/reports/series/solutions-eng-devtools-peer-pack-2026)
+- [Test Tools SWE 2026: BrowserStack 424 vs SmartBear](https://metix.ai/reports/series/testing-qa-swe-vendor-bench-2026)
 - [Apple to Fintech 2026: Coinbase 87, Robinhood 59](https://metix.ai/reports/series/apple-to-fintech-talent-flow-2026)
 - [Chips Eng Mgr 2026: Intel 2,369 vs NVIDIA 800](https://metix.ai/reports/series/eng-mgr-semiconductors-peer-pack-2026)
 - [Grafana Labs Headcount 2026: 1,560 Staff, 387 SWE](https://metix.ai/reports/series/grafana-labs-company-teardown-2026)
@@ -445,7 +455,7 @@ Counts: 702 URLs (441 series, 259 mapping, 2 hubs).
 - [AI Infra Sol Arch 2026: Databricks 1,652 vs NVIDIA](https://metix.ai/reports/series/solutions-arch-ai-infra-peer-pack-2026)
 - [Security Sol Arch 2026: Palo Alto 129 vs Fortinet](https://metix.ai/reports/series/solutions-arch-security-vendors-peer-pack-2026)
 - [Apple to Defense Tech 2026: SpaceX 185, Anduril 55](https://metix.ai/reports/series/apple-to-defense-tech-talent-flow-2026)
-- [Fin Analyst Hiring 2026: Oracle 28.9× vs Amazon](https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026)
+- [financial-analyst-employed-vs-open-2026](https://metix.ai/reports/series/financial-analyst-employed-vs-open-2026)
 - [Intuit Employees 2026: US 18,562 vs India 2,750](https://metix.ai/reports/series/intuit-market-entry-geo-2026)
 - [AI Infra MLE 2026: NVIDIA 250 vs Databricks 73](https://metix.ai/reports/series/ml-eng-ai-infra-peer-pack-2026)
 - [Rivian Headcount 2026: 10,087 Staff, 507 SWE](https://metix.ai/reports/series/rivian-company-teardown-2026)
