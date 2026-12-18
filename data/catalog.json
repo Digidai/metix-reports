@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T12:58:53Z",
+  "generated_at": "2026-12-18T06:31:19Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 720,
+    "total": 727,
     "hubs": 2,
-    "series": 455,
+    "series": 462,
     "mapping": 263
   },
   "entries": [
@@ -5771,6 +5771,62 @@
       "slug": "zscaler-market-entry-geo-2026",
       "lastmod": "2026-12-14",
       "title": "Zscaler Employees 2026: US 3,126 vs India 3,040"
+    },
+    {
+      "url": "https://metix.ai/reports/series/solutions-eng-data-infra-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/solutions-eng-data-infra-peer-pack-2026",
+      "kind": "series",
+      "slug": "solutions-eng-data-infra-peer-pack-2026",
+      "lastmod": "2026-12-18",
+      "title": "Data Infra Sol Eng 2026: Databricks 717 vs Splunk"
+    },
+    {
+      "url": "https://metix.ai/reports/series/product-owner-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/product-owner-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "product-owner-employed-vs-open-2026",
+      "lastmod": "2026-12-18",
+      "title": "Product Owner Hiring 2026: Capital One 308.0×"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sofi-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/sofi-company-teardown-2026",
+      "kind": "series",
+      "slug": "sofi-company-teardown-2026",
+      "lastmod": "2026-12-18",
+      "title": "SoFi Headcount 2026: 4,184 Staff, 647 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/google-to-enterprise-saas-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/google-to-enterprise-saas-talent-flow-2026",
+      "kind": "series",
+      "slug": "google-to-enterprise-saas-talent-flow-2026",
+      "lastmod": "2026-12-18",
+      "title": "Google to SaaS 2026: Salesforce 1,102, Adobe 659"
+    },
+    {
+      "url": "https://metix.ai/reports/series/email-security-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/email-security-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "email-security-swe-vendor-bench-2026",
+      "lastmod": "2026-12-18",
+      "title": "Email Security SWE 2026: Microsoft 55,906 vs Cisco"
+    },
+    {
+      "url": "https://metix.ai/reports/series/zoom-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/zoom-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "zoom-market-entry-geo-2026",
+      "lastmod": "2026-12-18",
+      "title": "Zoom Staff by Country 2026: US 3,364 vs India 587"
+    },
+    {
+      "url": "https://metix.ai/reports/series/support-eng-enterprise-saas-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/support-eng-enterprise-saas-peer-pack-2026",
+      "kind": "series",
+      "slug": "support-eng-enterprise-saas-peer-pack-2026",
+      "lastmod": "2026-12-18",
+      "title": "Support Eng 2026: Salesforce 2,104 vs ServiceNow"
     }
   ]
 }

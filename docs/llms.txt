@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-17T12:58:53Z
-Counts: 720 URLs (455 series, 263 mapping, 2 hubs).
+Generated: 2026-12-18T06:31:19Z
+Counts: 727 URLs (462 series, 263 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -737,3 +737,10 @@ Counts: 720 URLs (455 series, 263 mapping, 2 hubs).
 - [Zoox Headcount 2026: 4,410 Staff, 728 SWE](https://metix.ai/reports/series/zoox-company-teardown-2026)
 - [Zscaler Headcount 2026: 8,621 Staff, 1,189 SWE](https://metix.ai/reports/series/zscaler-company-teardown-2026)
 - [Zscaler Employees 2026: US 3,126 vs India 3,040](https://metix.ai/reports/series/zscaler-market-entry-geo-2026)
+- [Data Infra Sol Eng 2026: Databricks 717 vs Splunk](https://metix.ai/reports/series/solutions-eng-data-infra-peer-pack-2026)
+- [Product Owner Hiring 2026: Capital One 308.0×](https://metix.ai/reports/series/product-owner-employed-vs-open-2026)
+- [SoFi Headcount 2026: 4,184 Staff, 647 SWE](https://metix.ai/reports/series/sofi-company-teardown-2026)
+- [Google to SaaS 2026: Salesforce 1,102, Adobe 659](https://metix.ai/reports/series/google-to-enterprise-saas-talent-flow-2026)
+- [Email Security SWE 2026: Microsoft 55,906 vs Cisco](https://metix.ai/reports/series/email-security-swe-vendor-bench-2026)
+- [Zoom Staff by Country 2026: US 3,364 vs India 587](https://metix.ai/reports/series/zoom-market-entry-geo-2026)
+- [Support Eng 2026: Salesforce 2,104 vs ServiceNow](https://metix.ai/reports/series/support-eng-enterprise-saas-peer-pack-2026)
