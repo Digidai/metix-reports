@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-18T12:42:08Z",
+  "generated_at": "2026-12-19T12:00:21Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 727,
+    "total": 736,
     "hubs": 2,
-    "series": 462,
-    "mapping": 263
+    "series": 469,
+    "mapping": 265
   },
   "entries": [
     {
@@ -283,6 +283,14 @@
       "slug": "deel",
       "lastmod": "2026-11-26",
       "title": "Deel Headcount 2026: Roles, Seniority &amp; Flows"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/discord",
+      "canonical": "https://metix.ai/reports/companies/discord",
+      "kind": "mapping",
+      "slug": "discord",
+      "lastmod": "2026-12-19",
+      "title": "Discord Headcount 2026: Roles, Countries &amp; Flows"
     },
     {
       "url": "https://metix.ai/reports/companies/dropbox",
@@ -595,6 +603,14 @@
       "slug": "plaid",
       "lastmod": "2026-10-27",
       "title": "Plaid Headcount 2026: Roles, Seniority &amp; Flows"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/proofpoint",
+      "canonical": "https://metix.ai/reports/companies/proofpoint",
+      "kind": "mapping",
+      "slug": "proofpoint",
+      "lastmod": "2026-12-19",
+      "title": "Proofpoint Engineers, Roles &amp; Hiring (2026)"
     },
     {
       "url": "https://metix.ai/reports/companies/qualcomm",
@@ -5803,6 +5819,62 @@
       "slug": "google-to-enterprise-saas-talent-flow-2026",
       "lastmod": "2026-12-18",
       "title": "Google to SaaS 2026: Salesforce 1,102, Adobe 659"
+    },
+    {
+      "url": "https://metix.ai/reports/series/amazon-to-frontier-labs-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/amazon-to-frontier-labs-talent-flow-2026",
+      "kind": "series",
+      "slug": "amazon-to-frontier-labs-talent-flow-2026",
+      "lastmod": "2026-12-19",
+      "title": "Amazon to Frontier Labs 2026: OpenAI 693 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/csm-devtools-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/csm-devtools-peer-pack-2026",
+      "kind": "series",
+      "slug": "csm-devtools-peer-pack-2026",
+      "lastmod": "2026-12-19",
+      "title": "DevTools CSM 2026: Datadog 233 vs Atlassian 136"
+    },
+    {
+      "url": "https://metix.ai/reports/series/discord-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/discord-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "discord-market-entry-geo-2026",
+      "lastmod": "2026-12-19",
+      "title": "Discord Staff by Country 2026: US 1,609 vs UK 125"
+    },
+    {
+      "url": "https://metix.ai/reports/series/eng-mgr-commerce-platforms-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/eng-mgr-commerce-platforms-peer-pack-2026",
+      "kind": "series",
+      "slug": "eng-mgr-commerce-platforms-peer-pack-2026",
+      "lastmod": "2026-12-19",
+      "title": "Commerce Eng Mgr 2026: PayPal 383 vs Stripe 295"
+    },
+    {
+      "url": "https://metix.ai/reports/series/iac-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/iac-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "iac-swe-vendor-bench-2026",
+      "lastmod": "2026-12-19",
+      "title": "IaC Platforms SWEs 2026: HashiCorp 299 vs GitLab 96"
+    },
+    {
+      "url": "https://metix.ai/reports/series/perf-eng-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/perf-eng-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "perf-eng-employed-vs-open-2026",
+      "lastmod": "2026-12-19",
+      "title": "Performance Engineer Hiring 2026: Intel 14.8×"
+    },
+    {
+      "url": "https://metix.ai/reports/series/proofpoint-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/proofpoint-company-teardown-2026",
+      "kind": "series",
+      "slug": "proofpoint-company-teardown-2026",
+      "lastmod": "2026-12-19",
+      "title": "Proofpoint Headcount 2026: 4,374 Staff, 463 SWE"
     },
     {
       "url": "https://metix.ai/reports/series/email-security-swe-vendor-bench-2026",

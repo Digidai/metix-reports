@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-18T12:42:08Z
-Counts: 727 URLs (462 series, 263 mapping, 2 hubs).
+Generated: 2026-12-19T12:00:21Z
+Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -51,6 +51,7 @@ Counts: 727 URLs (462 series, 263 mapping, 2 hubs).
 - [Databricks Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/databricks)
 - [Datadog Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/datadog)
 - [Deel Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/deel)
+- [Discord Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/discord)
 - [Dropbox Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/dropbox)
 - [Dynatrace Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/dynatrace)
 - [Elastic Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/elastic)
@@ -90,6 +91,7 @@ Counts: 727 URLs (462 series, 263 mapping, 2 hubs).
 - [PayPal Employees by Country, Roles &amp; Flows (2026)](https://metix.ai/reports/companies/paypal)
 - [Pinterest Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/pinterest)
 - [Plaid Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/plaid)
+- [Proofpoint Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/proofpoint)
 - [Qualcomm Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/qualcomm)
 - [Ramp Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/ramp)
 - [Rippling Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/rippling)
@@ -741,6 +743,13 @@ Counts: 727 URLs (462 series, 263 mapping, 2 hubs).
 - [Product Owner Hiring 2026: Capital One 308.0×](https://metix.ai/reports/series/product-owner-employed-vs-open-2026)
 - [SoFi Headcount 2026: 4,184 Staff, 647 SWE](https://metix.ai/reports/series/sofi-company-teardown-2026)
 - [Google to SaaS 2026: Salesforce 1,102, Adobe 659](https://metix.ai/reports/series/google-to-enterprise-saas-talent-flow-2026)
+- [Amazon to Frontier Labs 2026: OpenAI 693 Alumni](https://metix.ai/reports/series/amazon-to-frontier-labs-talent-flow-2026)
+- [DevTools CSM 2026: Datadog 233 vs Atlassian 136](https://metix.ai/reports/series/csm-devtools-peer-pack-2026)
+- [Discord Staff by Country 2026: US 1,609 vs UK 125](https://metix.ai/reports/series/discord-market-entry-geo-2026)
+- [Commerce Eng Mgr 2026: PayPal 383 vs Stripe 295](https://metix.ai/reports/series/eng-mgr-commerce-platforms-peer-pack-2026)
+- [IaC Platforms SWEs 2026: HashiCorp 299 vs GitLab 96](https://metix.ai/reports/series/iac-swe-vendor-bench-2026)
+- [Performance Engineer Hiring 2026: Intel 14.8×](https://metix.ai/reports/series/perf-eng-employed-vs-open-2026)
+- [Proofpoint Headcount 2026: 4,374 Staff, 463 SWE](https://metix.ai/reports/series/proofpoint-company-teardown-2026)
 - [Email Security SWE 2026: Microsoft 55,906 vs Cisco](https://metix.ai/reports/series/email-security-swe-vendor-bench-2026)
 - [Zoom Staff by Country 2026: US 3,364 vs India 587](https://metix.ai/reports/series/zoom-market-entry-geo-2026)
 - [Support Eng 2026: Salesforce 2,104 vs ServiceNow](https://metix.ai/reports/series/support-eng-enterprise-saas-peer-pack-2026)
