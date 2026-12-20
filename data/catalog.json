@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T12:00:21Z",
+  "generated_at": "2026-12-20T12:09:14Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 736,
+    "total": 744,
     "hubs": 2,
-    "series": 469,
-    "mapping": 265
+    "series": 476,
+    "mapping": 266
   },
   "entries": [
     {
@@ -42,7 +42,7 @@
       "kind": "mapping",
       "slug": "adyen",
       "lastmod": "2026-11-25",
-      "title": "Adyen Headcount 2026: 3 Role, Hiring &amp; Flow Cuts"
+      "title": "Adyen Headcount 2026: Roles, Seniority &amp; Flows"
     },
     {
       "url": "https://metix.ai/reports/companies/affirm",
@@ -234,7 +234,7 @@
       "kind": "mapping",
       "slug": "confluent",
       "lastmod": "2026-10-28",
-      "title": "Confluent Engineers, Roles &amp; Hiring (2026)"
+      "title": "Confluent Engineers, Roles &amp; Countries (2026)"
     },
     {
       "url": "https://metix.ai/reports/companies/coreweave",
@@ -482,7 +482,7 @@
       "kind": "mapping",
       "slug": "meta",
       "lastmod": "2026-11-25",
-      "title": "Meta Headcount 2026: 56 Role, Hiring &amp; Flow Cuts"
+      "title": "Meta Headcount 2026: 58 Role, Hiring &amp; Flow Cuts"
     },
     {
       "url": "https://metix.ai/reports/companies/microsoft",
@@ -645,6 +645,14 @@
       "title": "Rivian Headcount 2026: Roles, Countries &amp; Flows"
     },
     {
+      "url": "https://metix.ai/reports/companies/roblox",
+      "canonical": "https://metix.ai/reports/companies/roblox",
+      "kind": "mapping",
+      "slug": "roblox",
+      "lastmod": "2026-12-20",
+      "title": "Roblox Headcount 2026: Roles, Countries &amp; Flows"
+    },
+    {
       "url": "https://metix.ai/reports/companies/robinhood",
       "canonical": "https://metix.ai/reports/companies/robinhood",
       "kind": "mapping",
@@ -778,7 +786,7 @@
       "kind": "mapping",
       "slug": "twilio",
       "lastmod": "2026-10-29",
-      "title": "Twilio Headcount 2026: Roles, Seniority &amp; Flows"
+      "title": "Twilio Headcount 2026: Roles, Countries &amp; Flows"
     },
     {
       "url": "https://metix.ai/reports/companies/uber",
@@ -890,7 +898,7 @@
       "kind": "mapping",
       "slug": "canada",
       "lastmod": "2026-12-07",
-      "title": "Canada Tech Headcount 2026: 35,649 Staff, 21 Firms"
+      "title": "Canada Tech Headcount 2026: 36,398 Staff, 26 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/france",
@@ -978,7 +986,7 @@
       "kind": "mapping",
       "slug": "united-kingdom",
       "lastmod": "2026-12-07",
-      "title": "UK Tech Headcount 2026: 59,056 Staff, 35 Firms"
+      "title": "UK Tech Headcount 2026: 60,567 Staff, 42 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/united-states",
@@ -986,7 +994,7 @@
       "kind": "mapping",
       "slug": "united-states",
       "lastmod": "2026-12-07",
-      "title": "US Tech Headcount 2026: 579,071 Staff, 40 Firms"
+      "title": "US Tech Headcount 2026: 599,069 Staff, 47 Firms"
     },
     {
       "url": "https://metix.ai/reports/mapping/ai-agent-talent-supply-demand-gap-2026",
@@ -5899,6 +5907,62 @@
       "slug": "support-eng-enterprise-saas-peer-pack-2026",
       "lastmod": "2026-12-18",
       "title": "Support Eng 2026: Salesforce 2,104 vs ServiceNow"
+    },
+    {
+      "url": "https://metix.ai/reports/series/support-eng-devtools-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/support-eng-devtools-peer-pack-2026",
+      "kind": "series",
+      "slug": "support-eng-devtools-peer-pack-2026",
+      "lastmod": "2026-12-20",
+      "title": "DevTools Support Eng 2026: Atlassian 516 vs Twilio"
+    },
+    {
+      "url": "https://metix.ai/reports/series/project-mgr-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/project-mgr-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "project-mgr-employed-vs-open-2026",
+      "lastmod": "2026-12-20",
+      "title": "Project Manager Hiring 2026: Meta 122.2× vs IBM"
+    },
+    {
+      "url": "https://metix.ai/reports/series/adyen-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/adyen-company-teardown-2026",
+      "kind": "series",
+      "slug": "adyen-company-teardown-2026",
+      "lastmod": "2026-12-20",
+      "title": "Adyen Headcount 2026: 4,912 Staff, 567 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/google-to-data-infra-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/google-to-data-infra-talent-flow-2026",
+      "kind": "series",
+      "slug": "google-to-data-infra-talent-flow-2026",
+      "lastmod": "2026-12-20",
+      "title": "Google to Data Infra 2026: Databricks 1,032 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/finops-cost-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/finops-cost-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "finops-cost-swe-vendor-bench-2026",
+      "lastmod": "2026-12-20",
+      "title": "Finops / Cloud Cost SWE 2026: Harness 466 vs Apptio"
+    },
+    {
+      "url": "https://metix.ai/reports/series/roblox-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/roblox-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "roblox-market-entry-geo-2026",
+      "lastmod": "2026-12-20",
+      "title": "Roblox Staff by Country 2026: US 3,962 vs UK 194"
+    },
+    {
+      "url": "https://metix.ai/reports/series/support-eng-data-infra-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/support-eng-data-infra-peer-pack-2026",
+      "kind": "series",
+      "slug": "support-eng-data-infra-peer-pack-2026",
+      "lastmod": "2026-12-20",
+      "title": "Support Eng 2026: Snowflake 196 vs Datadog 176"
     }
   ]
 }

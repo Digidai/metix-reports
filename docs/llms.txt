@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-19T12:00:21Z
-Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
+Generated: 2026-12-20T12:09:14Z
+Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -20,7 +20,7 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [Metix AI Reports](https://metix.ai/reports/)
 - [Company Headcount &amp; Talent Benchmarks 2026](https://metix.ai/reports/companies/)
 - [Adobe Employees by Country, Roles &amp; Flows (2026)](https://metix.ai/reports/companies/adobe)
-- [Adyen Headcount 2026: 3 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/adyen)
+- [Adyen Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/adyen)
 - [Affirm Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/affirm)
 - [Airbnb Employees by Country, Roles &amp; Flows (2026)](https://metix.ai/reports/companies/airbnb)
 - [Akamai Headcount 2026: 3 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/akamai)
@@ -44,7 +44,7 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [Cisco Employees by Country, Roles &amp; Flows (2026)](https://metix.ai/reports/companies/cisco)
 - [Cloudflare Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/cloudflare)
 - [Coinbase Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/coinbase)
-- [Confluent Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/confluent)
+- [Confluent Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/confluent)
 - [CoreWeave Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/coreweave)
 - [CrowdStrike Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/crowdstrike)
 - [CyberArk Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/cyberark)
@@ -75,7 +75,7 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [LinkedIn Employees by Country &amp; Roles (2026)](https://metix.ai/reports/companies/linkedin)
 - [Lyft Headcount 2026: Country Split, Roles &amp; Flows](https://metix.ai/reports/companies/lyft)
 - [Mastercard Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/mastercard)
-- [Meta Headcount 2026: 56 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/meta)
+- [Meta Headcount 2026: 58 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/meta)
 - [Microsoft Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/microsoft)
 - [Monday.com Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/monday-com)
 - [MongoDB Employees by Country &amp; Roles (2026)](https://metix.ai/reports/companies/mongodb)
@@ -96,6 +96,7 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [Ramp Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/ramp)
 - [Rippling Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/rippling)
 - [Rivian Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/rivian)
+- [Roblox Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/roblox)
 - [Robinhood Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/robinhood)
 - [Salesforce Employees by Country &amp; Roles (2026)](https://metix.ai/reports/companies/salesforce)
 - [SAP Headcount 2026: 17 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/sap)
@@ -112,7 +113,7 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [Stripe Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/stripe)
 - [Synopsys Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/synopsys)
 - [Tesla Headcount 2026: 8 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/tesla)
-- [Twilio Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/twilio)
+- [Twilio Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/twilio)
 - [Uber Headcount 2026: Country Split, Roles &amp; Flows](https://metix.ai/reports/companies/uber)
 - [Visa Headcount 2026: Country Split, Roles &amp; Flows](https://metix.ai/reports/companies/visa)
 - [Waymo Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/waymo)
@@ -126,7 +127,7 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [Tech Headcount by Country Benchmarks 2026](https://metix.ai/reports/locations/)
 - [Australia Tech Headcount 2026: 8,087 Staff, 9 Firms](https://metix.ai/reports/locations/australia)
 - [Brazil Tech Headcount 2026: 33,961 Staff, 3 Firms](https://metix.ai/reports/locations/brazil)
-- [Canada Tech Headcount 2026: 35,649 Staff, 21 Firms](https://metix.ai/reports/locations/canada)
+- [Canada Tech Headcount 2026: 36,398 Staff, 26 Firms](https://metix.ai/reports/locations/canada)
 - [France Tech Headcount 2026: 658 Staff, 2 Firms](https://metix.ai/reports/locations/france)
 - [Germany Tech Headcount 2026: 10,561 Staff, 13 Firms](https://metix.ai/reports/locations/germany)
 - [India Tech Headcount 2026: 303,965 Staff, 28 Firms](https://metix.ai/reports/locations/india)
@@ -137,8 +138,8 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [NL Tech Headcount 2026: 4,525 Staff, 7 Firms](https://metix.ai/reports/locations/netherlands)
 - [Poland Tech Headcount 2026: 3,229 Staff, 3 Firms](https://metix.ai/reports/locations/poland)
 - [Singapore Tech Headcount 2026: Visa 2,362, LinkedIn](https://metix.ai/reports/locations/singapore)
-- [UK Tech Headcount 2026: 59,056 Staff, 35 Firms](https://metix.ai/reports/locations/united-kingdom)
-- [US Tech Headcount 2026: 579,071 Staff, 40 Firms](https://metix.ai/reports/locations/united-states)
+- [UK Tech Headcount 2026: 60,567 Staff, 42 Firms](https://metix.ai/reports/locations/united-kingdom)
+- [US Tech Headcount 2026: 599,069 Staff, 47 Firms](https://metix.ai/reports/locations/united-states)
 - [AI Agent Talent 2026: 513 Staff &amp; 259 US JDs](https://metix.ai/reports/mapping/ai-agent-talent-supply-demand-gap-2026)
 - [AI Customer-Service Talent 2026: 5,537 Staff](https://metix.ai/reports/mapping/ai-customer-service-talent-map-2026)
 - [AI Infra Talent 2026: 3,633 Profiles &amp; $500B+](https://metix.ai/reports/mapping/ai-infra-capital-talent-2026)
@@ -753,3 +754,10 @@ Counts: 736 URLs (469 series, 265 mapping, 2 hubs).
 - [Email Security SWE 2026: Microsoft 55,906 vs Cisco](https://metix.ai/reports/series/email-security-swe-vendor-bench-2026)
 - [Zoom Staff by Country 2026: US 3,364 vs India 587](https://metix.ai/reports/series/zoom-market-entry-geo-2026)
 - [Support Eng 2026: Salesforce 2,104 vs ServiceNow](https://metix.ai/reports/series/support-eng-enterprise-saas-peer-pack-2026)
+- [DevTools Support Eng 2026: Atlassian 516 vs Twilio](https://metix.ai/reports/series/support-eng-devtools-peer-pack-2026)
+- [Project Manager Hiring 2026: Meta 122.2× vs IBM](https://metix.ai/reports/series/project-mgr-employed-vs-open-2026)
+- [Adyen Headcount 2026: 4,912 Staff, 567 SWE](https://metix.ai/reports/series/adyen-company-teardown-2026)
+- [Google to Data Infra 2026: Databricks 1,032 Alumni](https://metix.ai/reports/series/google-to-data-infra-talent-flow-2026)
+- [Finops / Cloud Cost SWE 2026: Harness 466 vs Apptio](https://metix.ai/reports/series/finops-cost-swe-vendor-bench-2026)
+- [Roblox Staff by Country 2026: US 3,962 vs UK 194](https://metix.ai/reports/series/roblox-market-entry-geo-2026)
+- [Support Eng 2026: Snowflake 196 vs Datadog 176](https://metix.ai/reports/series/support-eng-data-infra-peer-pack-2026)
