@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-20T12:09:14Z
-Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
+Generated: 2026-12-21T07:13:25Z
+Counts: 752 URLs (483 series, 267 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -28,7 +28,7 @@ Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 - [AMD Headcount 2026: 7 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/amd)
 - [Anduril Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/anduril)
 - [Anthropic Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/anthropic)
-- [Apple Headcount 2026: 15 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/apple)
+- [Apple Headcount 2026: 18 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/apple)
 - [Asana Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/asana)
 - [Atlassian Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/atlassian)
 - [Aurora Headcount 2026: 7 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/aurora)
@@ -60,7 +60,7 @@ Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 - [Fivetran Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/fivetran)
 - [Fortinet Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/fortinet)
 - [Freshworks Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/freshworks)
-- [GitLab Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/gitlab)
+- [GitLab Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/gitlab)
 - [Glean Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/glean)
 - [Google Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/google)
 - [Grafana Labs Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/grafana-labs)
@@ -75,7 +75,7 @@ Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 - [LinkedIn Employees by Country &amp; Roles (2026)](https://metix.ai/reports/companies/linkedin)
 - [Lyft Headcount 2026: Country Split, Roles &amp; Flows](https://metix.ai/reports/companies/lyft)
 - [Mastercard Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/mastercard)
-- [Meta Headcount 2026: 58 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/meta)
+- [Meta Headcount 2026: 59 Role, Hiring &amp; Flow Cuts](https://metix.ai/reports/companies/meta)
 - [Microsoft Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/microsoft)
 - [Monday.com Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/monday-com)
 - [MongoDB Employees by Country &amp; Roles (2026)](https://metix.ai/reports/companies/mongodb)
@@ -125,21 +125,21 @@ Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 - [Zoox Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/zoox)
 - [Zscaler Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/zscaler)
 - [Tech Headcount by Country Benchmarks 2026](https://metix.ai/reports/locations/)
-- [Australia Tech Headcount 2026: 8,087 Staff, 9 Firms](https://metix.ai/reports/locations/australia)
+- [Australia Tech Headcount 2026: 8,476 Mapped Staff](https://metix.ai/reports/locations/australia)
 - [Brazil Tech Headcount 2026: 33,961 Staff, 3 Firms](https://metix.ai/reports/locations/brazil)
-- [Canada Tech Headcount 2026: 36,398 Staff, 26 Firms](https://metix.ai/reports/locations/canada)
+- [Canada Tech Headcount 2026: 36,611 Staff, 27 Firms](https://metix.ai/reports/locations/canada)
 - [France Tech Headcount 2026: 658 Staff, 2 Firms](https://metix.ai/reports/locations/france)
-- [Germany Tech Headcount 2026: 10,561 Staff, 13 Firms](https://metix.ai/reports/locations/germany)
-- [India Tech Headcount 2026: 303,965 Staff, 28 Firms](https://metix.ai/reports/locations/india)
-- [Ireland Tech Headcount 2026: 15,995 Staff, 19 Firms](https://metix.ai/reports/locations/ireland)
+- [Germany Tech Headcount 2026: 11,056 Staff, 19 Firms](https://metix.ai/reports/locations/germany)
+- [India Tech Headcount 2026: 309,845 Staff, 34 Firms](https://metix.ai/reports/locations/india)
+- [Ireland Tech Headcount 2026: 16,497 Staff, 22 Firms](https://metix.ai/reports/locations/ireland)
 - [Israel Tech Headcount 2026: 8,232 Staff, 3 Firms](https://metix.ai/reports/locations/israel)
 - [Japan Tech Headcount 2026: 3,509 Staff, 6 Firms](https://metix.ai/reports/locations/japan)
 - [Mexico Tech Headcount 2026: 867 Staff, 3 Firms](https://metix.ai/reports/locations/mexico)
 - [NL Tech Headcount 2026: 4,525 Staff, 7 Firms](https://metix.ai/reports/locations/netherlands)
 - [Poland Tech Headcount 2026: 3,229 Staff, 3 Firms](https://metix.ai/reports/locations/poland)
 - [Singapore Tech Headcount 2026: Visa 2,362, LinkedIn](https://metix.ai/reports/locations/singapore)
-- [UK Tech Headcount 2026: 60,567 Staff, 42 Firms](https://metix.ai/reports/locations/united-kingdom)
-- [US Tech Headcount 2026: 599,069 Staff, 47 Firms](https://metix.ai/reports/locations/united-states)
+- [UK Tech Headcount 2026: 60,752 Staff, 43 Firms](https://metix.ai/reports/locations/united-kingdom)
+- [US Tech Headcount 2026: 600,160 Staff, 48 Firms](https://metix.ai/reports/locations/united-states)
 - [AI Agent Talent 2026: 513 Staff &amp; 259 US JDs](https://metix.ai/reports/mapping/ai-agent-talent-supply-demand-gap-2026)
 - [AI Customer-Service Talent 2026: 5,537 Staff](https://metix.ai/reports/mapping/ai-customer-service-talent-map-2026)
 - [AI Infra Talent 2026: 3,633 Profiles &amp; $500B+](https://metix.ai/reports/mapping/ai-infra-capital-talent-2026)
@@ -285,6 +285,7 @@ Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 - [FinTech &amp; Quant-to-AI Hub 2026: 25,860 Engineers](https://metix.ai/reports/topics/fintech-ai)
 - [Frontier AI Labs Hub 2026: 19,057 Profiles](https://metix.ai/reports/topics/frontier-ai-labs)
 - [NA AV &amp; Overseas Tech Hub 2026: 2,693 AV Engineers](https://metix.ai/reports/topics/overseas-chinese-talent)
+- [Snap Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/snap)
 - [Data Infra AE 2026: Databricks 1,403 vs Datadog](https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026)
 - [AE Hiring 2026: Amazon 61.5× vs Salesforce](https://metix.ai/reports/series/account-exec-employed-vs-open-2026)
 - [Fintech AE 2026: Stripe 691 vs PayPal 311](https://metix.ai/reports/series/account-exec-fintech-peer-pack-2026)
@@ -761,3 +762,10 @@ Counts: 744 URLs (476 series, 266 mapping, 2 hubs).
 - [Finops / Cloud Cost SWE 2026: Harness 466 vs Apptio](https://metix.ai/reports/series/finops-cost-swe-vendor-bench-2026)
 - [Roblox Staff by Country 2026: US 3,962 vs UK 194](https://metix.ai/reports/series/roblox-market-entry-geo-2026)
 - [Support Eng 2026: Snowflake 196 vs Datadog 176](https://metix.ai/reports/series/support-eng-data-infra-peer-pack-2026)
+- [Apple to SaaS 2026: Salesforce 529, Adobe 492](https://metix.ai/reports/series/apple-to-enterprise-saas-talent-flow-2026)
+- [GitLab Employees 2026: US 1,091 vs Canada 213](https://metix.ai/reports/series/gitlab-market-entry-geo-2026)
+- [Operations Manager Hiring 2026: Cisco 97.5×](https://metix.ai/reports/series/operations-mgr-employed-vs-open-2026)
+- [Commerce Sec Eng 2026: PayPal 159 vs Intuit 57](https://metix.ai/reports/series/sec-eng-commerce-platforms-peer-pack-2026)
+- [Snap Headcount 2026: 6,186 Staff, 1,252 SWE](https://metix.ai/reports/series/snap-company-teardown-2026)
+- [SaaS Systems Eng 2026: ServiceNow 88 vs Salesforce](https://metix.ai/reports/series/systems-eng-enterprise-saas-peer-pack-2026)
+- [Workflow Orchestration SWE 2026: Temporal 126 Staff](https://metix.ai/reports/series/workflow-orch-swe-vendor-bench-2026)

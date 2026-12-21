@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T12:09:14Z",
+  "generated_at": "2026-12-21T07:13:25Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 744,
+    "total": 752,
     "hubs": 2,
-    "series": 476,
-    "mapping": 266
+    "series": 483,
+    "mapping": 267
   },
   "entries": [
     {
@@ -106,7 +106,7 @@
       "kind": "mapping",
       "slug": "apple",
       "lastmod": "2026-11-25",
-      "title": "Apple Headcount 2026: 15 Role, Hiring &amp; Flow Cuts"
+      "title": "Apple Headcount 2026: 18 Role, Hiring &amp; Flow Cuts"
     },
     {
       "url": "https://metix.ai/reports/companies/asana",
@@ -362,7 +362,7 @@
       "kind": "mapping",
       "slug": "gitlab",
       "lastmod": "2026-12-04",
-      "title": "GitLab Headcount 2026: Roles, Seniority &amp; Flows"
+      "title": "GitLab Headcount 2026: Roles, Countries &amp; Flows"
     },
     {
       "url": "https://metix.ai/reports/companies/glean",
@@ -482,7 +482,7 @@
       "kind": "mapping",
       "slug": "meta",
       "lastmod": "2026-11-25",
-      "title": "Meta Headcount 2026: 58 Role, Hiring &amp; Flow Cuts"
+      "title": "Meta Headcount 2026: 59 Role, Hiring &amp; Flow Cuts"
     },
     {
       "url": "https://metix.ai/reports/companies/microsoft",
@@ -882,7 +882,7 @@
       "kind": "mapping",
       "slug": "australia",
       "lastmod": "2026-12-07",
-      "title": "Australia Tech Headcount 2026: 8,087 Staff, 9 Firms"
+      "title": "Australia Tech Headcount 2026: 8,476 Mapped Staff"
     },
     {
       "url": "https://metix.ai/reports/locations/brazil",
@@ -898,7 +898,7 @@
       "kind": "mapping",
       "slug": "canada",
       "lastmod": "2026-12-07",
-      "title": "Canada Tech Headcount 2026: 36,398 Staff, 26 Firms"
+      "title": "Canada Tech Headcount 2026: 36,611 Staff, 27 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/france",
@@ -914,7 +914,7 @@
       "kind": "mapping",
       "slug": "germany",
       "lastmod": "2026-12-07",
-      "title": "Germany Tech Headcount 2026: 10,561 Staff, 13 Firms"
+      "title": "Germany Tech Headcount 2026: 11,056 Staff, 19 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/india",
@@ -922,7 +922,7 @@
       "kind": "mapping",
       "slug": "india",
       "lastmod": "2026-12-07",
-      "title": "India Tech Headcount 2026: 303,965 Staff, 28 Firms"
+      "title": "India Tech Headcount 2026: 309,845 Staff, 34 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/ireland",
@@ -930,7 +930,7 @@
       "kind": "mapping",
       "slug": "ireland",
       "lastmod": "2026-12-07",
-      "title": "Ireland Tech Headcount 2026: 15,995 Staff, 19 Firms"
+      "title": "Ireland Tech Headcount 2026: 16,497 Staff, 22 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/israel",
@@ -986,7 +986,7 @@
       "kind": "mapping",
       "slug": "united-kingdom",
       "lastmod": "2026-12-07",
-      "title": "UK Tech Headcount 2026: 60,567 Staff, 42 Firms"
+      "title": "UK Tech Headcount 2026: 60,752 Staff, 43 Firms"
     },
     {
       "url": "https://metix.ai/reports/locations/united-states",
@@ -994,7 +994,7 @@
       "kind": "mapping",
       "slug": "united-states",
       "lastmod": "2026-12-07",
-      "title": "US Tech Headcount 2026: 599,069 Staff, 47 Firms"
+      "title": "US Tech Headcount 2026: 600,160 Staff, 48 Firms"
     },
     {
       "url": "https://metix.ai/reports/mapping/ai-agent-talent-supply-demand-gap-2026",
@@ -2155,6 +2155,14 @@
       "slug": "overseas-chinese-talent",
       "lastmod": "2026-06-26",
       "title": "NA AV &amp; Overseas Tech Hub 2026: 2,693 AV Engineers"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/snap",
+      "canonical": "https://metix.ai/reports/companies/snap",
+      "kind": "mapping",
+      "slug": "snap",
+      "lastmod": "2026-12-20",
+      "title": "Snap Headcount 2026: Roles, Countries &amp; Flows"
     },
     {
       "url": "https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026",
@@ -5963,6 +5971,62 @@
       "slug": "support-eng-data-infra-peer-pack-2026",
       "lastmod": "2026-12-20",
       "title": "Support Eng 2026: Snowflake 196 vs Datadog 176"
+    },
+    {
+      "url": "https://metix.ai/reports/series/apple-to-enterprise-saas-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/apple-to-enterprise-saas-talent-flow-2026",
+      "kind": "series",
+      "slug": "apple-to-enterprise-saas-talent-flow-2026",
+      "lastmod": "2026-12-21",
+      "title": "Apple to SaaS 2026: Salesforce 529, Adobe 492"
+    },
+    {
+      "url": "https://metix.ai/reports/series/gitlab-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/gitlab-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "gitlab-market-entry-geo-2026",
+      "lastmod": "2026-12-21",
+      "title": "GitLab Employees 2026: US 1,091 vs Canada 213"
+    },
+    {
+      "url": "https://metix.ai/reports/series/operations-mgr-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/operations-mgr-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "operations-mgr-employed-vs-open-2026",
+      "lastmod": "2026-12-21",
+      "title": "Operations Manager Hiring 2026: Cisco 97.5×"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sec-eng-commerce-platforms-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/sec-eng-commerce-platforms-peer-pack-2026",
+      "kind": "series",
+      "slug": "sec-eng-commerce-platforms-peer-pack-2026",
+      "lastmod": "2026-12-21",
+      "title": "Commerce Sec Eng 2026: PayPal 159 vs Intuit 57"
+    },
+    {
+      "url": "https://metix.ai/reports/series/snap-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/snap-company-teardown-2026",
+      "kind": "series",
+      "slug": "snap-company-teardown-2026",
+      "lastmod": "2026-12-21",
+      "title": "Snap Headcount 2026: 6,186 Staff, 1,252 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/systems-eng-enterprise-saas-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/systems-eng-enterprise-saas-peer-pack-2026",
+      "kind": "series",
+      "slug": "systems-eng-enterprise-saas-peer-pack-2026",
+      "lastmod": "2026-12-21",
+      "title": "SaaS Systems Eng 2026: ServiceNow 88 vs Salesforce"
+    },
+    {
+      "url": "https://metix.ai/reports/series/workflow-orch-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/workflow-orch-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "workflow-orch-swe-vendor-bench-2026",
+      "lastmod": "2026-12-21",
+      "title": "Workflow Orchestration SWE 2026: Temporal 126 Staff"
     }
   ]
 }
