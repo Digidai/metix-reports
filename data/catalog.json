@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T15:08:50Z",
+  "generated_at": "2026-12-22T07:32:02Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 752,
+    "total": 760,
     "hubs": 2,
-    "series": 483,
-    "mapping": 267
+    "series": 490,
+    "mapping": 268
   },
   "entries": [
     {
@@ -2163,6 +2163,14 @@
       "slug": "snap",
       "lastmod": "2026-12-20",
       "title": "Snap Headcount 2026: Roles, Countries &amp; Flows"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/github",
+      "canonical": "https://metix.ai/reports/companies/github",
+      "kind": "mapping",
+      "slug": "github",
+      "lastmod": "2026-12-21",
+      "title": "GitHub Headcount 2026: Roles, Seniority &amp; Flows"
     },
     {
       "url": "https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026",
@@ -6027,6 +6035,62 @@
       "slug": "workflow-orch-swe-vendor-bench-2026",
       "lastmod": "2026-12-21",
       "title": "Workflow Orchestration SWE 2026: Temporal 126 Staff"
+    },
+    {
+      "url": "https://metix.ai/reports/series/auth-ci-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/auth-ci-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "auth-ci-swe-vendor-bench-2026",
+      "lastmod": "2026-12-22",
+      "title": "Auth &amp; CI Platforms SWEs 2026: Auth0 76 vs Clerk 31"
+    },
+    {
+      "url": "https://metix.ai/reports/series/github-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/github-company-teardown-2026",
+      "kind": "series",
+      "slug": "github-company-teardown-2026",
+      "lastmod": "2026-12-22",
+      "title": "GitHub Headcount 2026: 12,381 Staff, 1,409 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/microsoft-to-frontier-labs-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/microsoft-to-frontier-labs-talent-flow-2026",
+      "kind": "series",
+      "slug": "microsoft-to-frontier-labs-talent-flow-2026",
+      "lastmod": "2026-12-22",
+      "title": "Microsoft to Frontier Labs 2026: OpenAI 655 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/palantir-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/palantir-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "palantir-market-entry-geo-2026",
+      "lastmod": "2026-12-22",
+      "title": "Palantir Staff by Country 2026: US 3,393 vs UK 695"
+    },
+    {
+      "url": "https://metix.ai/reports/series/support-eng-security-vendors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/support-eng-security-vendors-peer-pack-2026",
+      "kind": "series",
+      "slug": "support-eng-security-vendors-peer-pack-2026",
+      "lastmod": "2026-12-22",
+      "title": "Security Support Eng 2026: Palo Alto 672 vs Zscaler"
+    },
+    {
+      "url": "https://metix.ai/reports/series/test-eng-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/test-eng-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "test-eng-employed-vs-open-2026",
+      "lastmod": "2026-12-22",
+      "title": "Test Engineer Hiring 2026: IBM 332.6× vs Amazon"
+    },
+    {
+      "url": "https://metix.ai/reports/series/tpm-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/tpm-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "tpm-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-22",
+      "title": "Semiconductors TPM 2026: NVIDIA 590 vs Intel 481"
     }
   ]
 }
