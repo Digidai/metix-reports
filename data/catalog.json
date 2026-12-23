@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T13:58:17Z",
+  "generated_at": "2026-12-23T07:13:00Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 760,
+    "total": 768,
     "hubs": 2,
-    "series": 490,
-    "mapping": 268
+    "series": 497,
+    "mapping": 269
   },
   "entries": [
     {
@@ -2171,6 +2171,14 @@
       "slug": "github",
       "lastmod": "2026-12-21",
       "title": "GitHub Headcount 2026: Roles, Seniority &amp; Flows"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/instacart",
+      "canonical": "https://metix.ai/reports/companies/instacart",
+      "kind": "mapping",
+      "slug": "instacart",
+      "lastmod": "2026-12-22",
+      "title": "Instacart Engineers, Roles &amp; Countries (2026)"
     },
     {
       "url": "https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026",
@@ -6091,6 +6099,62 @@
       "slug": "tpm-semiconductors-peer-pack-2026",
       "lastmod": "2026-12-22",
       "title": "Semiconductors TPM 2026: NVIDIA 590 vs Intel 481"
+    },
+    {
+      "url": "https://metix.ai/reports/series/customer-data-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/customer-data-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "customer-data-swe-vendor-bench-2026",
+      "lastmod": "2026-12-23",
+      "title": "Customer Data Platform SWE 2026: Tealium 52 Staff"
+    },
+    {
+      "url": "https://metix.ai/reports/series/hashicorp-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/hashicorp-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "hashicorp-market-entry-geo-2026",
+      "lastmod": "2026-12-23",
+      "title": "HashiCorp Employees 2026: US 982 vs India 223"
+    },
+    {
+      "url": "https://metix.ai/reports/series/instacart-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/instacart-company-teardown-2026",
+      "kind": "series",
+      "slug": "instacart-company-teardown-2026",
+      "lastmod": "2026-12-23",
+      "title": "Instacart Headcount 2026: 13,014 Staff, 702 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sales-mgr-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/sales-mgr-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "sales-mgr-employed-vs-open-2026",
+      "lastmod": "2026-12-23",
+      "title": "Sales Manager Hiring 2026: Oracle 313.6× vs Amazon"
+    },
+    {
+      "url": "https://metix.ai/reports/series/salesforce-to-enterprise-saas-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/salesforce-to-enterprise-saas-talent-flow-2026",
+      "kind": "series",
+      "slug": "salesforce-to-enterprise-saas-talent-flow-2026",
+      "lastmod": "2026-12-23",
+      "title": "Salesforce to SaaS 2026: ServiceNow 1,163 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sec-eng-ai-infra-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/sec-eng-ai-infra-peer-pack-2026",
+      "kind": "series",
+      "slug": "sec-eng-ai-infra-peer-pack-2026",
+      "lastmod": "2026-12-23",
+      "title": "AI Infra Sec Eng 2026: NVIDIA 88 vs Cloudflare 67"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sec-eng-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/sec-eng-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "sec-eng-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-23",
+      "title": "Chips Sec Eng 2026: Qualcomm 143 vs Intel 140"
     }
   ]
 }

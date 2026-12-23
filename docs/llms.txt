@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-22T13:58:17Z
-Counts: 760 URLs (490 series, 268 mapping, 2 hubs).
+Generated: 2026-12-23T07:13:00Z
+Counts: 768 URLs (497 series, 269 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -287,6 +287,7 @@ Counts: 760 URLs (490 series, 268 mapping, 2 hubs).
 - [NA AV &amp; Overseas Tech Hub 2026: 2,693 AV Engineers](https://metix.ai/reports/topics/overseas-chinese-talent)
 - [Snap Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/snap)
 - [GitHub Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/github)
+- [Instacart Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/instacart)
 - [Data Infra AE 2026: Databricks 1,403 vs Datadog](https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026)
 - [AE Hiring 2026: Amazon 61.5× vs Salesforce](https://metix.ai/reports/series/account-exec-employed-vs-open-2026)
 - [Fintech AE 2026: Stripe 691 vs PayPal 311](https://metix.ai/reports/series/account-exec-fintech-peer-pack-2026)
@@ -777,3 +778,10 @@ Counts: 760 URLs (490 series, 268 mapping, 2 hubs).
 - [Security Support Eng 2026: Palo Alto 672 vs Zscaler](https://metix.ai/reports/series/support-eng-security-vendors-peer-pack-2026)
 - [Test Engineer Hiring 2026: IBM 332.6× vs Amazon](https://metix.ai/reports/series/test-eng-employed-vs-open-2026)
 - [Semiconductors TPM 2026: NVIDIA 590 vs Intel 481](https://metix.ai/reports/series/tpm-semiconductors-peer-pack-2026)
+- [Customer Data Platform SWE 2026: Tealium 52 Staff](https://metix.ai/reports/series/customer-data-swe-vendor-bench-2026)
+- [HashiCorp Employees 2026: US 982 vs India 223](https://metix.ai/reports/series/hashicorp-market-entry-geo-2026)
+- [Instacart Headcount 2026: 13,014 Staff, 702 SWE](https://metix.ai/reports/series/instacart-company-teardown-2026)
+- [Sales Manager Hiring 2026: Oracle 313.6× vs Amazon](https://metix.ai/reports/series/sales-mgr-employed-vs-open-2026)
+- [Salesforce to SaaS 2026: ServiceNow 1,163 Alumni](https://metix.ai/reports/series/salesforce-to-enterprise-saas-talent-flow-2026)
+- [AI Infra Sec Eng 2026: NVIDIA 88 vs Cloudflare 67](https://metix.ai/reports/series/sec-eng-ai-infra-peer-pack-2026)
+- [Chips Sec Eng 2026: Qualcomm 143 vs Intel 140](https://metix.ai/reports/series/sec-eng-semiconductors-peer-pack-2026)
