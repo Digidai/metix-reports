@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T13:43:45Z",
+  "generated_at": "2026-12-24T07:23:49Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 768,
+    "total": 776,
     "hubs": 2,
-    "series": 497,
-    "mapping": 269
+    "series": 504,
+    "mapping": 270
   },
   "entries": [
     {
@@ -2179,6 +2179,14 @@
       "slug": "instacart",
       "lastmod": "2026-12-22",
       "title": "Instacart Engineers, Roles &amp; Countries (2026)"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/cadence",
+      "canonical": "https://metix.ai/reports/companies/cadence",
+      "kind": "mapping",
+      "slug": "cadence",
+      "lastmod": "2026-12-24",
+      "title": "Cadence Engineers, Roles &amp; Hiring (2026)"
     },
     {
       "url": "https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026",
@@ -6155,6 +6163,62 @@
       "slug": "sec-eng-semiconductors-peer-pack-2026",
       "lastmod": "2026-12-23",
       "title": "Chips Sec Eng 2026: Qualcomm 143 vs Intel 140"
+    },
+    {
+      "url": "https://metix.ai/reports/series/api-gateway-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/api-gateway-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "api-gateway-swe-vendor-bench-2026",
+      "lastmod": "2026-12-24",
+      "title": "API Gateway SWEs 2026: Amazon 67,667 vs Kong 144"
+    },
+    {
+      "url": "https://metix.ai/reports/series/data-eng-commerce-platforms-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/data-eng-commerce-platforms-peer-pack-2026",
+      "kind": "series",
+      "slug": "data-eng-commerce-platforms-peer-pack-2026",
+      "lastmod": "2026-12-24",
+      "title": "Commerce Data Eng 2026: PayPal 367 vs Intuit 183"
+    },
+    {
+      "url": "https://metix.ai/reports/series/legal-counsel-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/legal-counsel-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "legal-counsel-employed-vs-open-2026",
+      "lastmod": "2026-12-24",
+      "title": "Legal Counsel Hiring 2026: Oracle 39.8× vs Amazon"
+    },
+    {
+      "url": "https://metix.ai/reports/series/lyft-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/lyft-company-teardown-2026",
+      "kind": "series",
+      "slug": "lyft-company-teardown-2026",
+      "lastmod": "2026-12-24",
+      "title": "Lyft Headcount 2026: 14,613 Staff, 750 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/oracle-to-frontier-labs-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/oracle-to-frontier-labs-talent-flow-2026",
+      "kind": "series",
+      "slug": "oracle-to-frontier-labs-talent-flow-2026",
+      "lastmod": "2026-12-24",
+      "title": "Oracle to Frontier Labs 2026: OpenAI 129 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/solutions-arch-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/solutions-arch-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "solutions-arch-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-24",
+      "title": "Chips Sol Arch 2026: NVIDIA 719 vs Intel 163"
+    },
+    {
+      "url": "https://metix.ai/reports/series/vercel-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/vercel-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "vercel-market-entry-geo-2026",
+      "lastmod": "2026-12-24",
+      "title": "Vercel Staff by Country 2026: US 575 vs UK 71"
     }
   ]
 }

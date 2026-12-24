@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-23T13:43:45Z
-Counts: 768 URLs (497 series, 269 mapping, 2 hubs).
+Generated: 2026-12-24T07:23:49Z
+Counts: 776 URLs (504 series, 270 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -288,6 +288,7 @@ Counts: 768 URLs (497 series, 269 mapping, 2 hubs).
 - [Snap Headcount 2026: Roles, Countries &amp; Flows](https://metix.ai/reports/companies/snap)
 - [GitHub Headcount 2026: Roles, Seniority &amp; Flows](https://metix.ai/reports/companies/github)
 - [Instacart Engineers, Roles &amp; Countries (2026)](https://metix.ai/reports/companies/instacart)
+- [Cadence Engineers, Roles &amp; Hiring (2026)](https://metix.ai/reports/companies/cadence)
 - [Data Infra AE 2026: Databricks 1,403 vs Datadog](https://metix.ai/reports/series/account-exec-data-infra-peer-pack-2026)
 - [AE Hiring 2026: Amazon 61.5× vs Salesforce](https://metix.ai/reports/series/account-exec-employed-vs-open-2026)
 - [Fintech AE 2026: Stripe 691 vs PayPal 311](https://metix.ai/reports/series/account-exec-fintech-peer-pack-2026)
@@ -785,3 +786,10 @@ Counts: 768 URLs (497 series, 269 mapping, 2 hubs).
 - [Salesforce to SaaS 2026: ServiceNow 1,163 Alumni](https://metix.ai/reports/series/salesforce-to-enterprise-saas-talent-flow-2026)
 - [AI Infra Sec Eng 2026: NVIDIA 88 vs Cloudflare 67](https://metix.ai/reports/series/sec-eng-ai-infra-peer-pack-2026)
 - [Chips Sec Eng 2026: Qualcomm 143 vs Intel 140](https://metix.ai/reports/series/sec-eng-semiconductors-peer-pack-2026)
+- [API Gateway SWEs 2026: Amazon 67,667 vs Kong 144](https://metix.ai/reports/series/api-gateway-swe-vendor-bench-2026)
+- [Commerce Data Eng 2026: PayPal 367 vs Intuit 183](https://metix.ai/reports/series/data-eng-commerce-platforms-peer-pack-2026)
+- [Legal Counsel Hiring 2026: Oracle 39.8× vs Amazon](https://metix.ai/reports/series/legal-counsel-employed-vs-open-2026)
+- [Lyft Headcount 2026: 14,613 Staff, 750 SWE](https://metix.ai/reports/series/lyft-company-teardown-2026)
+- [Oracle to Frontier Labs 2026: OpenAI 129 Alumni](https://metix.ai/reports/series/oracle-to-frontier-labs-talent-flow-2026)
+- [Chips Sol Arch 2026: NVIDIA 719 vs Intel 163](https://metix.ai/reports/series/solutions-arch-semiconductors-peer-pack-2026)
+- [Vercel Staff by Country 2026: US 575 vs UK 71](https://metix.ai/reports/series/vercel-market-entry-geo-2026)
