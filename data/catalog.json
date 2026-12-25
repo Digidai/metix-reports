@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T07:40:50Z",
+  "generated_at": "2026-12-25T13:42:04Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 776,
+    "total": 783,
     "hubs": 2,
-    "series": 504,
+    "series": 511,
     "mapping": 270
   },
   "entries": [
@@ -6219,6 +6219,62 @@
       "slug": "vercel-market-entry-geo-2026",
       "lastmod": "2026-12-24",
       "title": "Vercel Staff by Country 2026: US 575 vs UK 71"
+    },
+    {
+      "url": "https://metix.ai/reports/series/account-director-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/account-director-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "account-director-employed-vs-open-2026",
+      "lastmod": "2026-12-25",
+      "title": "Account Director Hiring 2026: Salesforce 273.8×"
+    },
+    {
+      "url": "https://metix.ai/reports/series/ibm-to-fintech-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/ibm-to-fintech-talent-flow-2026",
+      "kind": "series",
+      "slug": "ibm-to-fintech-talent-flow-2026",
+      "lastmod": "2026-12-25",
+      "title": "IBM to Fintech 2026: JPMorgan 2,939, Visa 808"
+    },
+    {
+      "url": "https://metix.ai/reports/series/marketing-automation-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/marketing-automation-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "marketing-automation-swe-vendor-bench-2026",
+      "lastmod": "2026-12-25",
+      "title": "Marketing SWEs 2026: HubSpot 1,355 vs Klaviyo 385"
+    },
+    {
+      "url": "https://metix.ai/reports/series/support-eng-ai-infra-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/support-eng-ai-infra-peer-pack-2026",
+      "kind": "series",
+      "slug": "support-eng-ai-infra-peer-pack-2026",
+      "lastmod": "2026-12-25",
+      "title": "AI Infra Support Eng 2026: Snowflake 196 vs NVIDIA"
+    },
+    {
+      "url": "https://metix.ai/reports/series/support-eng-semiconductors-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/support-eng-semiconductors-peer-pack-2026",
+      "kind": "series",
+      "slug": "support-eng-semiconductors-peer-pack-2026",
+      "lastmod": "2026-12-25",
+      "title": "Chips Support Eng 2026: Qualcomm 320 vs NVIDIA 122"
+    },
+    {
+      "url": "https://metix.ai/reports/series/synopsys-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/synopsys-company-teardown-2026",
+      "kind": "series",
+      "slug": "synopsys-company-teardown-2026",
+      "lastmod": "2026-12-25",
+      "title": "Synopsys Headcount 2026: 19,915 Staff, 849 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/zendesk-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/zendesk-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "zendesk-market-entry-geo-2026",
+      "lastmod": "2026-12-25",
+      "title": "Zendesk Employees 2026: US 1,820 vs Australia 292"
     }
   ]
 }
