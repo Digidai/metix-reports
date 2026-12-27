@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T13:00:05Z",
+  "generated_at": "2026-12-27T13:10:22Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 783,
+    "total": 790,
     "hubs": 2,
-    "series": 511,
+    "series": 518,
     "mapping": 270
   },
   "entries": [
@@ -6275,6 +6275,62 @@
       "slug": "zendesk-market-entry-geo-2026",
       "lastmod": "2026-12-25",
       "title": "Zendesk Employees 2026: US 1,820 vs Australia 292"
+    },
+    {
+      "url": "https://metix.ai/reports/series/account-exec-enterprise-saas-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/account-exec-enterprise-saas-peer-pack-2026",
+      "kind": "series",
+      "slug": "account-exec-enterprise-saas-peer-pack-2026",
+      "lastmod": "2026-12-27",
+      "title": "SaaS AE 2026: Salesforce 11,004 vs ServiceNow 1,582"
+    },
+    {
+      "url": "https://metix.ai/reports/series/akamai-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/akamai-company-teardown-2026",
+      "kind": "series",
+      "slug": "akamai-company-teardown-2026",
+      "lastmod": "2026-12-27",
+      "title": "Akamai Headcount 2026: 11,045 Staff, 2,092 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/oracle-to-security-vendors-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/oracle-to-security-vendors-talent-flow-2026",
+      "kind": "series",
+      "slug": "oracle-to-security-vendors-talent-flow-2026",
+      "lastmod": "2026-12-27",
+      "title": "Oracle to Security 2026: Palo Alto 581 Alumni"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sales-director-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/sales-director-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "sales-director-employed-vs-open-2026",
+      "lastmod": "2026-12-27",
+      "title": "Sales Director Hiring 2026: Oracle at 130.0× Ratio"
+    },
+    {
+      "url": "https://metix.ai/reports/series/storage-infra-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/storage-infra-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "storage-infra-swe-vendor-bench-2026",
+      "lastmod": "2026-12-27",
+      "title": "Storage SWEs 2026: NetApp 1,347 vs Rubrik 760"
+    },
+    {
+      "url": "https://metix.ai/reports/series/swe-aerospace-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/swe-aerospace-peer-pack-2026",
+      "kind": "series",
+      "slug": "swe-aerospace-peer-pack-2026",
+      "lastmod": "2026-12-27",
+      "title": "Aerospace SWE 2026: Lockheed 6,051 vs Northrop"
+    },
+    {
+      "url": "https://metix.ai/reports/series/wiz-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/wiz-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "wiz-market-entry-geo-2026",
+      "lastmod": "2026-12-27",
+      "title": "Wiz Staff by Country 2026: US 937 vs Israel 453"
     }
   ]
 }
