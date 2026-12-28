@@ -17,7 +17,7 @@ Metix publishes structured talent reports (series peer packs / benches and mappi
 
 ## Catalog (801 URLs)
 
-Generated `2026-12-28T08:02:48Z` from live sitemaps (525 series · 274 mapping · 2 hubs).
+Generated `2026-12-28T16:34:03Z` from live sitemaps (525 series · 274 mapping · 2 hubs).
 
 ### Series
 
