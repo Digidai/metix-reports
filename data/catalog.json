@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T16:34:03Z",
+  "generated_at": "2026-12-29T08:16:12Z",
   "canonical_host": "https://metix.ai",
   "source_sitemaps": [
     "https://metix.ai/reports/sitemap.xml",
     "https://metix.ai/reports/series/sitemap.xml"
   ],
   "counts": {
-    "total": 801,
+    "total": 809,
     "hubs": 2,
-    "series": 525,
-    "mapping": 274
+    "series": 532,
+    "mapping": 275
   },
   "entries": [
     {
@@ -2219,6 +2219,14 @@
       "slug": "france",
       "lastmod": "2026-11-27",
       "title": "France Tech Headcount 2026: 658 Staff, 2 Firms"
+    },
+    {
+      "url": "https://metix.ai/reports/companies/netapp",
+      "canonical": "https://metix.ai/reports/companies/netapp",
+      "kind": "mapping",
+      "slug": "netapp",
+      "lastmod": "2026-12-29",
+      "title": "NetApp Employees &amp; Headcount 2026: Roles &amp; Org"
     },
     {
       "url": "https://metix.ai/reports/series/cadence-company-teardown-2026",
@@ -6419,6 +6427,62 @@
       "slug": "career-families",
       "lastmod": "2026-12-10",
       "title": "Company &amp; Career-Family Directory 2026"
+    },
+    {
+      "url": "https://metix.ai/reports/series/account-exec-devtools-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/account-exec-devtools-peer-pack-2026",
+      "kind": "series",
+      "slug": "account-exec-devtools-peer-pack-2026",
+      "lastmod": "2026-12-29",
+      "title": "DevTools AE 2026: Datadog 1,171 vs Cloudflare 595"
+    },
+    {
+      "url": "https://metix.ai/reports/series/database-cloud-dw-swe-vendor-bench-2026",
+      "canonical": "https://metix.ai/reports/series/database-cloud-dw-swe-vendor-bench-2026",
+      "kind": "series",
+      "slug": "database-cloud-dw-swe-vendor-bench-2026",
+      "lastmod": "2026-12-29",
+      "title": "Cloud DB &amp; DW SWE 2026: Oracle 12,987 vs Databricks"
+    },
+    {
+      "url": "https://metix.ai/reports/series/netapp-company-teardown-2026",
+      "canonical": "https://metix.ai/reports/series/netapp-company-teardown-2026",
+      "kind": "series",
+      "slug": "netapp-company-teardown-2026",
+      "lastmod": "2026-12-29",
+      "title": "NetApp Headcount 2026: 14,173 Staff, 1,347 SWE"
+    },
+    {
+      "url": "https://metix.ai/reports/series/product-mgr-aerospace-peer-pack-2026",
+      "canonical": "https://metix.ai/reports/series/product-mgr-aerospace-peer-pack-2026",
+      "kind": "series",
+      "slug": "product-mgr-aerospace-peer-pack-2026",
+      "lastmod": "2026-12-29",
+      "title": "Aerospace PM 2026: Boeing 566 vs Lockheed 206"
+    },
+    {
+      "url": "https://metix.ai/reports/series/sap-to-security-vendors-talent-flow-2026",
+      "canonical": "https://metix.ai/reports/series/sap-to-security-vendors-talent-flow-2026",
+      "kind": "series",
+      "slug": "sap-to-security-vendors-talent-flow-2026",
+      "lastmod": "2026-12-29",
+      "title": "SAP to Security 2026: Palo Alto 164, Zscaler 53"
+    },
+    {
+      "url": "https://metix.ai/reports/series/strategic-account-exec-employed-vs-open-2026",
+      "canonical": "https://metix.ai/reports/series/strategic-account-exec-employed-vs-open-2026",
+      "kind": "series",
+      "slug": "strategic-account-exec-employed-vs-open-2026",
+      "lastmod": "2026-12-29",
+      "title": "Strategic AE Hiring 2026: Salesforce at 82.1× Ratio"
+    },
+    {
+      "url": "https://metix.ai/reports/series/waymo-market-entry-geo-2026",
+      "canonical": "https://metix.ai/reports/series/waymo-market-entry-geo-2026",
+      "kind": "series",
+      "slug": "waymo-market-entry-geo-2026",
+      "lastmod": "2026-12-29",
+      "title": "Waymo Staff by Country 2026: US 3,408 vs UK 77"
     }
   ]
 }

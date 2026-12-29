@@ -2,8 +2,8 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-28T16:34:03Z
-Counts: 801 URLs (525 series, 274 mapping, 2 hubs).
+Generated: 2026-12-29T08:16:12Z
+Counts: 809 URLs (532 series, 275 mapping, 2 hubs).
 
 ## Canonical LLM indexes
 
@@ -293,6 +293,7 @@ Counts: 801 URLs (525 series, 274 mapping, 2 hubs).
 - [Poland Tech Headcount 2026: 3,229 Staff, 3 Firms](https://metix.ai/reports/locations/poland)
 - [Mexico Tech Headcount 2026: 867 Staff, 3 Firms](https://metix.ai/reports/locations/mexico)
 - [France Tech Headcount 2026: 658 Staff, 2 Firms](https://metix.ai/reports/locations/france)
+- [NetApp Employees &amp; Headcount 2026: Roles &amp; Org](https://metix.ai/reports/companies/netapp)
 - [Cadence Headcount 2026: 12,296 Staff, 2,257 SWE](https://metix.ai/reports/series/cadence-company-teardown-2026)
 - [Duolingo Staff by Country 2026: US 1,026 vs UK 72](https://metix.ai/reports/series/duolingo-market-entry-geo-2026)
 - [Aerospace Eng Mgr 2026: Boeing 1,901 vs Northrop](https://metix.ai/reports/series/eng-mgr-aerospace-peer-pack-2026)
@@ -818,3 +819,10 @@ Counts: 801 URLs (525 series, 274 mapping, 2 hubs).
 - [Inference Serving 2026: Anyscale 489, Groq 1 Job](https://metix.ai/reports/series/inference-serving-talent-2026)
 - [Series methodology](https://metix.ai/reports/series/methodology)
 - [Company &amp; Career-Family Directory 2026](https://metix.ai/reports/series/career-families)
+- [DevTools AE 2026: Datadog 1,171 vs Cloudflare 595](https://metix.ai/reports/series/account-exec-devtools-peer-pack-2026)
+- [Cloud DB &amp; DW SWE 2026: Oracle 12,987 vs Databricks](https://metix.ai/reports/series/database-cloud-dw-swe-vendor-bench-2026)
+- [NetApp Headcount 2026: 14,173 Staff, 1,347 SWE](https://metix.ai/reports/series/netapp-company-teardown-2026)
+- [Aerospace PM 2026: Boeing 566 vs Lockheed 206](https://metix.ai/reports/series/product-mgr-aerospace-peer-pack-2026)
+- [SAP to Security 2026: Palo Alto 164, Zscaler 53](https://metix.ai/reports/series/sap-to-security-vendors-talent-flow-2026)
+- [Strategic AE Hiring 2026: Salesforce at 82.1× Ratio](https://metix.ai/reports/series/strategic-account-exec-employed-vs-open-2026)
+- [Waymo Staff by Country 2026: US 3,408 vs UK 77](https://metix.ai/reports/series/waymo-market-entry-geo-2026)
