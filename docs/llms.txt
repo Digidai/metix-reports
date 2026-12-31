@@ -2,7 +2,7 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2026-12-31T07:57:47Z
+Generated: 2026-12-31T14:30:31Z
 Counts: 816 URLs (539 series, 275 mapping, 2 hubs).
 
 ## Canonical LLM indexes
