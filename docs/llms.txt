@@ -2,7 +2,7 @@
 
 > Thin pointer index for discovery. Canonical report bodies and LLM indexes live on metix.ai. This file does not copy report prose or figures.
 
-Generated: 2027-01-01T08:09:48Z
+Generated: 2027-01-01T14:57:41Z
 Counts: 832 URLs (553 series, 277 mapping, 2 hubs).
 
 ## Canonical LLM indexes
@@ -296,7 +296,7 @@ Counts: 832 URLs (553 series, 277 mapping, 2 hubs).
 - [Poland Tech Headcount 2026: 3,229 Staff, 3 Firms](https://metix.ai/reports/locations/poland)
 - [Mexico Tech Headcount 2026: 867 Staff, 3 Firms](https://metix.ai/reports/locations/mexico)
 - [France Tech Headcount 2026: 658 Staff, 2 Firms](https://metix.ai/reports/locations/france)
-- [Adyen Employees 2026: US 895 vs Singapore 185](https://metix.ai/reports/series/adyen-market-entry-geo-2026)
+- [Adyen Employees 2026: 7 Markets, 66.7% Unmeasured](https://metix.ai/reports/series/adyen-market-entry-geo-2026)
 - [Amazon to Chips 2026: NVIDIA 1,301, Qualcomm 305](https://metix.ai/reports/series/amazon-to-semiconductors-talent-flow-2026)
 - [BDR Hiring 2026: Salesforce 30.2× vs ServiceNow](https://metix.ai/reports/series/business-development-representative-employed-vs-open-2026)
 - [Cerebras Employees 2026: US 528 vs Canada 228](https://metix.ai/reports/series/cerebras-market-entry-geo-2026)
@@ -529,7 +529,7 @@ Counts: 832 URLs (553 series, 277 mapping, 2 hubs).
 - [ERP &amp; Finance SWE 2026: Microsoft 55,906 Staff](https://metix.ai/reports/series/erp-swe-vendor-bench-2026)
 - [Google to Defense 2026: Palantir 123, SpaceX 93](https://metix.ai/reports/series/google-to-defense-tech-talent-flow-2026)
 - [New Relic Headcount 2026: 2,480 Staff, 795 SWE](https://metix.ai/reports/series/new-relic-company-teardown-2026)
-- [Notion Employees 2026: South Korea 92 vs US 38](https://metix.ai/reports/series/notion-market-entry-geo-2026)
+- [Notion Staff 2026: 2 Markets, 58.2% Unmeasured](https://metix.ai/reports/series/notion-market-entry-geo-2026)
 - [AI Infra PM 2026: NVIDIA 489 vs Snowflake 123](https://metix.ai/reports/series/product-mgr-ai-infra-peer-pack-2026)
 - [Security TAM 2026: CrowdStrike 225 vs Fortinet](https://metix.ai/reports/series/tam-security-vendors-peer-pack-2026)
 - [Controller Hiring 2026: Siemens 41.0× vs JPMorgan](https://metix.ai/reports/series/controller-employed-vs-open-2026)
@@ -638,7 +638,7 @@ Counts: 832 URLs (553 series, 277 mapping, 2 hubs).
 - [DevOps 2026: Capital One 450 vs Mastercard 218](https://metix.ai/reports/series/devops-eng-fintech-peer-pack-2026)
 - [Full Stack 2026: Capital One 727 vs PayPal 175](https://metix.ai/reports/series/fullstack-eng-fintech-peer-pack-2026)
 - [ITSM SWE 2026: Atlassian 4,899 vs ServiceNow](https://metix.ai/reports/series/itsm-swe-vendor-bench-2026)
-- [LinkedIn Staff 2026: US 79,670 vs India 30,070](https://metix.ai/reports/series/linkedin-market-entry-geo-2026)
+- [LinkedIn Staff 2026: 6 Markets, 52.7% Unmeasured](https://metix.ai/reports/series/linkedin-market-entry-geo-2026)
 - [RTX to Defense Tech 2026: SpaceX 307, Anduril 179](https://metix.ai/reports/series/rtx-to-defense-tech-talent-flow-2026)
 - [Affirm Headcount 2026: 2,687 Staff, 745 SWE](https://metix.ai/reports/series/affirm-company-teardown-2026)
 - [Amazon to Security 2026: Palo Alto 473 Alumni](https://metix.ai/reports/series/amazon-to-security-vendors-talent-flow-2026)
@@ -655,7 +655,7 @@ Counts: 832 URLs (553 series, 277 mapping, 2 hubs).
 - [HRBP 2026: Amazon 2,888 vs Microsoft 181](https://metix.ai/reports/series/hrbp-peer-pack-2026)
 - [Research Eng Hiring 2026: Meta 38.4× vs NVIDIA](https://metix.ai/reports/series/research-eng-employed-vs-open-2026)
 - [BI &amp; Analytics SWEs 2026: Tableau 274 vs Qlik 262](https://metix.ai/reports/series/bi-analytics-swe-vendor-bench-2026)
-- [Canva Employees 2026: Australia 3,331 vs US 1,304](https://metix.ai/reports/series/canva-market-entry-geo-2026)
+- [Canva Employees 2026: 4 Markets, 51.6% Unmeasured](https://metix.ai/reports/series/canva-market-entry-geo-2026)
 - [Dropbox Headcount 2026: 3,747 Staff, 722 SWE](https://metix.ai/reports/series/dropbox-company-teardown-2026)
 - [Fin Analyst 2026: Amazon 3,417 vs Google 576](https://metix.ai/reports/series/financial-analyst-peer-pack-2026)
 - [IBM to AI Infra 2026: NVIDIA 1,215, CoreWeave 96](https://metix.ai/reports/series/ibm-to-ai-infra-talent-flow-2026)
@@ -672,7 +672,7 @@ Counts: 832 URLs (553 series, 277 mapping, 2 hubs).
 - [Identity &amp; IAM SWE 2026: Okta 807 vs CyberArk 360](https://metix.ai/reports/series/identity-iam-swe-vendor-bench-2026)
 - [Partner Manager Hiring 2026: Amazon 10.4×](https://metix.ai/reports/series/partner-mgr-employed-vs-open-2026)
 - [Product Analyst 2026: Salesforce 41 vs Oracle 35](https://metix.ai/reports/series/product-analyst-peer-pack-2026)
-- [Spotify Staff by Country 2026: US 136 vs UK 31](https://metix.ai/reports/series/spotify-market-entry-geo-2026)
+- [Spotify Staff 2026: 2 Markets, 66.5% Unmeasured](https://metix.ai/reports/series/spotify-market-entry-geo-2026)
 - [Toast Headcount 2026: 6,410 Staff, 1,109 AE](https://metix.ai/reports/series/toast-company-teardown-2026)
 - [Uber to Fintech 2026: Coinbase 133, Robinhood 60](https://metix.ai/reports/series/uber-to-fintech-talent-flow-2026)
 - [Applied Sci Hiring 2026: Microsoft at 46.4× Ratio](https://metix.ai/reports/series/applied-scientist-employed-vs-open-2026)
